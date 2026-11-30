@@ -78,11 +78,29 @@ module_policy_L300.elasticity <- function(command, ...) {
       L300.elasticity_noSSP <- A_elasticity %>%
         filter(is.na(SSP)) %>%
         select(-SSP) %>%
-        gather_years(value_col = shell.conductance) %>%
-        policy_interpolate(group_cols = c(xml, region, energy.final.demand, elasticity.type),
-                           value_col = shell.conductance)
-    } else { L300.elasticity_noSSP <- tibble(xml = character(), region = character(), energy.final.demand = character(),
-                                             elasticity.type = character(), year = numeric(), shell.conductance = numeric())}
+        gather_years() %>%
+        # Drop empty/missing years specified in CSV (e.g. 2055-2100)
+        filter(!is.na(value)) %>%
+        group_by(xml, region, energy.final.demand, elasticity.type) %>%
+        # Only interpolate intermediate missing 5-year steps between min and max provided years
+        complete(year = seq(min(year), max(year), 5)) %>%
+        # Workaround if a group only has 1 year
+        mutate(value_NA = as.numeric(approx_fun(year, value))) %>%
+        ungroup() %>%
+        mutate(value = if_else(!is.na(value_NA), value_NA, value)) %>%
+        select(-value_NA) %>%
+        # Ensure no NAs remain before downstream processing
+        filter(!is.na(value))
+    } else {
+      L300.elasticity_noSSP <- tibble(
+        xml = character(),
+        region = character(),
+        energy.final.demand = character(),
+        elasticity.type = character(),
+        year = numeric(),
+        value = numeric()
+      )
+    }
 
     if (any(!is.na(A_elasticity$SSP))){
       L300.elasticity_SSP <- A_elasticity %>%
