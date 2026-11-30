@@ -1,18 +1,30 @@
-# File: A_Coef_Eff.csv,,,,,,,,,,,
-# Title: Technology coefficients/efficiency add-ons,,,,,,,,,,,
-# Comments: type should be either efficiency or coefficient,,,,,,,,,,,
-# Units: Varied,,,,,,,,,,,
-# Column types: cccccccnnnnn,,,,,,,,,,,
-# ----------,,,,,,,,,,,
-xml,type,region,supplysector,subsector,stub.technology,minicam.energy.input,2025,2030,2035,2040,2100
-policy_effcool_ind.xml,efficiency,India,resid cooling,electricity,electricity,elect_td_bld,,2.7375,2.847,2.847,
-policy_tdloss_rus.xml,coefficient,Russia,elect_td_ind,elect_td_ind,elect_td_ind,electricity_net_ownuse,1.09,1.08,1.08,1.08,1.08
-policy_tdloss_rus.xml,coefficient,Russia,elect_td_bld,elect_td_bld,elect_td_bld,electricity_net_ownuse,1.09,1.08,1.08,1.08,1.08
-policy_tdloss_rus.xml,coefficient,Russia,elect_td_trn,elect_td_trn,elect_td_trn,electricity_net_ownuse,1.09,1.08,1.08,1.08,1.08
-policy_tdloss_rus.xml,coefficient,Russia,elect_td_en,elect_td_en,elect_td_en,electricity_net_ownuse,1.09,1.08,1.08,1.08,1.08
-policy_nucEff_rus.xml,efficiency,Russia,elec_Gen_III,Gen_III,Gen_III (once through),nuclearFuelGenIII,0.345,0.36,0.36,0.36,0.36
-policy_nucEff_rus.xml,efficiency,Russia,elec_Gen_III,Gen_III,Gen_III (seawater),nuclearFuelGenIII,0.345,0.36,0.36,0.36,0.36
-policy_nucEff_rus.xml,efficiency,Russia,elec_Gen_III,Gen_III,Gen_III (recirculating),nuclearFuelGenIII,0.345,0.36,0.36,0.36,0.36
-policy_nucEff_rus.xml,efficiency,Russia,elec_Gen_III,Gen_III,Gen_III (cooling pond),nuclearFuelGenIII,0.345,0.36,0.36,0.36,0.36
-policy_effcool_chn.xml,efficiency,China,resid cooling,electricity,electricity,elect_td_bld,,3.13240325,3.13240325,3.13240325,
-policy_effcool_chn.xml,efficiency,China,resid cooling,electricity,electricity,elect_td_bld,,3.251506,3.251506,3.251506,
+# File: A_Coef_Eff.csv,,,,,,,,,,,,,
+# Title: Technology coefficients/efficiency add-ons,,,,,,,,,,,,,
+# Comments: type should be either efficiency or coefficient,,,,,,,,,,,,,
+# Units: Varied,,,,,,,,,,,,,
+# Column types: cccccccnnnnnnn,,,,,,,,,,,,,
+# ----------,,,,,,,,,,,,,
+xml,type,region,supplysector,subsector,stub.technology,minicam.energy.input,2025,2030,2035,2040,2045,2050,2100
+policy_effcool_ind.xml,efficiency,India,resid cooling,electricity,electricity,elect_td_bld,,2.7375,2.847,2.847,,,
+policy_tdloss_rus.xml,coefficient,Russia,elect_td_ind,elect_td_ind,elect_td_ind,electricity_net_ownuse,1.09,1.08,1.08,1.08,1.08,1.08,1.08
+policy_tdloss_rus.xml,coefficient,Russia,elect_td_bld,elect_td_bld,elect_td_bld,electricity_net_ownuse,1.09,1.08,1.08,1.08,1.08,1.08,1.08
+policy_tdloss_rus.xml,coefficient,Russia,elect_td_trn,elect_td_trn,elect_td_trn,electricity_net_ownuse,1.09,1.08,1.08,1.08,1.08,1.08,1.08
+policy_tdloss_rus.xml,coefficient,Russia,elect_td_en,elect_td_en,elect_td_en,electricity_net_ownuse,1.09,1.08,1.08,1.08,1.08,1.08,1.08
+policy_nucEff_rus.xml,efficiency,Russia,elec_Gen_III,Gen_III,Gen_III (once through),nuclearFuelGenIII,0.345,0.36,0.36,0.36,0.36,0.36,0.36
+policy_nucEff_rus.xml,efficiency,Russia,elec_Gen_III,Gen_III,Gen_III (seawater),nuclearFuelGenIII,0.345,0.36,0.36,0.36,0.36,0.36,0.36
+policy_nucEff_rus.xml,efficiency,Russia,elec_Gen_III,Gen_III,Gen_III (recirculating),nuclearFuelGenIII,0.345,0.36,0.36,0.36,0.36,0.36,0.36
+policy_nucEff_rus.xml,efficiency,Russia,elec_Gen_III,Gen_III,Gen_III (cooling pond),nuclearFuelGenIII,0.345,0.36,0.36,0.36,0.36,0.36,0.36
+policy_effcool_chn.xml,efficiency,China,resid cooling,electricity,electricity,elect_td_bld,,3.13240325,3.13240325,3.13240325,,,
+policy_effcool_chn.xml,efficiency,China,resid cooling,electricity,electricity,elect_td_bld,,3.251506,3.251506,3.251506,,,
+alum_scrap_coef_med.xml,coefficient,EU-15,aluminum,electricity,electricity,alumina,1.263282179,1.221172773,1.195553764,1.170987591,1.14741066,1.124764396,
+alum_scrap_coef_med.xml,coefficient,EU-15,aluminum,electricity,electricity,elect_td_ind,0.098531516,0.095555732,0.093735836,0.091983967,0.090296379,0.088669598,
+alum_scrap_coef_high.xml,coefficient,EU-15,aluminum,electricity,electricity,alumina,1.194625539,1.099055496,1.059695382,1.023056978,0.988867413,0.956889113,
+alum_scrap_coef_high.xml,coefficient,EU-15,aluminum,electricity,electricity,elect_td_ind,0.093669763,0.086815878,0.083963461,0.081292519,0.078786267,0.076429929,
+alum_scrap_coef_med.xml,coefficient,EU-12,aluminum,electricity,electricity,alumina,1.152776028,1.11435016,1.090972185,1.068554948,1.047040419,1.026375147,
+alum_scrap_coef_med.xml,coefficient,EU-12,aluminum,electricity,electricity,elect_td_ind,0.015851391,0.015372658,0.01507988,0.014798045,0.014526552,0.014264842,
+alum_scrap_coef_high.xml,coefficient,EU-12,aluminum,electricity,electricity,alumina,1.090125157,1.002915144,0.966998073,0.933564629,0.902365811,0.873184827,
+alum_scrap_coef_high.xml,coefficient,EU-12,aluminum,electricity,electricity,elect_td_ind,0.01506925,0.013966622,0.013507735,0.013078044,0.012674847,0.012295768,
+clinker_coef_med.xml,coefficient,EU,cement,cement,cement,process heat cement,0.00372219,0.003564966,0.003428199,0.003297932,0.003173544,0.003054811,
+clinker_coef_med.xml,coefficient,EU,cement,cement,cement,limestone,1.456521739,1.415492958,1.381521127,1.349141725,1.31824535,1.288732394,
+clinker_coef_high.xml,coefficient,EU,cement,cement,cement,process heat cement,0.003664184,0.003458549,0.003292134,0.003136718,0.002991086,0.002854496,
+clinker_coef_high.xml,coefficient,EU,cement,cement,cement,limestone,1.433823529,1.373239437,1.326688947,1.283190949,1.242454728,1.204225352,

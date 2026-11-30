@@ -866,3 +866,14 @@ ALL_BIO,regional woodpulp for energy,regional woodpulp for energy,regional woodp
 TRADEOILEEA,traded oil,European_Single_Market traded oil,European_Single_Market traded oil
 TRADECOALEEA,traded coal,European_Single_Market traded coal,European_Single_Market traded coal
 TRADELNGEEA,traded LNG,European_Single_Market traded LNG,European_Single_Market traded LNG
+IRONSTEEL,iron and steel,BLASTFUR,BLASTFUR
+IRONSTEEL,iron and steel,BLASTFUR,BLASTFUR CCS
+IRONSTEEL,iron and steel,BLASTFUR,Biomass-based
+IRONSTEEL,iron and steel,BLASTFUR,BLASTFUR with hydrogen
+IRONSTEEL,iron and steel,BLASTFUR,BLASTFUR CCS with hydrogen
+IRONSTEEL,iron and steel,EAF with DRI,EAF with DRI
+IRONSTEEL,iron and steel,EAF with DRI,EAF with DRI CCS
+IRONSTEEL,iron and steel,EAF with DRI,Hydrogen-based DRI
+IRONSTEEL,iron and steel,EAF with scrap,EAF with scrap
+IS_SCRAP,iron and steel,EAF with scrap,EAF with scrap
+ALUM,aluminum,electricity,electricity

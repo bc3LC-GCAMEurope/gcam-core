@@ -217,3 +217,5 @@ policy_feres_eu_calib2025dummy,Slovakia,FE_RES_CALIB,input-coefficient,HEAT_PUMP
 policy_feres_eu_calib2025dummy,Slovenia,FE_RES_CALIB,input-coefficient,HEAT_PUMPS,HEAT_PUMPS,heat.pump,0.275533001,,,,,,,,,,,,,,,
 policy_feres_eu_calib2025dummy,Spain,FE_RES_CALIB,input-coefficient,HEAT_PUMPS,HEAT_PUMPS,heat.pump,0.298930724,,,,,,,,,,,,,,,
 policy_feres_eu_calib2025dummy,Sweden,FE_RES_CALIB,input-coefficient,HEAT_PUMPS,HEAT_PUMPS,heat.pump,0.590658631,,,,,,,,,,,,,,,
+scrap_target_med_eu.xml,EU,scrap-target,input-coefficient,IRONSTEEL,IS_SCRAP,standard,0.480967993,0.562820021,0.587318886,0.611817751,0.636316617,0.660815482,,,,,,,,,,
+scrap_target_hig_eu.xml,EU,scrap-target,input-coefficient,IRONSTEEL,IS_SCRAP,standard,0.521057045,0.642998125,0.676405669,0.709813212,0.743220756,0.776628299,,,,,,,,,,

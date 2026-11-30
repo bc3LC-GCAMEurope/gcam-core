@@ -1,10 +1,10 @@
-# File: A_CCap_Constraint.csv
-# Title: Carbon caps for specific industries
-# Units: MTC
-# Comments: For linked regions (share same market/policy/constraint) only include the constraint for one region
-#  If using GDP intensity base year  in GDPIntensity_BaseYear column (must be historical year); then percent change in year columns
-# Column types: ccccciiinnnnnnnnnnnnnnnn
-# ----------
+# File: A_CCap_Constraint.csv,,,,,,,,,,,,,,,,,,,,,,,
+# Title: Carbon caps for specific industries,,,,,,,,,,,,,,,,,,,,,,,
+# Units: MTC,,,,,,,,,,,,,,,,,,,,,,,
+# Comments: For linked regions (share same market/policy/constraint) only include the constraint for one region,,,,,,,,,,,,,,,,,,,,,,,
+#  If using GDP intensity base year  in GDPIntensity_BaseYear column (must be historical year); then percent change in year columns,,,,,,,,,,,,,,,,,,,,,,,
+# Column types: ccccciiinnnnnnnnnnnnnnnn,,,,,,,,,,,,,,,,,,,,,,,
+# ----------,,,,,,,,,,,,,,,,,,,,,,,
 xml,market,ghgpolicy,link.type,mapping.name,year.fillout,GDPIntensity_BaseYear,adjust.year,2025,2030,2035,2040,2045,2050,2055,2060,2065,2070,2075,2080,2085,2090,2095,2100
 policy_ccapbuild_can.xml,Canada,CO2_building,,BUILD_SECTORS_NOCOOL,2030,,2025,19.9403927,19.9403927,,,,,,,,,,,,,,
 policy_ccapind_chn.xml,China,CO2_industry,,CO2_CHINA_INDUSTRY,,2021,2025,-28,-28,-28,-28,-28,-28,-28,-28,-28,-28,-28,-28,-28,-28,-28,-28
@@ -300,3 +300,30 @@ necp_ltt_2050.xml,Slovenia,CO2,,,,,2025,,,1.711285964,1.016609449,0.523553761,0.
 necp_ltt_2050.xml,Spain,CO2,,,,,2025,,,35.97190283,25.62061999,17.44817804,9.275736104,,,,,,,,,,
 necp_ltt_2050.xml,Sweden,CO2,,,,,2025,,,7.529827727,6.295815556,4.811171033,3.384397202,,,,,,,,,,
 ff55_ltt_2050,EU,CO2,,,,,2025,,,359.7997907,236.6318645,129.8109156,59.19801624,,,,,,,,,,
+ndcplus_extrapol_cap.xml,Austria,GHG,,,,,2025,,,,10.13390573,3.019027238,1.396487426,,,,,,,,,,
+ndcplus_extrapol_cap.xml,Belgium,GHG,,,,,2025,,,,46.63351028,36.58044232,33.4408354,,,,,,,,,,
+ndcplus_extrapol_cap.xml,Bulgaria,GHG,,,,,2025,,,,20.61233069,14.49557227,11.76465759,,,,,,,,,,
+ndcplus_extrapol_cap.xml,Croatia,GHG,,,,,2025,,,,2.015134292,-0.023073533,0.509640458,,,,,,,,,,
+ndcplus_extrapol_cap.xml,Cyprus,GHG,,,,,2025,,,,0.40018698,0.597280432,1.075641529,,,,,,,,,,
+ndcplus_extrapol_cap.xml,Czech Republic,GHG,,,,,2025,,,,46.28919666,36.61794039,33.73765002,,,,,,,,,,
+ndcplus_extrapol_cap.xml,Denmark,GHG,,,,,2025,,,,20.6763181,16.8176902,17.52609294,,,,,,,,,,
+ndcplus_extrapol_cap.xml,Estonia,GHG,,,,,2025,,,,17.47908698,16.27489164,15.50379315,,,,,,,,,,
+ndcplus_extrapol_cap.xml,Finland,GHG,,,,,2025,,,,1.334937988,-13.15582225,-17.72768356,,,,,,,,,,
+ndcplus_extrapol_cap.xml,France,GHG,,,,,2025,,,,100.2302339,67.941555,61.82156612,,,,,,,,,,
+ndcplus_extrapol_cap.xml,Germany,GHG,,,,,2025,,,,339.9810191,283.3720854,275.3238953,,,,,,,,,,
+ndcplus_extrapol_cap.xml,Greece,GHG,,,,,2025,,,,14.22020659,8.147497534,11.86317875,,,,,,,,,,
+ndcplus_extrapol_cap.xml,Hungary,GHG,,,,,2025,,,,15.30722374,8.194564228,5.947688511,,,,,,,,,,
+ndcplus_extrapol_cap.xml,Ireland,GHG,,,,,2025,,,,15.35017032,14.81309802,19.46723332,,,,,,,,,,
+ndcplus_extrapol_cap.xml,Italy,GHG,,,,,2025,,,,109.3831084,79.33199374,78.24041505,,,,,,,,,,
+ndcplus_extrapol_cap.xml,Latvia,GHG,,,,,2025,,,,-1.079117947,-4.115528599,-5.102238942,,,,,,,,,,
+ndcplus_extrapol_cap.xml,Lithuania,GHG,,,,,2025,,,,9.34757402,6.908747921,6.480182181,,,,,,,,,,
+ndcplus_extrapol_cap.xml,Luxembourg,GHG,,,,,2025,,,,9.703186686,10.42798619,11.52393797,,,,,,,,,,
+ndcplus_extrapol_cap.xml,Malta,GHG,,,,,2025,,,,2.439804198,3.048395782,2.830884508,,,,,,,,,,
+ndcplus_extrapol_cap.xml,Netherlands,GHG,,,,,2025,,,,80.88576138,66.82979145,59.13909422,,,,,,,,,,
+ndcplus_extrapol_cap.xml,Poland,GHG,,,,,2025,,,,86.96732956,56.79409368,44.62046734,,,,,,,,,,
+ndcplus_extrapol_cap.xml,Portugal,GHG,,,,,2025,,,,10.31094619,5.722804384,4.328789666,,,,,,,,,,
+ndcplus_extrapol_cap.xml,Romania,GHG,,,,,2025,,,,69.20586948,63.20148233,60.9807227,,,,,,,,,,
+ndcplus_extrapol_cap.xml,Slovakia,GHG,,,,,2025,,,,10.39660323,4.310623369,1.86339606,,,,,,,,,,
+ndcplus_extrapol_cap.xml,Slovenia,GHG,,,,,2025,,,,1.735825735,-0.051576074,-0.472347923,,,,,,,,,,
+ndcplus_extrapol_cap.xml,Spain,GHG,,,,,2025,,,,56.60134948,45.56332971,46.52562084,,,,,,,,,,
+ndcplus_extrapol_cap.xml,Sweden,GHG,,,,,2025,,,,-2.774445603,-19.48863008,-24.96175792,,,,,,,,,,

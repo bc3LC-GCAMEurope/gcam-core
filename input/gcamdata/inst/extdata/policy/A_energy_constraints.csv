@@ -1,9 +1,9 @@
-# File: A_energy_constraints.csv
-# Title: Policy floors/ceilings for tax/subsidy policies
-# Comments: If using GDP intensity base year  in GDPIntensity_BaseYear column (must be historical year); then percent change in year columns
-# Units: EJ (fe-constraint)
-# Column types: ccccicnnnnnnnnnnnnnnnn
-# ----------
+# File: A_energy_constraints.csv,,,,,,,,,,,,,,,,,,,,,
+# Title: Policy floors/ceilings for tax/subsidy policies,,,,,,,,,,,,,,,,,,,,,
+# Comments: If using GDP intensity base year  in GDPIntensity_BaseYear column (must be historical year); then percent change in year columns,,,,,,,,,,,,,,,,,,,,,
+# Units: EJ (fe-constraint),,,,,,,,,,,,,,,,,,,,,
+# Column types: ccccicnnnnnnnnnnnnnnnn,,,,,,,,,,,,,,,,,,,,,
+# ----------,,,,,,,,,,,,,,,,,,,,,
 xml,market,policy.portfolio.standard,policyType,GDPIntensity_BaseYear,tech_mapping,2025,2030,2035,2040,2045,2050,2055,2060,2065,2070,2075,2080,2085,2090,2095,2100
 policy_tpes_aus,Australia_NZ,energy-constraint,tax,2021,PRIMARY_ENERGY,,-28.6,-28.6,-28.6,-28.6,-28.6,-28.6,-28.6,-28.6,-28.6,-28.6,-28.6,-28.6,-28.6,-28.6,-28.6
 policy_greenH2_chn.xml,China,green_H2,subsidy,,GREEN_H2,0.0180315,0.0180315,0.0180315,0.0180315,0.0180315,0.0180315,0.0180315,0.0180315,0.0180315,0.0180315,0.0180315,0.0180315,0.0180315,0.0180315,0.0180315,0.0180315
@@ -182,3 +182,32 @@ policy_fe_eu_2020calibtax,Sweden,fe-constraint2020calibtax,tax,,FE_EED_noDH,0,0,
 trade_cap_eea,USA,oil-trade-cap,tax,,BIODIESEL,1,1,1,1,1,1,,,,,,,,,,
 trade_cap_eea,USA,coal-trade-cap,tax,,ELEC_BLD,0.9,0.9,0.9,0.9,0.9,0.9,,,,,,,,,,
 trade_cap_eea,USA,lng-trade-cap,tax,,COALDUMMY,1.6,1.6,1.6,1.6,1.6,1.6,,,,,,,,,,
+bio_constraint_eu.xml,EU,biolimEU,tax,,ALL_BIO,,10.20316125,13.42805651,15.27931202,16.2966052,17.10708355,,,,,,,,,,
+alum_fix_ndcltt,Austria,alum-calib,tax,,ALUM,0.03394717,0.034095665,0.03389819,0.034088588,0.034046712,0.033739954,,,,,,,,,,
+alum_fix_ndcltt,Croatia,alum-calib,tax,,ALUM,0.1400745,0.1332261,0.1265003,0.1201463,0.1137832,0.10743375,,,,,,,,,,
+alum_fix_ndcltt,France,alum-calib,tax,,ALUM,0.3882611,0.38813141,0.38352722,0.38387147,0.38079944,0.37407034,,,,,,,,,,
+alum_fix_ndcltt,Germany,alum-calib,tax,,ALUM,0.4815996,0.47367121,0.45881868,0.45245602,0.44445489,0.43475978,,,,,,,,,,
+alum_fix_ndcltt,Greece,alum-calib,tax,,ALUM,0.2331775,0.2182267,0.2037781,0.1922781,0.1812127,0.16938164,,,,,,,,,,
+alum_fix_ndcltt,Hungary,alum-calib,tax,,ALUM,0.2386955,0.23618659,0.23219996,0.22840038,0.22496187,0.22150718,,,,,,,,,,
+alum_fix_ndcltt,Italy,alum-calib,tax,,ALUM,0.1162144,0.1130053,0.11036897,0.10827087,0.10554374,0.10167223,,,,,,,,,,
+alum_fix_ndcltt,Netherlands,alum-calib,tax,,ALUM,0.1560588,0.15771995,0.15665949,0.15668806,0.15513706,0.15227423,,,,,,,,,,
+alum_fix_ndcltt,Poland,alum-calib,tax,,ALUM,0.339763,0.329441,0.3187236,0.3084959,0.295892,0.2829732,,,,,,,,,,
+alum_fix_ndcltt,Romania,alum-calib,tax,,ALUM,0.785718,0.761138,0.73356,0.703691,0.671244,0.6390469,,,,,,,,,,
+alum_fix_ndcltt,Slovakia,alum-calib,tax,,ALUM,0.616765,0.600454,0.583741,0.569022,0.553184,0.535782,,,,,,,,,,
+alum_fix_ndcltt,Slovenia,alum-calib,tax,,ALUM,0.249738,0.24884,0.246244,0.2431826,0.2385595,0.2320313,,,,,,,,,,
+alum_fix_ndcltt,Spain,alum-calib,tax,,ALUM,0.2264286,0.22902328,0.22949401,0.23131003,0.23105088,0.22734498,,,,,,,,,,
+alum_fix_ndcltt,Sweden,alum-calib,tax,,ALUM,0.1077818,0.11349877,0.11640992,0.12021888,0.12393869,0.12710944,,,,,,,,,,
+alum_fix_ndcplus,Austria,alum-calib,tax,,ALUM,0.03394717,0.034095665,0.03389819,0.034089779,0.03403663,0.033768428,,,,,,,,,,
+alum_fix_ndcplus,Croatia,alum-calib,tax,,ALUM,0.1400745,0.1332261,0.1265003,0.1201591,0.1137846,0.10747326,,,,,,,,,,
+alum_fix_ndcplus,France,alum-calib,tax,,ALUM,0.3882611,0.38813141,0.38352722,0.38376824,0.38075233,0.37462905,,,,,,,,,,
+alum_fix_ndcplus,Germany,alum-calib,tax,,ALUM,0.4815996,0.47367121,0.45881868,0.45262634,0.44478241,0.43578246,,,,,,,,,,
+alum_fix_ndcplus,Greece,alum-calib,tax,,ALUM,0.2331775,0.2182267,0.2037781,0.1924269,0.1812637,0.16962087,,,,,,,,,,
+alum_fix_ndcplus,Hungary,alum-calib,tax,,ALUM,0.2386955,0.23618659,0.23219996,0.22845788,0.22495577,0.22156408,,,,,,,,,,
+alum_fix_ndcplus,Italy,alum-calib,tax,,ALUM,0.1162144,0.1130053,0.11036897,0.10827858,0.10555335,0.10195602,,,,,,,,,,
+alum_fix_ndcplus,Netherlands,alum-calib,tax,,ALUM,0.1560588,0.15771995,0.15665949,0.15669156,0.15512856,0.15248959,,,,,,,,,,
+alum_fix_ndcplus,Poland,alum-calib,tax,,ALUM,0.339763,0.329441,0.3187236,0.3085843,0.2958955,0.2830577,,,,,,,,,,
+alum_fix_ndcplus,Romania,alum-calib,tax,,ALUM,0.785718,0.761138,0.73356,0.704147,0.671578,0.6395623,,,,,,,,,,
+alum_fix_ndcplus,Slovakia,alum-calib,tax,,ALUM,0.616765,0.600454,0.583741,0.56917,0.553146,0.535904,,,,,,,,,,
+alum_fix_ndcplus,Slovenia,alum-calib,tax,,ALUM,0.249738,0.24884,0.246244,0.2432172,0.2384955,0.2320603,,,,,,,,,,
+alum_fix_ndcplus,Spain,alum-calib,tax,,ALUM,0.2264286,0.22902328,0.22949401,0.23132723,0.23107588,0.22756471,,,,,,,,,,
+alum_fix_ndcplus,Sweden,alum-calib,tax,,ALUM,0.1077818,0.11349877,0.11640992,0.1204046,0.12406694,0.12721514,,,,,,,,,,
