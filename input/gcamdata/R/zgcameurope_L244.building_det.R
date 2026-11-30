@@ -173,8 +173,8 @@ module_gcameurope_L244.building_det <- function(command, ...) {
       group_by(region, year) %>%
       mutate(share_agg = sum(subregional.income.share)) %>%
       ungroup()
-    if((sum(check_income_shares$share_agg) / nrow(check_income_shares))-1 > 0.01){
-      print("WARNING:income shares not correctly assigned")
+    if(abs((sum(check_income_shares$share_agg) / nrow(check_income_shares)) - 1) > 0.01){
+      warning("Income shares not correctly assigned: subregional income shares do not add up to 1")
     }
 
     # ===================================================
@@ -473,8 +473,8 @@ module_gcameurope_L244.building_det <- function(command, ...) {
       mutate(satiation.adder = round(observed_pcflsp-est_pcflsp,2))
 
     # Print an error if any adder is not equal to zero
-    if(any(L244.SatiationAdder_checkReg$satiation.adder>0.05)==T){
-      print("Error: Observed and estimated values do not match")
+    if(any(abs(L244.SatiationAdder_checkReg$satiation.adder) > 0.05, na.rm = TRUE)){
+      warning("Observed and estimated floorspace values do not match (satiation adder > 0.05)")
     }
 
     # Then, calculate the satiation adder
@@ -746,7 +746,7 @@ module_gcameurope_L244.building_det <- function(command, ...) {
     # L244.GenericServiceSatiation_EUR: Satiation levels assumed for non-thermal building services
     # First, calculate the service output per unit floorspace in the DEU region
     L244.ServiceSatiation_DEU_pre <- L144.base_service_EJ_serv_fuel_EUR %>%
-      filter(GCAM_region_ID == gcam.DEU_CODE) %>%
+      filter(GCAM_region_ID == GCAM_region_names$GCAM_region_ID[GCAM_region_names$region == gcam.DEU_REGION]) %>%
       # Using left_join_keep_first_only b/c there are repeats and we only need to keep generic columns
       left_join_error_no_match(calibrated_techs_bld_det_EUR, by = c("sector", "service", "subsector", "technology")) %>%
       left_join_error_no_match(GCAM_region_names, by = "GCAM_region_ID") %>%
@@ -1117,7 +1117,9 @@ module_gcameurope_L244.building_det <- function(command, ...) {
                        "technology")) %>%
       filter(!is.na(lifetime)) %>%
       mutate(year = MODEL_FINAL_BASE_YEAR) %>%
-      select(any_of(LEVEL2_DATA_NAMES[["GlobalTechSCurve"]]))
+      select(any_of(LEVEL2_DATA_NAMES[["GlobalTechSCurve"]])) %>%
+      # commercial rows are repeated once per income group; keep one copy
+      distinct()
 
     #===============================================================================
     # 2. GlobalTechProfitShutdown - Profit shutdown parameters for building technologies
@@ -1150,7 +1152,9 @@ module_gcameurope_L244.building_det <- function(command, ...) {
       rename(sector.name = supplysector,
              subsector.name = subsector) %>%
       # Select columns in the order expected by LEVEL2_DATA_NAMES
-      select(LEVEL2_DATA_NAMES[["GlobalTechProfitShutdown"]])
+      select(LEVEL2_DATA_NAMES[["GlobalTechProfitShutdown"]]) %>%
+      # commercial rows are repeated once per income group; keep one copy
+      distinct()
 
     #===============================================================================
     # 3. GlobalTechLifetime - Lifetime values for building technologies
@@ -1176,7 +1180,9 @@ module_gcameurope_L244.building_det <- function(command, ...) {
       rename(sector.name = supplysector,
              subsector.name = subsector) %>%
       # Select columns in the order expected by LEVEL2_DATA_NAMES
-      select(LEVEL2_DATA_NAMES[["GlobalTechLifetime"]])
+      select(LEVEL2_DATA_NAMES[["GlobalTechLifetime"]]) %>%
+      # commercial rows are repeated once per income group; keep one copy
+      distinct()
 
     # L244.StubTechIntGainOutputRatio_EUR: Output ratios of internal gain energy from non-thermal building services
     L244.StubTechIntGainOutputRatio_pre <- L144.internal_gains_EUR %>%
@@ -1256,7 +1262,9 @@ module_gcameurope_L244.building_det <- function(command, ...) {
       mutate(thermal.building.service.input = supplysector,
              supplysector =if_else(grepl("resid",gcam.consumer),paste0(supplysector,"_",group),supplysector),
              thermal.building.service.input = if_else(grepl("resid",gcam.consumer) ,paste0(thermal.building.service.input,"_",group),thermal.building.service.input)) %>%
-      select(LEVEL2_DATA_NAMES[["DeleteThermalService"]])
+      select(LEVEL2_DATA_NAMES[["DeleteThermalService"]]) %>%
+      # commercial rows are repeated once per income group; keep one copy
+      distinct()
 
     if (all(is.na(unique(L244.DeleteThermalService_EUR$region)))) {
       L244.DeleteThermalService_EUR <- L244.DeleteThermalService_EUR[0,]
@@ -1291,7 +1299,9 @@ module_gcameurope_L244.building_det <- function(command, ...) {
       mutate(building.service.input = supplysector,
              supplysector =if_else(grepl("resid",gcam.consumer),paste0(supplysector,"_",group),supplysector),
              building.service.input = if_else(grepl("resid",gcam.consumer) ,paste0(building.service.input,"_",group),building.service.input)) %>%
-      select(LEVEL2_DATA_NAMES[["DeleteGenericService"]])
+      select(LEVEL2_DATA_NAMES[["DeleteGenericService"]]) %>%
+      # commercial rows are repeated once per income group; keep one copy
+      distinct()
 
     if (all(is.na(unique(L244.DeleteGenericService_EUR$region)))) {
       L244.DeleteGenericService_EUR <- L244.DeleteGenericService_EUR[0,]
@@ -1364,6 +1374,20 @@ module_gcameurope_L244.building_det <- function(command, ...) {
 
     b1_coal_oth <- as.numeric(fit_coal_oth$coefficients[1])
     b2_coal_oth <- as.numeric(fit_coal_oth$coefficients[2])
+
+    # Check the coal regressions: intercept and income coefficient must exist and be finite;
+    # traditional-fuel (coal) demand is expected to fall with income, so warn if the income coefficient is >= 0
+    coal_fits <- list(heat = fit_coal_heat, cooking = fit_coal_cooking,
+                      hotwater = fit_coal_hotwater, oth = fit_coal_oth)
+    for (fit_name in names(coal_fits)) {
+      coef <- coal_fits[[fit_name]]$coefficients
+      stopifnot(length(coef) >= 2,
+                names(coef)[2] == "log_pcgdp_thous",
+                !anyNA(coef[1:2]))
+      if (coef[2] >= 0) {
+        warning("Coal regression (", fit_name, "): income coefficient is >= 0 (", round(coef[2], 4), ")")
+      }
+    }
 
     #------------------------------------------------------
     # In order to make the function flexible to the implementation of multiple consumers, the satiation impedance (mu) and the calibration coefficent (k)

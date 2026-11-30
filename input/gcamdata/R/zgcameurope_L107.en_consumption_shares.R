@@ -83,20 +83,24 @@ module_gcameurope_L107.en_consumption_shares <- function(command, ...) {
 
     # Manual fix: set Germany as Austria's proxy (HH DIAMOND db misses Austria) + no data info
 
+    # Region IDs are looked up by name (GCAM32_to_EU), never hard-coded
     proxy_map <- tibble::tribble(
-      ~proxy_region, ~region,    ~GCAM_region_ID,
-      "Germany",     "Austria",   28,
-      "Croatia",     "Albania",   55,
-      "Croatia",     "Bosnia and Herzegovina",   57,
-      "Finland",     "Iceland",   58,
-      "Croatia",     "Macedonia",   59,
-      "Bulgaria",     "Moldova",   60,
-      "Sweden",     "Norway",   61,
-      "Croatia",     "Serbia and Montenegro",   62,
-      "Greece",     "Turkey",   64,
-      "Ireland",     "UK",   65,
-      "Bulgaria",     "Ukraine",   66,
-    )
+      ~proxy_region, ~region,
+      "Germany",     "Austria",
+      "Croatia",     "Albania",
+      "Croatia",     "Bosnia and Herzegovina",
+      "Finland",     "Iceland",
+      "Croatia",     "Macedonia",
+      "Bulgaria",    "Moldova",
+      "Sweden",      "Norway",
+      "Croatia",     "Serbia and Montenegro",
+      "Greece",      "Turkey",
+      "Ireland",     "UK",
+      "Bulgaria",    "Ukraine"
+    ) %>%
+      left_join_error_no_match(GCAM32_to_EU %>%
+                                 distinct(region = GCAMEU_region, GCAM_region_ID),
+                               by = "region")
 
     proxy_rows <- purrr::pmap_dfr(proxy_map, function(proxy_region, region, GCAM_region_ID) {
       L107.en_consumption_shares_EUR %>%
