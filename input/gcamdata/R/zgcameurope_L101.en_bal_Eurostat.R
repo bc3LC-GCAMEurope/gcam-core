@@ -277,13 +277,22 @@ module_gcameurope_L101.en_bal_Eurostat <- function(command, ...) {
     # For the final balance, we take out UK as it includes Eurostat data, but not for the entire timeframe
     # The adjustment can be rolled back if data becomes available
 
+    # Append ONLY the missing years of building solar thermal (elec_solar CSP) as 0.
+    # complete() keeps the existing rows, so binding its whole output duplicated every observed year (1990-2021).
+    # Values are NA-free at this point (replace_na above), so NA marks exactly the rows added by complete().
     L101.en_bal_EJ_R_Si_Fi_Yh_EUR <- L101.en_bal_EJ_R_Si_Fi_Yh_EUR_tmp %>%
       bind_rows(L101.en_bal_EJ_R_Si_Fi_Yh_EUR_tmp %>%
                   filter(fuel == 'elec_solar CSP', grepl('bld', sector)) %>%
                   complete(nesting(GCAM_region_ID, sector, fuel),
                            year = unique(L101.en_bal_EJ_R_Si_Fi_Yh_EUR_tmp$year),
-                           fill = list(value = 0)) %>%
-                  filter(year <= MODEL_FINAL_BASE_YEAR))
+                           fill = list(value = NA_real_)) %>%
+                  filter(is.na(value), year <= MODEL_FINAL_BASE_YEAR) %>%
+                  mutate(value = 0))
+
+    # Building rows must be unique by region, sector, fuel and year (they are summed later in L101.in_EJ_R_bld_Fi_Yh_EUR)
+    stopifnot(!any(duplicated(L101.en_bal_EJ_R_Si_Fi_Yh_EUR %>%
+                                filter(grepl('bld', sector)) %>%
+                                select(GCAM_region_ID, sector, fuel, year))))
 
     # 1c. Get ratio for feedstocks based on IEA -------------------
     # Eurostat has only industrial feedstocks, but IEA splits defines industrial, chemical, and construction
