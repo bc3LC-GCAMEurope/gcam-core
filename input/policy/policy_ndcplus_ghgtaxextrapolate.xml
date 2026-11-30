@@ -1,0 +1,1174 @@
+<?xml version="1.0" encoding="UTF-8"?><scenario>
+    <world>
+        <region name="Iceland">
+            <ghgpolicy name="GHG">
+                <market>European Free Trade Association</market>
+                <fixedTax year="2040">553.9456548</fixedTax>
+                <fixedTax year="2045">602.4831598</fixedTax>
+                <fixedTax year="2050">652.4185588</fixedTax>
+                <fixedTax year="2055">705.2809879</fixedTax>
+                <fixedTax year="2060">761.6939396</fixedTax>
+                <fixedTax year="2065">820.6239692</fixedTax>
+                <fixedTax year="2070">878.0035348</fixedTax>
+                <fixedTax year="2075">932.5588201</fixedTax>
+                <fixedTax year="2080">984.7577236</fixedTax>
+                <fixedTax year="2085">1035.805489</fixedTax>
+                <fixedTax year="2090">1086.055453</fixedTax>
+                <fixedTax year="2095">1134.613591</fixedTax>
+                <fixedTax year="2100">1179.864674</fixedTax>
+            </ghgpolicy>
+        </region>
+        <region name="Norway">
+            <ghgpolicy name="GHG">
+                <market>European Free Trade Association</market>
+                <fixedTax year="2040">553.9456548</fixedTax>
+                <fixedTax year="2045">602.4831598</fixedTax>
+                <fixedTax year="2050">652.4185588</fixedTax>
+                <fixedTax year="2055">705.2809879</fixedTax>
+                <fixedTax year="2060">761.6939396</fixedTax>
+                <fixedTax year="2065">820.6239692</fixedTax>
+                <fixedTax year="2070">878.0035348</fixedTax>
+                <fixedTax year="2075">932.5588201</fixedTax>
+                <fixedTax year="2080">984.7577236</fixedTax>
+                <fixedTax year="2085">1035.805489</fixedTax>
+                <fixedTax year="2090">1086.055453</fixedTax>
+                <fixedTax year="2095">1134.613591</fixedTax>
+                <fixedTax year="2100">1179.864674</fixedTax>
+            </ghgpolicy>
+        </region>
+        <region name="Switzerland">
+            <ghgpolicy name="GHG">
+                <market>European Free Trade Association</market>
+                <fixedTax year="2040">553.9456548</fixedTax>
+                <fixedTax year="2045">602.4831598</fixedTax>
+                <fixedTax year="2050">652.4185588</fixedTax>
+                <fixedTax year="2055">705.2809879</fixedTax>
+                <fixedTax year="2060">761.6939396</fixedTax>
+                <fixedTax year="2065">820.6239692</fixedTax>
+                <fixedTax year="2070">878.0035348</fixedTax>
+                <fixedTax year="2075">932.5588201</fixedTax>
+                <fixedTax year="2080">984.7577236</fixedTax>
+                <fixedTax year="2085">1035.805489</fixedTax>
+                <fixedTax year="2090">1086.055453</fixedTax>
+                <fixedTax year="2095">1134.613591</fixedTax>
+                <fixedTax year="2100">1179.864674</fixedTax>
+            </ghgpolicy>
+        </region>
+        <region name="UK">
+            <ghgpolicy name="GHG">
+                <market>European Free Trade Association</market>
+                <fixedTax year="2040">553.9456548</fixedTax>
+                <fixedTax year="2045">602.4831598</fixedTax>
+                <fixedTax year="2050">652.4185588</fixedTax>
+                <fixedTax year="2055">705.2809879</fixedTax>
+                <fixedTax year="2060">761.6939396</fixedTax>
+                <fixedTax year="2065">820.6239692</fixedTax>
+                <fixedTax year="2070">878.0035348</fixedTax>
+                <fixedTax year="2075">932.5588201</fixedTax>
+                <fixedTax year="2080">984.7577236</fixedTax>
+                <fixedTax year="2085">1035.805489</fixedTax>
+                <fixedTax year="2090">1086.055453</fixedTax>
+                <fixedTax year="2095">1134.613591</fixedTax>
+                <fixedTax year="2100">1179.864674</fixedTax>
+            </ghgpolicy>
+        </region>
+        <region name="Belarus">
+            <ghgpolicy name="GHG">
+                <market>other_EUR</market>
+                <fixedTax year="2040">1.889144581</fixedTax>
+                <fixedTax year="2045">2.071862467</fixedTax>
+                <fixedTax year="2050">2.248183805</fixedTax>
+                <fixedTax year="2055">2.42526719</fixedTax>
+                <fixedTax year="2060">2.604159413</fixedTax>
+                <fixedTax year="2065">2.776006375</fixedTax>
+                <fixedTax year="2070">2.93282404</fixedTax>
+                <fixedTax year="2075">3.077084701</fixedTax>
+                <fixedTax year="2080">3.211186102</fixedTax>
+                <fixedTax year="2085">3.340713499</fixedTax>
+                <fixedTax year="2090">3.469910117</fixedTax>
+                <fixedTax year="2095">3.600248065</fixedTax>
+                <fixedTax year="2100">3.731661455</fixedTax>
+            </ghgpolicy>
+        </region>
+        <region name="Moldova">
+            <ghgpolicy name="GHG">
+                <market>other_EUR</market>
+                <fixedTax year="2040">1.889144581</fixedTax>
+                <fixedTax year="2045">2.071862467</fixedTax>
+                <fixedTax year="2050">2.248183805</fixedTax>
+                <fixedTax year="2055">2.42526719</fixedTax>
+                <fixedTax year="2060">2.604159413</fixedTax>
+                <fixedTax year="2065">2.776006375</fixedTax>
+                <fixedTax year="2070">2.93282404</fixedTax>
+                <fixedTax year="2075">3.077084701</fixedTax>
+                <fixedTax year="2080">3.211186102</fixedTax>
+                <fixedTax year="2085">3.340713499</fixedTax>
+                <fixedTax year="2090">3.469910117</fixedTax>
+                <fixedTax year="2095">3.600248065</fixedTax>
+                <fixedTax year="2100">3.731661455</fixedTax>
+            </ghgpolicy>
+        </region>
+        <region name="Ukraine">
+            <ghgpolicy name="GHG">
+                <market>other_EUR</market>
+                <fixedTax year="2040">1.889144581</fixedTax>
+                <fixedTax year="2045">2.071862467</fixedTax>
+                <fixedTax year="2050">2.248183805</fixedTax>
+                <fixedTax year="2055">2.42526719</fixedTax>
+                <fixedTax year="2060">2.604159413</fixedTax>
+                <fixedTax year="2065">2.776006375</fixedTax>
+                <fixedTax year="2070">2.93282404</fixedTax>
+                <fixedTax year="2075">3.077084701</fixedTax>
+                <fixedTax year="2080">3.211186102</fixedTax>
+                <fixedTax year="2085">3.340713499</fixedTax>
+                <fixedTax year="2090">3.469910117</fixedTax>
+                <fixedTax year="2095">3.600248065</fixedTax>
+                <fixedTax year="2100">3.731661455</fixedTax>
+            </ghgpolicy>
+        </region>
+        <region name="Albania">
+            <ghgpolicy name="GHG">
+                <market>other_EUR</market>
+                <fixedTax year="2040">1.889144581</fixedTax>
+                <fixedTax year="2045">2.071862467</fixedTax>
+                <fixedTax year="2050">2.248183805</fixedTax>
+                <fixedTax year="2055">2.42526719</fixedTax>
+                <fixedTax year="2060">2.604159413</fixedTax>
+                <fixedTax year="2065">2.776006375</fixedTax>
+                <fixedTax year="2070">2.93282404</fixedTax>
+                <fixedTax year="2075">3.077084701</fixedTax>
+                <fixedTax year="2080">3.211186102</fixedTax>
+                <fixedTax year="2085">3.340713499</fixedTax>
+                <fixedTax year="2090">3.469910117</fixedTax>
+                <fixedTax year="2095">3.600248065</fixedTax>
+                <fixedTax year="2100">3.731661455</fixedTax>
+            </ghgpolicy>
+        </region>
+        <region name="Bosnia and Herzegovina">
+            <ghgpolicy name="GHG">
+                <market>other_EUR</market>
+                <fixedTax year="2040">1.889144581</fixedTax>
+                <fixedTax year="2045">2.071862467</fixedTax>
+                <fixedTax year="2050">2.248183805</fixedTax>
+                <fixedTax year="2055">2.42526719</fixedTax>
+                <fixedTax year="2060">2.604159413</fixedTax>
+                <fixedTax year="2065">2.776006375</fixedTax>
+                <fixedTax year="2070">2.93282404</fixedTax>
+                <fixedTax year="2075">3.077084701</fixedTax>
+                <fixedTax year="2080">3.211186102</fixedTax>
+                <fixedTax year="2085">3.340713499</fixedTax>
+                <fixedTax year="2090">3.469910117</fixedTax>
+                <fixedTax year="2095">3.600248065</fixedTax>
+                <fixedTax year="2100">3.731661455</fixedTax>
+            </ghgpolicy>
+        </region>
+        <region name="Macedonia">
+            <ghgpolicy name="GHG">
+                <market>other_EUR</market>
+                <fixedTax year="2040">1.889144581</fixedTax>
+                <fixedTax year="2045">2.071862467</fixedTax>
+                <fixedTax year="2050">2.248183805</fixedTax>
+                <fixedTax year="2055">2.42526719</fixedTax>
+                <fixedTax year="2060">2.604159413</fixedTax>
+                <fixedTax year="2065">2.776006375</fixedTax>
+                <fixedTax year="2070">2.93282404</fixedTax>
+                <fixedTax year="2075">3.077084701</fixedTax>
+                <fixedTax year="2080">3.211186102</fixedTax>
+                <fixedTax year="2085">3.340713499</fixedTax>
+                <fixedTax year="2090">3.469910117</fixedTax>
+                <fixedTax year="2095">3.600248065</fixedTax>
+                <fixedTax year="2100">3.731661455</fixedTax>
+            </ghgpolicy>
+        </region>
+        <region name="Serbia and Montenegro">
+            <ghgpolicy name="GHG">
+                <market>other_EUR</market>
+                <fixedTax year="2040">1.889144581</fixedTax>
+                <fixedTax year="2045">2.071862467</fixedTax>
+                <fixedTax year="2050">2.248183805</fixedTax>
+                <fixedTax year="2055">2.42526719</fixedTax>
+                <fixedTax year="2060">2.604159413</fixedTax>
+                <fixedTax year="2065">2.776006375</fixedTax>
+                <fixedTax year="2070">2.93282404</fixedTax>
+                <fixedTax year="2075">3.077084701</fixedTax>
+                <fixedTax year="2080">3.211186102</fixedTax>
+                <fixedTax year="2085">3.340713499</fixedTax>
+                <fixedTax year="2090">3.469910117</fixedTax>
+                <fixedTax year="2095">3.600248065</fixedTax>
+                <fixedTax year="2100">3.731661455</fixedTax>
+            </ghgpolicy>
+        </region>
+        <region name="Turkey">
+            <ghgpolicy name="GHG">
+                <market>other_EUR</market>
+                <fixedTax year="2040">1.889144581</fixedTax>
+                <fixedTax year="2045">2.071862467</fixedTax>
+                <fixedTax year="2050">2.248183805</fixedTax>
+                <fixedTax year="2055">2.42526719</fixedTax>
+                <fixedTax year="2060">2.604159413</fixedTax>
+                <fixedTax year="2065">2.776006375</fixedTax>
+                <fixedTax year="2070">2.93282404</fixedTax>
+                <fixedTax year="2075">3.077084701</fixedTax>
+                <fixedTax year="2080">3.211186102</fixedTax>
+                <fixedTax year="2085">3.340713499</fixedTax>
+                <fixedTax year="2090">3.469910117</fixedTax>
+                <fixedTax year="2095">3.600248065</fixedTax>
+                <fixedTax year="2100">3.731661455</fixedTax>
+            </ghgpolicy>
+        </region>
+        <region name="Africa_Eastern">
+            <ghgpolicy name="GHG">
+                <market>ss_africa</market>
+                <fixedTax year="2040">1.148632975</fixedTax>
+                <fixedTax year="2045">1.322689719</fixedTax>
+                <fixedTax year="2050">1.530192799</fixedTax>
+                <fixedTax year="2055">1.779712123</fixedTax>
+                <fixedTax year="2060">2.077189517</fixedTax>
+                <fixedTax year="2065">2.428023096</fixedTax>
+                <fixedTax year="2070">2.833618396</fixedTax>
+                <fixedTax year="2075">3.299603722</fixedTax>
+                <fixedTax year="2080">3.831586034</fixedTax>
+                <fixedTax year="2085">4.437416921</fixedTax>
+                <fixedTax year="2090">5.126871944</fixedTax>
+                <fixedTax year="2095">5.910773779</fixedTax>
+                <fixedTax year="2100">6.798564578</fixedTax>
+            </ghgpolicy>
+        </region>
+        <region name="Africa_Southern">
+            <ghgpolicy name="GHG">
+                <market>ss_africa</market>
+                <fixedTax year="2040">1.148632975</fixedTax>
+                <fixedTax year="2045">1.322689719</fixedTax>
+                <fixedTax year="2050">1.530192799</fixedTax>
+                <fixedTax year="2055">1.779712123</fixedTax>
+                <fixedTax year="2060">2.077189517</fixedTax>
+                <fixedTax year="2065">2.428023096</fixedTax>
+                <fixedTax year="2070">2.833618396</fixedTax>
+                <fixedTax year="2075">3.299603722</fixedTax>
+                <fixedTax year="2080">3.831586034</fixedTax>
+                <fixedTax year="2085">4.437416921</fixedTax>
+                <fixedTax year="2090">5.126871944</fixedTax>
+                <fixedTax year="2095">5.910773779</fixedTax>
+                <fixedTax year="2100">6.798564578</fixedTax>
+            </ghgpolicy>
+        </region>
+        <region name="Africa_Western">
+            <ghgpolicy name="GHG">
+                <market>ss_africa</market>
+                <fixedTax year="2040">1.148632975</fixedTax>
+                <fixedTax year="2045">1.322689719</fixedTax>
+                <fixedTax year="2050">1.530192799</fixedTax>
+                <fixedTax year="2055">1.779712123</fixedTax>
+                <fixedTax year="2060">2.077189517</fixedTax>
+                <fixedTax year="2065">2.428023096</fixedTax>
+                <fixedTax year="2070">2.833618396</fixedTax>
+                <fixedTax year="2075">3.299603722</fixedTax>
+                <fixedTax year="2080">3.831586034</fixedTax>
+                <fixedTax year="2085">4.437416921</fixedTax>
+                <fixedTax year="2090">5.126871944</fixedTax>
+                <fixedTax year="2095">5.910773779</fixedTax>
+                <fixedTax year="2100">6.798564578</fixedTax>
+            </ghgpolicy>
+        </region>
+        <region name="South Africa">
+            <ghgpolicy name="GHG">
+                <market>ss_africa</market>
+                <fixedTax year="2040">1.148632975</fixedTax>
+                <fixedTax year="2045">1.322689719</fixedTax>
+                <fixedTax year="2050">1.530192799</fixedTax>
+                <fixedTax year="2055">1.779712123</fixedTax>
+                <fixedTax year="2060">2.077189517</fixedTax>
+                <fixedTax year="2065">2.428023096</fixedTax>
+                <fixedTax year="2070">2.833618396</fixedTax>
+                <fixedTax year="2075">3.299603722</fixedTax>
+                <fixedTax year="2080">3.831586034</fixedTax>
+                <fixedTax year="2085">4.437416921</fixedTax>
+                <fixedTax year="2090">5.126871944</fixedTax>
+                <fixedTax year="2095">5.910773779</fixedTax>
+                <fixedTax year="2100">6.798564578</fixedTax>
+            </ghgpolicy>
+        </region>
+        <region name="Africa_Northern">
+            <ghgpolicy name="GHG">
+                <market>mena</market>
+                <fixedTax year="2040">101.1264543</fixedTax>
+                <fixedTax year="2045">109.2136365</fixedTax>
+                <fixedTax year="2050">117.2300599</fixedTax>
+                <fixedTax year="2055">125.6920167</fixedTax>
+                <fixedTax year="2060">134.9618649</fixedTax>
+                <fixedTax year="2065">145.1651468</fixedTax>
+                <fixedTax year="2070">155.8515853</fixedTax>
+                <fixedTax year="2075">166.9380431</fixedTax>
+                <fixedTax year="2080">178.4966416</fixedTax>
+                <fixedTax year="2085">190.6055358</fixedTax>
+                <fixedTax year="2090">203.4201653</fixedTax>
+                <fixedTax year="2095">217.0959196</fixedTax>
+                <fixedTax year="2100">231.7118584</fixedTax>
+            </ghgpolicy>
+        </region>
+        <region name="Middle East">
+            <ghgpolicy name="GHG">
+                <market>mena</market>
+                <fixedTax year="2040">101.1264543</fixedTax>
+                <fixedTax year="2045">109.2136365</fixedTax>
+                <fixedTax year="2050">117.2300599</fixedTax>
+                <fixedTax year="2055">125.6920167</fixedTax>
+                <fixedTax year="2060">134.9618649</fixedTax>
+                <fixedTax year="2065">145.1651468</fixedTax>
+                <fixedTax year="2070">155.8515853</fixedTax>
+                <fixedTax year="2075">166.9380431</fixedTax>
+                <fixedTax year="2080">178.4966416</fixedTax>
+                <fixedTax year="2085">190.6055358</fixedTax>
+                <fixedTax year="2090">203.4201653</fixedTax>
+                <fixedTax year="2095">217.0959196</fixedTax>
+                <fixedTax year="2100">231.7118584</fixedTax>
+            </ghgpolicy>
+        </region>
+        <region name="Argentina">
+            <ghgpolicy name="GHG">
+                <market>lam</market>
+                <fixedTax year="2040">71.33888175</fixedTax>
+                <fixedTax year="2045">82.9263305</fixedTax>
+                <fixedTax year="2050">96.73288652</fixedTax>
+                <fixedTax year="2055">112.6063717</fixedTax>
+                <fixedTax year="2060">130.3436497</fixedTax>
+                <fixedTax year="2065">150.1856286</fixedTax>
+                <fixedTax year="2070">171.7672483</fixedTax>
+                <fixedTax year="2075">195.2299611</fixedTax>
+                <fixedTax year="2080">220.3077608</fixedTax>
+                <fixedTax year="2085">246.9637246</fixedTax>
+                <fixedTax year="2090">275.1720826</fixedTax>
+                <fixedTax year="2095">304.8531664</fixedTax>
+                <fixedTax year="2100">335.904093</fixedTax>
+            </ghgpolicy>
+        </region>
+        <region name="Brazil">
+            <ghgpolicy name="GHG">
+                <market>lam</market>
+                <fixedTax year="2040">71.33888175</fixedTax>
+                <fixedTax year="2045">82.9263305</fixedTax>
+                <fixedTax year="2050">96.73288652</fixedTax>
+                <fixedTax year="2055">112.6063717</fixedTax>
+                <fixedTax year="2060">130.3436497</fixedTax>
+                <fixedTax year="2065">150.1856286</fixedTax>
+                <fixedTax year="2070">171.7672483</fixedTax>
+                <fixedTax year="2075">195.2299611</fixedTax>
+                <fixedTax year="2080">220.3077608</fixedTax>
+                <fixedTax year="2085">246.9637246</fixedTax>
+                <fixedTax year="2090">275.1720826</fixedTax>
+                <fixedTax year="2095">304.8531664</fixedTax>
+                <fixedTax year="2100">335.904093</fixedTax>
+            </ghgpolicy>
+        </region>
+        <region name="Central America and Caribbean">
+            <ghgpolicy name="GHG">
+                <market>lam</market>
+                <fixedTax year="2040">71.33888175</fixedTax>
+                <fixedTax year="2045">82.9263305</fixedTax>
+                <fixedTax year="2050">96.73288652</fixedTax>
+                <fixedTax year="2055">112.6063717</fixedTax>
+                <fixedTax year="2060">130.3436497</fixedTax>
+                <fixedTax year="2065">150.1856286</fixedTax>
+                <fixedTax year="2070">171.7672483</fixedTax>
+                <fixedTax year="2075">195.2299611</fixedTax>
+                <fixedTax year="2080">220.3077608</fixedTax>
+                <fixedTax year="2085">246.9637246</fixedTax>
+                <fixedTax year="2090">275.1720826</fixedTax>
+                <fixedTax year="2095">304.8531664</fixedTax>
+                <fixedTax year="2100">335.904093</fixedTax>
+            </ghgpolicy>
+        </region>
+        <region name="Colombia">
+            <ghgpolicy name="GHG">
+                <market>lam</market>
+                <fixedTax year="2040">71.33888175</fixedTax>
+                <fixedTax year="2045">82.9263305</fixedTax>
+                <fixedTax year="2050">96.73288652</fixedTax>
+                <fixedTax year="2055">112.6063717</fixedTax>
+                <fixedTax year="2060">130.3436497</fixedTax>
+                <fixedTax year="2065">150.1856286</fixedTax>
+                <fixedTax year="2070">171.7672483</fixedTax>
+                <fixedTax year="2075">195.2299611</fixedTax>
+                <fixedTax year="2080">220.3077608</fixedTax>
+                <fixedTax year="2085">246.9637246</fixedTax>
+                <fixedTax year="2090">275.1720826</fixedTax>
+                <fixedTax year="2095">304.8531664</fixedTax>
+                <fixedTax year="2100">335.904093</fixedTax>
+            </ghgpolicy>
+        </region>
+        <region name="Mexico">
+            <ghgpolicy name="GHG">
+                <market>lam</market>
+                <fixedTax year="2040">71.33888175</fixedTax>
+                <fixedTax year="2045">82.9263305</fixedTax>
+                <fixedTax year="2050">96.73288652</fixedTax>
+                <fixedTax year="2055">112.6063717</fixedTax>
+                <fixedTax year="2060">130.3436497</fixedTax>
+                <fixedTax year="2065">150.1856286</fixedTax>
+                <fixedTax year="2070">171.7672483</fixedTax>
+                <fixedTax year="2075">195.2299611</fixedTax>
+                <fixedTax year="2080">220.3077608</fixedTax>
+                <fixedTax year="2085">246.9637246</fixedTax>
+                <fixedTax year="2090">275.1720826</fixedTax>
+                <fixedTax year="2095">304.8531664</fixedTax>
+                <fixedTax year="2100">335.904093</fixedTax>
+            </ghgpolicy>
+        </region>
+        <region name="South America_Northern">
+            <ghgpolicy name="GHG">
+                <market>lam</market>
+                <fixedTax year="2040">71.33888175</fixedTax>
+                <fixedTax year="2045">82.9263305</fixedTax>
+                <fixedTax year="2050">96.73288652</fixedTax>
+                <fixedTax year="2055">112.6063717</fixedTax>
+                <fixedTax year="2060">130.3436497</fixedTax>
+                <fixedTax year="2065">150.1856286</fixedTax>
+                <fixedTax year="2070">171.7672483</fixedTax>
+                <fixedTax year="2075">195.2299611</fixedTax>
+                <fixedTax year="2080">220.3077608</fixedTax>
+                <fixedTax year="2085">246.9637246</fixedTax>
+                <fixedTax year="2090">275.1720826</fixedTax>
+                <fixedTax year="2095">304.8531664</fixedTax>
+                <fixedTax year="2100">335.904093</fixedTax>
+            </ghgpolicy>
+        </region>
+        <region name="South America_Southern">
+            <ghgpolicy name="GHG">
+                <market>lam</market>
+                <fixedTax year="2040">71.33888175</fixedTax>
+                <fixedTax year="2045">82.9263305</fixedTax>
+                <fixedTax year="2050">96.73288652</fixedTax>
+                <fixedTax year="2055">112.6063717</fixedTax>
+                <fixedTax year="2060">130.3436497</fixedTax>
+                <fixedTax year="2065">150.1856286</fixedTax>
+                <fixedTax year="2070">171.7672483</fixedTax>
+                <fixedTax year="2075">195.2299611</fixedTax>
+                <fixedTax year="2080">220.3077608</fixedTax>
+                <fixedTax year="2085">246.9637246</fixedTax>
+                <fixedTax year="2090">275.1720826</fixedTax>
+                <fixedTax year="2095">304.8531664</fixedTax>
+                <fixedTax year="2100">335.904093</fixedTax>
+            </ghgpolicy>
+        </region>
+        <region name="Canada">
+            <ghgpolicy name="GHG">
+                <market>us_can_aus</market>
+                <fixedTax year="2040">441.1323689</fixedTax>
+                <fixedTax year="2045">460.8050373</fixedTax>
+                <fixedTax year="2050">480.0437355</fixedTax>
+                <fixedTax year="2055">500.2572677</fixedTax>
+                <fixedTax year="2060">520.937504</fixedTax>
+                <fixedTax year="2065">542.0498043</fixedTax>
+                <fixedTax year="2070">562.6238212</fixedTax>
+                <fixedTax year="2075">583.0225008</fixedTax>
+                <fixedTax year="2080">603.9874895</fixedTax>
+                <fixedTax year="2085">626.0782247</fixedTax>
+                <fixedTax year="2090">649.409871</fixedTax>
+                <fixedTax year="2095">673.6385441</fixedTax>
+                <fixedTax year="2100">698.3478154</fixedTax>
+            </ghgpolicy>
+        </region>
+        <region name="Australia_NZ">
+            <ghgpolicy name="GHG">
+                <market>us_can_aus</market>
+                <fixedTax year="2040">441.1323689</fixedTax>
+                <fixedTax year="2045">460.8050373</fixedTax>
+                <fixedTax year="2050">480.0437355</fixedTax>
+                <fixedTax year="2055">500.2572677</fixedTax>
+                <fixedTax year="2060">520.937504</fixedTax>
+                <fixedTax year="2065">542.0498043</fixedTax>
+                <fixedTax year="2070">562.6238212</fixedTax>
+                <fixedTax year="2075">583.0225008</fixedTax>
+                <fixedTax year="2080">603.9874895</fixedTax>
+                <fixedTax year="2085">626.0782247</fixedTax>
+                <fixedTax year="2090">649.409871</fixedTax>
+                <fixedTax year="2095">673.6385441</fixedTax>
+                <fixedTax year="2100">698.3478154</fixedTax>
+            </ghgpolicy>
+        </region>
+        <region name="USA">
+            <ghgpolicy name="GHG">
+                <market>us_can_aus</market>
+                <fixedTax year="2040">441.1323689</fixedTax>
+                <fixedTax year="2045">460.8050373</fixedTax>
+                <fixedTax year="2050">480.0437355</fixedTax>
+                <fixedTax year="2055">500.2572677</fixedTax>
+                <fixedTax year="2060">520.937504</fixedTax>
+                <fixedTax year="2065">542.0498043</fixedTax>
+                <fixedTax year="2070">562.6238212</fixedTax>
+                <fixedTax year="2075">583.0225008</fixedTax>
+                <fixedTax year="2080">603.9874895</fixedTax>
+                <fixedTax year="2085">626.0782247</fixedTax>
+                <fixedTax year="2090">649.409871</fixedTax>
+                <fixedTax year="2095">673.6385441</fixedTax>
+                <fixedTax year="2100">698.3478154</fixedTax>
+            </ghgpolicy>
+        </region>
+        <region name="Japan">
+            <ghgpolicy name="GHG">
+                <market>jap_kor</market>
+                <fixedTax year="2040">370.0435772</fixedTax>
+                <fixedTax year="2045">394.8555318</fixedTax>
+                <fixedTax year="2050">421.5940729</fixedTax>
+                <fixedTax year="2055">448.7101723</fixedTax>
+                <fixedTax year="2060">475.7922628</fixedTax>
+                <fixedTax year="2065">503.6792855</fixedTax>
+                <fixedTax year="2070">532.2661502</fixedTax>
+                <fixedTax year="2075">561.2576071</fixedTax>
+                <fixedTax year="2080">590.1772559</fixedTax>
+                <fixedTax year="2085">618.8839352</fixedTax>
+                <fixedTax year="2090">647.3098309</fixedTax>
+                <fixedTax year="2095">675.2615087</fixedTax>
+                <fixedTax year="2100">702.2760226</fixedTax>
+            </ghgpolicy>
+        </region>
+        <region name="South Korea">
+            <ghgpolicy name="GHG">
+                <market>jap_kor</market>
+                <fixedTax year="2040">370.0435772</fixedTax>
+                <fixedTax year="2045">394.8555318</fixedTax>
+                <fixedTax year="2050">421.5940729</fixedTax>
+                <fixedTax year="2055">448.7101723</fixedTax>
+                <fixedTax year="2060">475.7922628</fixedTax>
+                <fixedTax year="2065">503.6792855</fixedTax>
+                <fixedTax year="2070">532.2661502</fixedTax>
+                <fixedTax year="2075">561.2576071</fixedTax>
+                <fixedTax year="2080">590.1772559</fixedTax>
+                <fixedTax year="2085">618.8839352</fixedTax>
+                <fixedTax year="2090">647.3098309</fixedTax>
+                <fixedTax year="2095">675.2615087</fixedTax>
+                <fixedTax year="2100">702.2760226</fixedTax>
+            </ghgpolicy>
+        </region>
+        <region name="China">
+            <ghgpolicy name="GHG">
+                <market>chn</market>
+                <fixedTax year="2040">69.88469927</fixedTax>
+                <fixedTax year="2045">77.93943788</fixedTax>
+                <fixedTax year="2050">86.49279849</fixedTax>
+                <fixedTax year="2055">95.40339016</fixedTax>
+                <fixedTax year="2060">105.3276091</fixedTax>
+                <fixedTax year="2065">116.0878679</fixedTax>
+                <fixedTax year="2070">126.6456871</fixedTax>
+                <fixedTax year="2075">136.7626377</fixedTax>
+                <fixedTax year="2080">146.7922206</fixedTax>
+                <fixedTax year="2085">156.9639265</fixedTax>
+                <fixedTax year="2090">167.3202965</fixedTax>
+                <fixedTax year="2095">177.7392663</fixedTax>
+                <fixedTax year="2100">188.1009104</fixedTax>
+            </ghgpolicy>
+        </region>
+        <region name="Taiwan">
+            <ghgpolicy name="GHG">
+                <market>chn</market>
+                <fixedTax year="2040">69.88469927</fixedTax>
+                <fixedTax year="2045">77.93943788</fixedTax>
+                <fixedTax year="2050">86.49279849</fixedTax>
+                <fixedTax year="2055">95.40339016</fixedTax>
+                <fixedTax year="2060">105.3276091</fixedTax>
+                <fixedTax year="2065">116.0878679</fixedTax>
+                <fixedTax year="2070">126.6456871</fixedTax>
+                <fixedTax year="2075">136.7626377</fixedTax>
+                <fixedTax year="2080">146.7922206</fixedTax>
+                <fixedTax year="2085">156.9639265</fixedTax>
+                <fixedTax year="2090">167.3202965</fixedTax>
+                <fixedTax year="2095">177.7392663</fixedTax>
+                <fixedTax year="2100">188.1009104</fixedTax>
+            </ghgpolicy>
+        </region>
+        <region name="India">
+            <ghgpolicy name="GHG">
+                <market>ind</market>
+                <fixedTax year="2040">1.196291689</fixedTax>
+                <fixedTax year="2045">1.410288001</fixedTax>
+                <fixedTax year="2050">1.646027141</fixedTax>
+                <fixedTax year="2055">1.905784816</fixedTax>
+                <fixedTax year="2060">2.189798906</fixedTax>
+                <fixedTax year="2065">2.49812763</fixedTax>
+                <fixedTax year="2070">2.823530921</fixedTax>
+                <fixedTax year="2075">3.168908154</fixedTax>
+                <fixedTax year="2080">3.527793131</fixedTax>
+                <fixedTax year="2085">3.897929729</fixedTax>
+                <fixedTax year="2090">4.277456406</fixedTax>
+                <fixedTax year="2095">4.666612318</fixedTax>
+                <fixedTax year="2100">5.066537105</fixedTax>
+            </ghgpolicy>
+        </region>
+        <region name="South Asia">
+            <ghgpolicy name="GHG">
+                <market>ind</market>
+                <fixedTax year="2040">1.196291689</fixedTax>
+                <fixedTax year="2045">1.410288001</fixedTax>
+                <fixedTax year="2050">1.646027141</fixedTax>
+                <fixedTax year="2055">1.905784816</fixedTax>
+                <fixedTax year="2060">2.189798906</fixedTax>
+                <fixedTax year="2065">2.49812763</fixedTax>
+                <fixedTax year="2070">2.823530921</fixedTax>
+                <fixedTax year="2075">3.168908154</fixedTax>
+                <fixedTax year="2080">3.527793131</fixedTax>
+                <fixedTax year="2085">3.897929729</fixedTax>
+                <fixedTax year="2090">4.277456406</fixedTax>
+                <fixedTax year="2095">4.666612318</fixedTax>
+                <fixedTax year="2100">5.066537105</fixedTax>
+            </ghgpolicy>
+        </region>
+        <region name="Southeast Asia">
+            <ghgpolicy name="GHG">
+                <market>se asia</market>
+                <fixedTax year="2040">1.149028267</fixedTax>
+                <fixedTax year="2045">1.301373305</fixedTax>
+                <fixedTax year="2050">1.455285142</fixedTax>
+                <fixedTax year="2055">1.618366615</fixedTax>
+                <fixedTax year="2060">1.790022445</fixedTax>
+                <fixedTax year="2065">1.968003415</fixedTax>
+                <fixedTax year="2070">2.151939034</fixedTax>
+                <fixedTax year="2075">2.341522299</fixedTax>
+                <fixedTax year="2080">2.535155637</fixedTax>
+                <fixedTax year="2085">2.732791178</fixedTax>
+                <fixedTax year="2090">2.933326005</fixedTax>
+                <fixedTax year="2095">3.135865436</fixedTax>
+                <fixedTax year="2100">3.339198073</fixedTax>
+            </ghgpolicy>
+        </region>
+        <region name="Indonesia">
+            <ghgpolicy name="GHG">
+                <market>se asia</market>
+                <fixedTax year="2040">1.149028267</fixedTax>
+                <fixedTax year="2045">1.301373305</fixedTax>
+                <fixedTax year="2050">1.455285142</fixedTax>
+                <fixedTax year="2055">1.618366615</fixedTax>
+                <fixedTax year="2060">1.790022445</fixedTax>
+                <fixedTax year="2065">1.968003415</fixedTax>
+                <fixedTax year="2070">2.151939034</fixedTax>
+                <fixedTax year="2075">2.341522299</fixedTax>
+                <fixedTax year="2080">2.535155637</fixedTax>
+                <fixedTax year="2085">2.732791178</fixedTax>
+                <fixedTax year="2090">2.933326005</fixedTax>
+                <fixedTax year="2095">3.135865436</fixedTax>
+                <fixedTax year="2100">3.339198073</fixedTax>
+            </ghgpolicy>
+        </region>
+        <region name="Russia">
+            <ghgpolicy name="GHG">
+                <market>rus_ca</market>
+                <fixedTax year="2040">244.4186562</fixedTax>
+                <fixedTax year="2045">266.8922748</fixedTax>
+                <fixedTax year="2050">289.1844737</fixedTax>
+                <fixedTax year="2055">314.2127984</fixedTax>
+                <fixedTax year="2060">343.777198</fixedTax>
+                <fixedTax year="2065">376.2600881</fixedTax>
+                <fixedTax year="2070">411.0113854</fixedTax>
+                <fixedTax year="2075">446.9130124</fixedTax>
+                <fixedTax year="2080">484.020923</fixedTax>
+                <fixedTax year="2085">523.3543409</fixedTax>
+                <fixedTax year="2090">566.0780097</fixedTax>
+                <fixedTax year="2095">612.5221123</fixedTax>
+                <fixedTax year="2100">662.2157934</fixedTax>
+            </ghgpolicy>
+        </region>
+        <region name="Central Asia">
+            <ghgpolicy name="GHG">
+                <market>rus_ca</market>
+                <fixedTax year="2040">244.4186562</fixedTax>
+                <fixedTax year="2045">266.8922748</fixedTax>
+                <fixedTax year="2050">289.1844737</fixedTax>
+                <fixedTax year="2055">314.2127984</fixedTax>
+                <fixedTax year="2060">343.777198</fixedTax>
+                <fixedTax year="2065">376.2600881</fixedTax>
+                <fixedTax year="2070">411.0113854</fixedTax>
+                <fixedTax year="2075">446.9130124</fixedTax>
+                <fixedTax year="2080">484.020923</fixedTax>
+                <fixedTax year="2085">523.3543409</fixedTax>
+                <fixedTax year="2090">566.0780097</fixedTax>
+                <fixedTax year="2095">612.5221123</fixedTax>
+                <fixedTax year="2100">662.2157934</fixedTax>
+            </ghgpolicy>
+        </region>
+        <region name="Austria">
+            <ghgpolicy name="GHG">
+                <market>Austria</market>
+                <fixedTax year="2040">558.1008979</fixedTax>
+                <fixedTax year="2045">586.7108362</fixedTax>
+                <fixedTax year="2050">615.0767663</fixedTax>
+                <fixedTax year="2055">644.6442665</fixedTax>
+                <fixedTax year="2060">676.5255363</fixedTax>
+                <fixedTax year="2065">709.4640095</fixedTax>
+                <fixedTax year="2070">741.3640782</fixedTax>
+                <fixedTax year="2075">769.5693839</fixedTax>
+                <fixedTax year="2080">797.1214524</fixedTax>
+                <fixedTax year="2085">821.3498912</fixedTax>
+                <fixedTax year="2090">841.9098655</fixedTax>
+                <fixedTax year="2095">858.9493541</fixedTax>
+                <fixedTax year="2100">872.8445931</fixedTax>
+            </ghgpolicy>
+        </region>
+        <region name="Belgium">
+            <ghgpolicy name="GHG">
+                <market>Belgium</market>
+                <fixedTax year="2040">617.4640818</fixedTax>
+                <fixedTax year="2045">642.4766006</fixedTax>
+                <fixedTax year="2050">668.588401</fixedTax>
+                <fixedTax year="2055">697.355722</fixedTax>
+                <fixedTax year="2060">729.5112583</fixedTax>
+                <fixedTax year="2065">763.9609184</fixedTax>
+                <fixedTax year="2070">797.2186845</fixedTax>
+                <fixedTax year="2075">827.9984817</fixedTax>
+                <fixedTax year="2080">859.2675199</fixedTax>
+                <fixedTax year="2085">890.3801436</fixedTax>
+                <fixedTax year="2090">921.2052221</fixedTax>
+                <fixedTax year="2095">950.9650216</fixedTax>
+                <fixedTax year="2100">978.9501247</fixedTax>
+            </ghgpolicy>
+        </region>
+        <region name="Bulgaria">
+            <ghgpolicy name="GHG">
+                <market>Bulgaria</market>
+                <fixedTax year="2040">348.1422702</fixedTax>
+                <fixedTax year="2045">381.6699415</fixedTax>
+                <fixedTax year="2050">413.8942197</fixedTax>
+                <fixedTax year="2055">447.2941375</fixedTax>
+                <fixedTax year="2060">482.9880714</fixedTax>
+                <fixedTax year="2065">518.1979952</fixedTax>
+                <fixedTax year="2070">550.924445</fixedTax>
+                <fixedTax year="2075">581.0900834</fixedTax>
+                <fixedTax year="2080">610.6736725</fixedTax>
+                <fixedTax year="2085">638.8193795</fixedTax>
+                <fixedTax year="2090">666.4462839</fixedTax>
+                <fixedTax year="2095">694.0820233</fixedTax>
+                <fixedTax year="2100">722.089789</fixedTax>
+            </ghgpolicy>
+        </region>
+        <region name="Croatia">
+            <ghgpolicy name="GHG">
+                <market>Croatia</market>
+                <fixedTax year="2040">534.4679317</fixedTax>
+                <fixedTax year="2045">567.6170302</fixedTax>
+                <fixedTax year="2050">595.6862332</fixedTax>
+                <fixedTax year="2055">620.0582094</fixedTax>
+                <fixedTax year="2060">643.6205618</fixedTax>
+                <fixedTax year="2065">667.1504333</fixedTax>
+                <fixedTax year="2070">690.2104249</fixedTax>
+                <fixedTax year="2075">710.9056118</fixedTax>
+                <fixedTax year="2080">732.5689562</fixedTax>
+                <fixedTax year="2085">753.1357764</fixedTax>
+                <fixedTax year="2090">773.1158714</fixedTax>
+                <fixedTax year="2095">793.662709</fixedTax>
+                <fixedTax year="2100">813.884398</fixedTax>
+            </ghgpolicy>
+        </region>
+        <region name="Cyprus">
+            <ghgpolicy name="GHG">
+                <market>Cyprus</market>
+                <fixedTax year="2040">635.9370022</fixedTax>
+                <fixedTax year="2045">697.8208139</fixedTax>
+                <fixedTax year="2050">758.9014198</fixedTax>
+                <fixedTax year="2055">819.9917736</fixedTax>
+                <fixedTax year="2060">885.5429667</fixedTax>
+                <fixedTax year="2065">956.1841679</fixedTax>
+                <fixedTax year="2070">1028.444433</fixedTax>
+                <fixedTax year="2075">1098.078878</fixedTax>
+                <fixedTax year="2080">1163.789104</fixedTax>
+                <fixedTax year="2085">1223.479758</fixedTax>
+                <fixedTax year="2090">1278.272553</fixedTax>
+                <fixedTax year="2095">1328.822877</fixedTax>
+                <fixedTax year="2100">1377.237331</fixedTax>
+            </ghgpolicy>
+        </region>
+        <region name="Czech Republic">
+            <ghgpolicy name="GHG">
+                <market>Czech Republic</market>
+                <fixedTax year="2040">388.5946071</fixedTax>
+                <fixedTax year="2045">411.7165379</fixedTax>
+                <fixedTax year="2050">433.2512353</fixedTax>
+                <fixedTax year="2055">455.7097289</fixedTax>
+                <fixedTax year="2060">480.9263343</fixedTax>
+                <fixedTax year="2065">507.0026206</fixedTax>
+                <fixedTax year="2070">530.9948895</fixedTax>
+                <fixedTax year="2075">550.9177325</fixedTax>
+                <fixedTax year="2080">569.1530901</fixedTax>
+                <fixedTax year="2085">584.6737928</fixedTax>
+                <fixedTax year="2090">598.3876887</fixedTax>
+                <fixedTax year="2095">610.843275</fixedTax>
+                <fixedTax year="2100">621.8272378</fixedTax>
+            </ghgpolicy>
+        </region>
+        <region name="Denmark">
+            <ghgpolicy name="GHG">
+                <market>Denmark</market>
+                <fixedTax year="2040">360.7211229</fixedTax>
+                <fixedTax year="2045">383.185708</fixedTax>
+                <fixedTax year="2050">407.1671723</fixedTax>
+                <fixedTax year="2055">430.9223474</fixedTax>
+                <fixedTax year="2060">453.7425904</fixedTax>
+                <fixedTax year="2065">477.445577</fixedTax>
+                <fixedTax year="2070">501.8097275</fixedTax>
+                <fixedTax year="2075">524.1087236</fixedTax>
+                <fixedTax year="2080">546.5752732</fixedTax>
+                <fixedTax year="2085">567.6168349</fixedTax>
+                <fixedTax year="2090">586.4702911</fixedTax>
+                <fixedTax year="2095">602.3723871</fixedTax>
+                <fixedTax year="2100">615.4983029</fixedTax>
+            </ghgpolicy>
+        </region>
+        <region name="Estonia">
+            <ghgpolicy name="GHG">
+                <market>Estonia</market>
+                <fixedTax year="2040">72.09292929</fixedTax>
+                <fixedTax year="2045">75.31069006</fixedTax>
+                <fixedTax year="2050">77.68487995</fixedTax>
+                <fixedTax year="2055">79.77559817</fixedTax>
+                <fixedTax year="2060">82.411618</fixedTax>
+                <fixedTax year="2065">85.42661003</fixedTax>
+                <fixedTax year="2070">87.92865299</fixedTax>
+                <fixedTax year="2075">88.90479684</fixedTax>
+                <fixedTax year="2080">90.26199442</fixedTax>
+                <fixedTax year="2085">91.12326596</fixedTax>
+                <fixedTax year="2090">91.62550213</fixedTax>
+                <fixedTax year="2095">91.66750368</fixedTax>
+                <fixedTax year="2100">91.42567792</fixedTax>
+            </ghgpolicy>
+        </region>
+        <region name="Finland">
+            <ghgpolicy name="GHG">
+                <market>Finland</market>
+                <fixedTax year="2040">413.0278316</fixedTax>
+                <fixedTax year="2045">438.9617355</fixedTax>
+                <fixedTax year="2050">466.5136234</fixedTax>
+                <fixedTax year="2055">497.2683065</fixedTax>
+                <fixedTax year="2060">531.1850768</fixedTax>
+                <fixedTax year="2065">568.2376861</fixedTax>
+                <fixedTax year="2070">606.1531663</fixedTax>
+                <fixedTax year="2075">644.7146958</fixedTax>
+                <fixedTax year="2080">682.4092976</fixedTax>
+                <fixedTax year="2085">721.0985584</fixedTax>
+                <fixedTax year="2090">760.0269784</fixedTax>
+                <fixedTax year="2095">798.1675454</fixedTax>
+                <fixedTax year="2100">834.2458584</fixedTax>
+            </ghgpolicy>
+        </region>
+        <region name="France">
+            <ghgpolicy name="GHG">
+                <market>France</market>
+                <fixedTax year="2040">530.3715888</fixedTax>
+                <fixedTax year="2045">561.5566125</fixedTax>
+                <fixedTax year="2050">595.473846</fixedTax>
+                <fixedTax year="2055">633.0906056</fixedTax>
+                <fixedTax year="2060">673.6583959</fixedTax>
+                <fixedTax year="2065">714.7939153</fixedTax>
+                <fixedTax year="2070">755.5854203</fixedTax>
+                <fixedTax year="2075">798.3111457</fixedTax>
+                <fixedTax year="2080">841.8953004</fixedTax>
+                <fixedTax year="2085">887.9272244</fixedTax>
+                <fixedTax year="2090">935.6326937</fixedTax>
+                <fixedTax year="2095">983.9754025</fixedTax>
+                <fixedTax year="2100">1031.452882</fixedTax>
+            </ghgpolicy>
+        </region>
+        <region name="Germany">
+            <ghgpolicy name="GHG">
+                <market>Germany</market>
+                <fixedTax year="2040">407.2347507</fixedTax>
+                <fixedTax year="2045">431.7808217</fixedTax>
+                <fixedTax year="2050">455.7884003</fixedTax>
+                <fixedTax year="2055">479.2363985</fixedTax>
+                <fixedTax year="2060">502.8341702</fixedTax>
+                <fixedTax year="2065">526.0063423</fixedTax>
+                <fixedTax year="2070">548.6481696</fixedTax>
+                <fixedTax year="2075">567.8095957</fixedTax>
+                <fixedTax year="2080">587.3017721</fixedTax>
+                <fixedTax year="2085">603.5166386</fixedTax>
+                <fixedTax year="2090">616.4090492</fixedTax>
+                <fixedTax year="2095">626.4442691</fixedTax>
+                <fixedTax year="2100">634.1274145</fixedTax>
+            </ghgpolicy>
+        </region>
+        <region name="Greece">
+            <ghgpolicy name="GHG">
+                <market>Greece</market>
+                <fixedTax year="2040">557.1865491</fixedTax>
+                <fixedTax year="2045">616.8661698</fixedTax>
+                <fixedTax year="2050">679.747009</fixedTax>
+                <fixedTax year="2055">748.8737501</fixedTax>
+                <fixedTax year="2060">823.3373592</fixedTax>
+                <fixedTax year="2065">897.5331408</fixedTax>
+                <fixedTax year="2070">965.3291631</fixedTax>
+                <fixedTax year="2075">1022.17265</fixedTax>
+                <fixedTax year="2080">1071.001185</fixedTax>
+                <fixedTax year="2085">1110.905554</fixedTax>
+                <fixedTax year="2090">1143.563109</fixedTax>
+                <fixedTax year="2095">1169.921022</fixedTax>
+                <fixedTax year="2100">1188.954163</fixedTax>
+            </ghgpolicy>
+        </region>
+        <region name="Hungary">
+            <ghgpolicy name="GHG">
+                <market>Hungary</market>
+                <fixedTax year="2040">513.8710641</fixedTax>
+                <fixedTax year="2045">547.4368474</fixedTax>
+                <fixedTax year="2050">575.5989838</fixedTax>
+                <fixedTax year="2055">599.070338</fixedTax>
+                <fixedTax year="2060">621.3906166</fixedTax>
+                <fixedTax year="2065">642.6105963</fixedTax>
+                <fixedTax year="2070">660.4884127</fixedTax>
+                <fixedTax year="2075">669.8329091</fixedTax>
+                <fixedTax year="2080">679.1867579</fixedTax>
+                <fixedTax year="2085">684.0946862</fixedTax>
+                <fixedTax year="2090">684.9209844</fixedTax>
+                <fixedTax year="2095">682.224977</fixedTax>
+                <fixedTax year="2100">676.5864061</fixedTax>
+            </ghgpolicy>
+        </region>
+        <region name="Ireland">
+            <ghgpolicy name="GHG">
+                <market>Ireland</market>
+                <fixedTax year="2040">578.1677005</fixedTax>
+                <fixedTax year="2045">634.5590934</fixedTax>
+                <fixedTax year="2050">703.786662</fixedTax>
+                <fixedTax year="2055">778.134025</fixedTax>
+                <fixedTax year="2060">853.1402342</fixedTax>
+                <fixedTax year="2065">924.9610709</fixedTax>
+                <fixedTax year="2070">989.1602022</fixedTax>
+                <fixedTax year="2075">1047.35077</fixedTax>
+                <fixedTax year="2080">1094.983767</fixedTax>
+                <fixedTax year="2085">1139.907472</fixedTax>
+                <fixedTax year="2090">1184.813579</fixedTax>
+                <fixedTax year="2095">1229.382292</fixedTax>
+                <fixedTax year="2100">1270.16059</fixedTax>
+            </ghgpolicy>
+        </region>
+        <region name="Italy">
+            <ghgpolicy name="GHG">
+                <market>Italy</market>
+                <fixedTax year="2040">533.1182631</fixedTax>
+                <fixedTax year="2045">567.4643827</fixedTax>
+                <fixedTax year="2050">604.9505126</fixedTax>
+                <fixedTax year="2055">645.1606042</fixedTax>
+                <fixedTax year="2060">687.0831394</fixedTax>
+                <fixedTax year="2065">727.8192339</fixedTax>
+                <fixedTax year="2070">764.0384633</fixedTax>
+                <fixedTax year="2075">792.2331054</fixedTax>
+                <fixedTax year="2080">820.3018217</fixedTax>
+                <fixedTax year="2085">847.1022328</fixedTax>
+                <fixedTax year="2090">873.1634859</fixedTax>
+                <fixedTax year="2095">897.3790722</fixedTax>
+                <fixedTax year="2100">917.9112497</fixedTax>
+            </ghgpolicy>
+        </region>
+        <region name="Latvia">
+            <ghgpolicy name="GHG">
+                <market>Latvia</market>
+                <fixedTax year="2040">575.7634719</fixedTax>
+                <fixedTax year="2045">616.3500711</fixedTax>
+                <fixedTax year="2050">655.5669244</fixedTax>
+                <fixedTax year="2055">696.8098321</fixedTax>
+                <fixedTax year="2060">748.6449135</fixedTax>
+                <fixedTax year="2065">803.2926329</fixedTax>
+                <fixedTax year="2070">855.2774152</fixedTax>
+                <fixedTax year="2075">902.109945</fixedTax>
+                <fixedTax year="2080">948.0780456</fixedTax>
+                <fixedTax year="2085">989.4024208</fixedTax>
+                <fixedTax year="2090">1026.122207</fixedTax>
+                <fixedTax year="2095">1057.411963</fixedTax>
+                <fixedTax year="2100">1085.311284</fixedTax>
+            </ghgpolicy>
+        </region>
+        <region name="Lithuania">
+            <ghgpolicy name="GHG">
+                <market>Lithuania</market>
+                <fixedTax year="2040">365.2436053</fixedTax>
+                <fixedTax year="2045">385.9178498</fixedTax>
+                <fixedTax year="2050">401.4576123</fixedTax>
+                <fixedTax year="2055">414.2563169</fixedTax>
+                <fixedTax year="2060">428.3019167</fixedTax>
+                <fixedTax year="2065">443.706466</fixedTax>
+                <fixedTax year="2070">459.3355959</fixedTax>
+                <fixedTax year="2075">469.9296105</fixedTax>
+                <fixedTax year="2080">482.3076524</fixedTax>
+                <fixedTax year="2085">492.7861525</fixedTax>
+                <fixedTax year="2090">501.6212011</fixedTax>
+                <fixedTax year="2095">507.6496461</fixedTax>
+                <fixedTax year="2100">511.9523399</fixedTax>
+            </ghgpolicy>
+        </region>
+        <region name="Luxembourg">
+            <ghgpolicy name="GHG">
+                <market>Luxembourg</market>
+                <fixedTax year="2040">183.6429424</fixedTax>
+                <fixedTax year="2045">182.012024</fixedTax>
+                <fixedTax year="2050">180.1525594</fixedTax>
+                <fixedTax year="2055">178.5790697</fixedTax>
+                <fixedTax year="2060">178.1565932</fixedTax>
+                <fixedTax year="2065">178.5460765</fixedTax>
+                <fixedTax year="2070">179.4698799</fixedTax>
+                <fixedTax year="2075">178.89413</fixedTax>
+                <fixedTax year="2080">179.7657949</fixedTax>
+                <fixedTax year="2085">180.5543449</fixedTax>
+                <fixedTax year="2090">181.2204479</fixedTax>
+                <fixedTax year="2095">181.3457368</fixedTax>
+                <fixedTax year="2100">181.2860874</fixedTax>
+            </ghgpolicy>
+        </region>
+        <region name="Malta">
+            <ghgpolicy name="GHG">
+                <market>Malta</market>
+                <fixedTax year="2040">699.0538871</fixedTax>
+                <fixedTax year="2045">714.4853437</fixedTax>
+                <fixedTax year="2050">723.0258182</fixedTax>
+                <fixedTax year="2055">729.1392113</fixedTax>
+                <fixedTax year="2060">738.7306611</fixedTax>
+                <fixedTax year="2065">749.4159846</fixedTax>
+                <fixedTax year="2070">763.7822327</fixedTax>
+                <fixedTax year="2075">775.824867</fixedTax>
+                <fixedTax year="2080">789.1496616</fixedTax>
+                <fixedTax year="2085">802.6635978</fixedTax>
+                <fixedTax year="2090">815.9395492</fixedTax>
+                <fixedTax year="2095">830.1572824</fixedTax>
+                <fixedTax year="2100">846.243871</fixedTax>
+            </ghgpolicy>
+        </region>
+        <region name="Netherlands">
+            <ghgpolicy name="GHG">
+                <market>Netherlands</market>
+                <fixedTax year="2040">596.5412202</fixedTax>
+                <fixedTax year="2045">629.6880805</fixedTax>
+                <fixedTax year="2050">661.7295986</fixedTax>
+                <fixedTax year="2055">691.8759869</fixedTax>
+                <fixedTax year="2060">719.558277</fixedTax>
+                <fixedTax year="2065">745.5522052</fixedTax>
+                <fixedTax year="2070">769.6997327</fixedTax>
+                <fixedTax year="2075">790.8705221</fixedTax>
+                <fixedTax year="2080">813.963958</fixedTax>
+                <fixedTax year="2085">835.4149828</fixedTax>
+                <fixedTax year="2090">853.9334657</fixedTax>
+                <fixedTax year="2095">868.4793252</fixedTax>
+                <fixedTax year="2100">878.6910077</fixedTax>
+            </ghgpolicy>
+        </region>
+        <region name="Poland">
+            <ghgpolicy name="GHG">
+                <market>Poland</market>
+                <fixedTax year="2040">533.3557175</fixedTax>
+                <fixedTax year="2045">572.424175</fixedTax>
+                <fixedTax year="2050">605.550953</fixedTax>
+                <fixedTax year="2055">635.7675219</fixedTax>
+                <fixedTax year="2060">665.98484</fixedTax>
+                <fixedTax year="2065">695.9047571</fixedTax>
+                <fixedTax year="2070">722.1570476</fixedTax>
+                <fixedTax year="2075">740.7648327</fixedTax>
+                <fixedTax year="2080">758.0600184</fixedTax>
+                <fixedTax year="2085">771.0509403</fixedTax>
+                <fixedTax year="2090">781.7727309</fixedTax>
+                <fixedTax year="2095">791.0276491</fixedTax>
+                <fixedTax year="2100">799.0038991</fixedTax>
+            </ghgpolicy>
+        </region>
+        <region name="Portugal">
+            <ghgpolicy name="GHG">
+                <market>Portugal</market>
+                <fixedTax year="2040">549.4463737</fixedTax>
+                <fixedTax year="2045">602.6367057</fixedTax>
+                <fixedTax year="2050">658.9091784</fixedTax>
+                <fixedTax year="2055">716.343735</fixedTax>
+                <fixedTax year="2060">772.230599</fixedTax>
+                <fixedTax year="2065">825.389251</fixedTax>
+                <fixedTax year="2070">873.0263126</fixedTax>
+                <fixedTax year="2075">911.6031614</fixedTax>
+                <fixedTax year="2080">944.0341972</fixedTax>
+                <fixedTax year="2085">969.2326063</fixedTax>
+                <fixedTax year="2090">988.0731593</fixedTax>
+                <fixedTax year="2095">999.770911</fixedTax>
+                <fixedTax year="2100">1003.273854</fixedTax>
+            </ghgpolicy>
+        </region>
+        <region name="Romania">
+            <ghgpolicy name="GHG">
+                <market>Romania</market>
+                <fixedTax year="2040">249.886158</fixedTax>
+                <fixedTax year="2045">268.3840092</fixedTax>
+                <fixedTax year="2050">284.180153</fixedTax>
+                <fixedTax year="2055">298.9177578</fixedTax>
+                <fixedTax year="2060">313.6259249</fixedTax>
+                <fixedTax year="2065">327.5222326</fixedTax>
+                <fixedTax year="2070">339.1619117</fixedTax>
+                <fixedTax year="2075">347.75217</fixedTax>
+                <fixedTax year="2080">356.6096808</fixedTax>
+                <fixedTax year="2085">363.9307067</fixedTax>
+                <fixedTax year="2090">370.4371202</fixedTax>
+                <fixedTax year="2095">376.26907</fixedTax>
+                <fixedTax year="2100">381.3848763</fixedTax>
+            </ghgpolicy>
+        </region>
+        <region name="Slovakia">
+            <ghgpolicy name="GHG">
+                <market>Slovakia</market>
+                <fixedTax year="2040">504.4560056</fixedTax>
+                <fixedTax year="2045">547.4566587</fixedTax>
+                <fixedTax year="2050">588.3932207</fixedTax>
+                <fixedTax year="2055">629.4502327</fixedTax>
+                <fixedTax year="2060">672.8544626</fixedTax>
+                <fixedTax year="2065">718.7326845</fixedTax>
+                <fixedTax year="2070">763.7325003</fixedTax>
+                <fixedTax year="2075">800.3253573</fixedTax>
+                <fixedTax year="2080">835.351363</fixedTax>
+                <fixedTax year="2085">864.877611</fixedTax>
+                <fixedTax year="2090">889.9371057</fixedTax>
+                <fixedTax year="2095">912.0009735</fixedTax>
+                <fixedTax year="2100">930.8369491</fixedTax>
+            </ghgpolicy>
+        </region>
+        <region name="Slovenia">
+            <ghgpolicy name="GHG">
+                <market>Slovenia</market>
+                <fixedTax year="2040">530.8756329</fixedTax>
+                <fixedTax year="2045">555.0656663</fixedTax>
+                <fixedTax year="2050">581.1519204</fixedTax>
+                <fixedTax year="2055">610.39217</fixedTax>
+                <fixedTax year="2060">641.9570259</fixedTax>
+                <fixedTax year="2065">671.793106</fixedTax>
+                <fixedTax year="2070">697.63312</fixedTax>
+                <fixedTax year="2075">715.4624107</fixedTax>
+                <fixedTax year="2080">732.698414</fixedTax>
+                <fixedTax year="2085">746.3031238</fixedTax>
+                <fixedTax year="2090">757.1970029</fixedTax>
+                <fixedTax year="2095">766.421589</fixedTax>
+                <fixedTax year="2100">772.9509102</fixedTax>
+            </ghgpolicy>
+        </region>
+        <region name="Spain">
+            <ghgpolicy name="GHG">
+                <market>Spain</market>
+                <fixedTax year="2040">561.829546</fixedTax>
+                <fixedTax year="2045">608.6727264</fixedTax>
+                <fixedTax year="2050">662.8490361</fixedTax>
+                <fixedTax year="2055">724.2507213</fixedTax>
+                <fixedTax year="2060">792.12313</fixedTax>
+                <fixedTax year="2065">860.5645186</fixedTax>
+                <fixedTax year="2070">923.0331451</fixedTax>
+                <fixedTax year="2075">981.5815938</fixedTax>
+                <fixedTax year="2080">1031.256261</fixedTax>
+                <fixedTax year="2085">1077.194661</fixedTax>
+                <fixedTax year="2090">1122.020451</fixedTax>
+                <fixedTax year="2095">1165.104151</fixedTax>
+                <fixedTax year="2100">1203.741251</fixedTax>
+            </ghgpolicy>
+        </region>
+        <region name="Sweden">
+            <ghgpolicy name="GHG">
+                <market>Sweden</market>
+                <fixedTax year="2040">462.9988003</fixedTax>
+                <fixedTax year="2045">484.3627405</fixedTax>
+                <fixedTax year="2050">504.500366</fixedTax>
+                <fixedTax year="2055">527.059412</fixedTax>
+                <fixedTax year="2060">550.7520154</fixedTax>
+                <fixedTax year="2065">578.0998096</fixedTax>
+                <fixedTax year="2070">606.3868623</fixedTax>
+                <fixedTax year="2075">630.0224987</fixedTax>
+                <fixedTax year="2080">655.4749585</fixedTax>
+                <fixedTax year="2085">680.4989815</fixedTax>
+                <fixedTax year="2090">704.925704</fixedTax>
+                <fixedTax year="2095">728.4057427</fixedTax>
+                <fixedTax year="2100">751.1595873</fixedTax>
+            </ghgpolicy>
+        </region>
+    </world>
+</scenario>

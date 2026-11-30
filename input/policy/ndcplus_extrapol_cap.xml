@@ -1,0 +1,220 @@
+<?xml version="1.0" encoding="UTF-8"?><scenario>
+    <world>
+        <region name="Austria">
+            <ghgpolicy name="GHG">
+                <market>Austria</market>
+                <constraint year="2040">10.13390573</constraint>
+                <constraint year="2045">3.019027238</constraint>
+                <constraint year="2050">1.396487426</constraint>
+            </ghgpolicy>
+        </region>
+        <region name="Belgium">
+            <ghgpolicy name="GHG">
+                <market>Belgium</market>
+                <constraint year="2040">46.63351028</constraint>
+                <constraint year="2045">36.58044232</constraint>
+                <constraint year="2050">33.4408354</constraint>
+            </ghgpolicy>
+        </region>
+        <region name="Bulgaria">
+            <ghgpolicy name="GHG">
+                <market>Bulgaria</market>
+                <constraint year="2040">20.61233069</constraint>
+                <constraint year="2045">14.49557227</constraint>
+                <constraint year="2050">11.76465759</constraint>
+            </ghgpolicy>
+        </region>
+        <region name="Croatia">
+            <ghgpolicy name="GHG">
+                <market>Croatia</market>
+                <constraint year="2040">2.015134292</constraint>
+                <constraint year="2045">-0.023073533</constraint>
+                <constraint year="2050">0.509640458</constraint>
+            </ghgpolicy>
+        </region>
+        <region name="Cyprus">
+            <ghgpolicy name="GHG">
+                <market>Cyprus</market>
+                <constraint year="2040">0.40018698</constraint>
+                <constraint year="2045">0.597280432</constraint>
+                <constraint year="2050">1.075641529</constraint>
+            </ghgpolicy>
+        </region>
+        <region name="Czech Republic">
+            <ghgpolicy name="GHG">
+                <market>Czech Republic</market>
+                <constraint year="2040">46.28919666</constraint>
+                <constraint year="2045">36.61794039</constraint>
+                <constraint year="2050">33.73765002</constraint>
+            </ghgpolicy>
+        </region>
+        <region name="Denmark">
+            <ghgpolicy name="GHG">
+                <market>Denmark</market>
+                <constraint year="2040">20.6763181</constraint>
+                <constraint year="2045">16.8176902</constraint>
+                <constraint year="2050">17.52609294</constraint>
+            </ghgpolicy>
+        </region>
+        <region name="Estonia">
+            <ghgpolicy name="GHG">
+                <market>Estonia</market>
+                <constraint year="2040">17.47908698</constraint>
+                <constraint year="2045">16.27489164</constraint>
+                <constraint year="2050">15.50379315</constraint>
+            </ghgpolicy>
+        </region>
+        <region name="Finland">
+            <ghgpolicy name="GHG">
+                <market>Finland</market>
+                <constraint year="2040">1.334937988</constraint>
+                <constraint year="2045">-13.15582225</constraint>
+                <constraint year="2050">-17.72768356</constraint>
+            </ghgpolicy>
+        </region>
+        <region name="France">
+            <ghgpolicy name="GHG">
+                <market>France</market>
+                <constraint year="2040">100.2302339</constraint>
+                <constraint year="2045">67.941555</constraint>
+                <constraint year="2050">61.82156612</constraint>
+            </ghgpolicy>
+        </region>
+        <region name="Germany">
+            <ghgpolicy name="GHG">
+                <market>Germany</market>
+                <constraint year="2040">339.9810191</constraint>
+                <constraint year="2045">283.3720854</constraint>
+                <constraint year="2050">275.3238953</constraint>
+            </ghgpolicy>
+        </region>
+        <region name="Greece">
+            <ghgpolicy name="GHG">
+                <market>Greece</market>
+                <constraint year="2040">14.22020659</constraint>
+                <constraint year="2045">8.147497534</constraint>
+                <constraint year="2050">11.86317875</constraint>
+            </ghgpolicy>
+        </region>
+        <region name="Hungary">
+            <ghgpolicy name="GHG">
+                <market>Hungary</market>
+                <constraint year="2040">15.30722374</constraint>
+                <constraint year="2045">8.194564228</constraint>
+                <constraint year="2050">5.947688511</constraint>
+            </ghgpolicy>
+        </region>
+        <region name="Ireland">
+            <ghgpolicy name="GHG">
+                <market>Ireland</market>
+                <constraint year="2040">15.35017032</constraint>
+                <constraint year="2045">14.81309802</constraint>
+                <constraint year="2050">19.46723332</constraint>
+            </ghgpolicy>
+        </region>
+        <region name="Italy">
+            <ghgpolicy name="GHG">
+                <market>Italy</market>
+                <constraint year="2040">109.3831084</constraint>
+                <constraint year="2045">79.33199374</constraint>
+                <constraint year="2050">78.24041505</constraint>
+            </ghgpolicy>
+        </region>
+        <region name="Latvia">
+            <ghgpolicy name="GHG">
+                <market>Latvia</market>
+                <constraint year="2040">-1.079117947</constraint>
+                <constraint year="2045">-4.115528599</constraint>
+                <constraint year="2050">-5.102238942</constraint>
+            </ghgpolicy>
+        </region>
+        <region name="Lithuania">
+            <ghgpolicy name="GHG">
+                <market>Lithuania</market>
+                <constraint year="2040">9.34757402</constraint>
+                <constraint year="2045">6.908747921</constraint>
+                <constraint year="2050">6.480182181</constraint>
+            </ghgpolicy>
+        </region>
+        <region name="Luxembourg">
+            <ghgpolicy name="GHG">
+                <market>Luxembourg</market>
+                <constraint year="2040">9.703186686</constraint>
+                <constraint year="2045">10.42798619</constraint>
+                <constraint year="2050">11.52393797</constraint>
+            </ghgpolicy>
+        </region>
+        <region name="Malta">
+            <ghgpolicy name="GHG">
+                <market>Malta</market>
+                <constraint year="2040">2.439804198</constraint>
+                <constraint year="2045">3.048395782</constraint>
+                <constraint year="2050">2.830884508</constraint>
+            </ghgpolicy>
+        </region>
+        <region name="Netherlands">
+            <ghgpolicy name="GHG">
+                <market>Netherlands</market>
+                <constraint year="2040">80.88576138</constraint>
+                <constraint year="2045">66.82979145</constraint>
+                <constraint year="2050">59.13909422</constraint>
+            </ghgpolicy>
+        </region>
+        <region name="Poland">
+            <ghgpolicy name="GHG">
+                <market>Poland</market>
+                <constraint year="2040">86.96732956</constraint>
+                <constraint year="2045">56.79409368</constraint>
+                <constraint year="2050">44.62046734</constraint>
+            </ghgpolicy>
+        </region>
+        <region name="Portugal">
+            <ghgpolicy name="GHG">
+                <market>Portugal</market>
+                <constraint year="2040">10.31094619</constraint>
+                <constraint year="2045">5.722804384</constraint>
+                <constraint year="2050">4.328789666</constraint>
+            </ghgpolicy>
+        </region>
+        <region name="Romania">
+            <ghgpolicy name="GHG">
+                <market>Romania</market>
+                <constraint year="2040">69.20586948</constraint>
+                <constraint year="2045">63.20148233</constraint>
+                <constraint year="2050">60.9807227</constraint>
+            </ghgpolicy>
+        </region>
+        <region name="Slovakia">
+            <ghgpolicy name="GHG">
+                <market>Slovakia</market>
+                <constraint year="2040">10.39660323</constraint>
+                <constraint year="2045">4.310623369</constraint>
+                <constraint year="2050">1.86339606</constraint>
+            </ghgpolicy>
+        </region>
+        <region name="Slovenia">
+            <ghgpolicy name="GHG">
+                <market>Slovenia</market>
+                <constraint year="2040">1.735825735</constraint>
+                <constraint year="2045">-0.051576074</constraint>
+                <constraint year="2050">-0.472347923</constraint>
+            </ghgpolicy>
+        </region>
+        <region name="Spain">
+            <ghgpolicy name="GHG">
+                <market>Spain</market>
+                <constraint year="2040">56.60134948</constraint>
+                <constraint year="2045">45.56332971</constraint>
+                <constraint year="2050">46.52562084</constraint>
+            </ghgpolicy>
+        </region>
+        <region name="Sweden">
+            <ghgpolicy name="GHG">
+                <market>Sweden</market>
+                <constraint year="2040">-2.774445603</constraint>
+                <constraint year="2045">-19.48863008</constraint>
+                <constraint year="2050">-24.96175792</constraint>
+            </ghgpolicy>
+        </region>
+    </world>
+</scenario>

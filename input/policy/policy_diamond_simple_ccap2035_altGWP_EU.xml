@@ -1,0 +1,1761 @@
+<?xml version="1.0" encoding="UTF-8"?><scenario>
+    <world>
+     
+        <region name="Austria">
+            <ghgpolicy name="GHG">
+                <market>Austria</market>
+                <constraint year="2025">56.96293072</constraint>
+                <constraint year="2030">45.59354429</constraint>
+                <constraint year="2035">20.2116609</constraint>
+
+            </ghgpolicy>
+            <linked-ghg-policy name="CO2">
+                <price-adjust fillout="1" year="2025">1</price-adjust>
+                <demand-adjust fillout="1" year="2025">3.666667</demand-adjust>
+                <market>Austria</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tC</price-unit>
+                <output-unit>MTC</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="CH4">
+                <price-adjust fillout="1" year="2025">6.3</price-adjust>
+                <demand-adjust fillout="1" year="2025">23.1</demand-adjust>
+                <market>Austria</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tCH4</price-unit>
+                <output-unit>TgCH4</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="N2O">
+                <price-adjust fillout="1" year="2025">59.625</price-adjust>
+                <demand-adjust fillout="1" year="2025">218.625</demand-adjust>
+                <market>Austria</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tN2O</price-unit>
+                <output-unit>TgN2O</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="CH4_AWB">
+                <price-adjust fillout="1" year="2025">6.3</price-adjust>
+                <demand-adjust fillout="1" year="2025">23.1</demand-adjust>
+                <market>Austria</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tCH4</price-unit>
+                <output-unit>TgCH4</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="CH4_AGR">
+                <price-adjust fillout="1" year="2025">6.3</price-adjust>
+                <demand-adjust fillout="1" year="2025">23.1</demand-adjust>
+                <market>Austria</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tCH4</price-unit>
+                <output-unit>TgCH4</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="N2O_AWB">
+                <price-adjust fillout="1" year="2025">59.625</price-adjust>
+                <demand-adjust fillout="1" year="2025">218.625</demand-adjust>
+                <market>Austria</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tN2O</price-unit>
+                <output-unit>TgN2O</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="N2O_AGR">
+                <price-adjust fillout="1" year="2025">59.625</price-adjust>
+                <demand-adjust fillout="1" year="2025">218.625</demand-adjust>
+                <market>Austria</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tN2O</price-unit>
+                <output-unit>TgN2O</output-unit>
+            </linked-ghg-policy>
+        </region>
+        <region name="Belgium">
+            <ghgpolicy name="GHG">
+                <market>Belgium</market>
+                <constraint year="2025">101.3580251</constraint>
+                <constraint year="2030">76.00222483</constraint>
+                <constraint year="2035">57.00166862</constraint>
+
+            </ghgpolicy>
+            <linked-ghg-policy name="CO2">
+                <price-adjust fillout="1" year="2025">1</price-adjust>
+                <demand-adjust fillout="1" year="2025">3.666667</demand-adjust>
+                <market>Belgium</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tC</price-unit>
+                <output-unit>MTC</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="CH4">
+                <price-adjust fillout="1" year="2025">6.3</price-adjust>
+                <demand-adjust fillout="1" year="2025">23.1</demand-adjust>
+                <market>Belgium</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tCH4</price-unit>
+                <output-unit>TgCH4</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="N2O">
+                <price-adjust fillout="1" year="2025">59.625</price-adjust>
+                <demand-adjust fillout="1" year="2025">218.625</demand-adjust>
+                <market>Belgium</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tN2O</price-unit>
+                <output-unit>TgN2O</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="CH4_AWB">
+                <price-adjust fillout="1" year="2025">6.3</price-adjust>
+                <demand-adjust fillout="1" year="2025">23.1</demand-adjust>
+                <market>Belgium</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tCH4</price-unit>
+                <output-unit>TgCH4</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="CH4_AGR">
+                <price-adjust fillout="1" year="2025">6.3</price-adjust>
+                <demand-adjust fillout="1" year="2025">23.1</demand-adjust>
+                <market>Belgium</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tCH4</price-unit>
+                <output-unit>TgCH4</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="N2O_AWB">
+                <price-adjust fillout="1" year="2025">59.625</price-adjust>
+                <demand-adjust fillout="1" year="2025">218.625</demand-adjust>
+                <market>Belgium</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tN2O</price-unit>
+                <output-unit>TgN2O</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="N2O_AGR">
+                <price-adjust fillout="1" year="2025">59.625</price-adjust>
+                <demand-adjust fillout="1" year="2025">218.625</demand-adjust>
+                <market>Belgium</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tN2O</price-unit>
+                <output-unit>TgN2O</output-unit>
+            </linked-ghg-policy>
+        </region>
+        <region name="Bulgaria">
+            <ghgpolicy name="GHG">
+                <market>Bulgaria</market>
+                <constraint year="2025">41.22266612</constraint>
+                <constraint year="2030">33.76936674</constraint>
+                <constraint year="2035">25.32702505</constraint>
+
+            </ghgpolicy>
+            <linked-ghg-policy name="CO2">
+                <price-adjust fillout="1" year="2025">1</price-adjust>
+                <demand-adjust fillout="1" year="2025">3.666667</demand-adjust>
+                <market>Bulgaria</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tC</price-unit>
+                <output-unit>MTC</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="CH4">
+                <price-adjust fillout="1" year="2025">6.3</price-adjust>
+                <demand-adjust fillout="1" year="2025">23.1</demand-adjust>
+                <market>Bulgaria</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tCH4</price-unit>
+                <output-unit>TgCH4</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="N2O">
+                <price-adjust fillout="1" year="2025">59.625</price-adjust>
+                <demand-adjust fillout="1" year="2025">218.625</demand-adjust>
+                <market>Bulgaria</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tN2O</price-unit>
+                <output-unit>TgN2O</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="CH4_AWB">
+                <price-adjust fillout="1" year="2025">6.3</price-adjust>
+                <demand-adjust fillout="1" year="2025">23.1</demand-adjust>
+                <market>Bulgaria</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tCH4</price-unit>
+                <output-unit>TgCH4</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="CH4_AGR">
+                <price-adjust fillout="1" year="2025">6.3</price-adjust>
+                <demand-adjust fillout="1" year="2025">23.1</demand-adjust>
+                <market>Bulgaria</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tCH4</price-unit>
+                <output-unit>TgCH4</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="N2O_AWB">
+                <price-adjust fillout="1" year="2025">59.625</price-adjust>
+                <demand-adjust fillout="1" year="2025">218.625</demand-adjust>
+                <market>Bulgaria</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tN2O</price-unit>
+                <output-unit>TgN2O</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="N2O_AGR">
+                <price-adjust fillout="1" year="2025">59.625</price-adjust>
+                <demand-adjust fillout="1" year="2025">218.625</demand-adjust>
+                <market>Bulgaria</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tN2O</price-unit>
+                <output-unit>TgN2O</output-unit>
+            </linked-ghg-policy>
+        </region>
+        <region name="Croatia">
+            <ghgpolicy name="GHG">
+                <market>Croatia</market>
+                <constraint year="2025">15.7995511</constraint>
+                <constraint year="2030">9.761510695</constraint>
+                <constraint year="2035">7.321133022</constraint>
+
+            </ghgpolicy>
+            <linked-ghg-policy name="CO2">
+                <price-adjust fillout="1" year="2025">1</price-adjust>
+                <demand-adjust fillout="1" year="2025">3.666667</demand-adjust>
+                <market>Croatia</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tC</price-unit>
+                <output-unit>MTC</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="CH4">
+                <price-adjust fillout="1" year="2025">6.3</price-adjust>
+                <demand-adjust fillout="1" year="2025">23.1</demand-adjust>
+                <market>Croatia</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tCH4</price-unit>
+                <output-unit>TgCH4</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="N2O">
+                <price-adjust fillout="1" year="2025">59.625</price-adjust>
+                <demand-adjust fillout="1" year="2025">218.625</demand-adjust>
+                <market>Croatia</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tN2O</price-unit>
+                <output-unit>TgN2O</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="CH4_AWB">
+                <price-adjust fillout="1" year="2025">6.3</price-adjust>
+                <demand-adjust fillout="1" year="2025">23.1</demand-adjust>
+                <market>Croatia</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tCH4</price-unit>
+                <output-unit>TgCH4</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="CH4_AGR">
+                <price-adjust fillout="1" year="2025">6.3</price-adjust>
+                <demand-adjust fillout="1" year="2025">23.1</demand-adjust>
+                <market>Croatia</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tCH4</price-unit>
+                <output-unit>TgCH4</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="N2O_AWB">
+                <price-adjust fillout="1" year="2025">59.625</price-adjust>
+                <demand-adjust fillout="1" year="2025">218.625</demand-adjust>
+                <market>Croatia</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tN2O</price-unit>
+                <output-unit>TgN2O</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="N2O_AGR">
+                <price-adjust fillout="1" year="2025">59.625</price-adjust>
+                <demand-adjust fillout="1" year="2025">218.625</demand-adjust>
+                <market>Croatia</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tN2O</price-unit>
+                <output-unit>TgN2O</output-unit>
+            </linked-ghg-policy>
+        </region>
+        <region name="Cyprus">
+            <ghgpolicy name="GHG">
+                <market>Cyprus</market>
+                <constraint year="2025">6.644744539</constraint>
+                <constraint year="2030">3.268706618</constraint>
+                <constraint year="2035">2.451529964</constraint>
+
+            </ghgpolicy>
+            <linked-ghg-policy name="CO2">
+                <price-adjust fillout="1" year="2025">1</price-adjust>
+                <demand-adjust fillout="1" year="2025">3.666667</demand-adjust>
+                <market>Cyprus</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tC</price-unit>
+                <output-unit>MTC</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="CH4">
+                <price-adjust fillout="1" year="2025">6.3</price-adjust>
+                <demand-adjust fillout="1" year="2025">23.1</demand-adjust>
+                <market>Cyprus</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tCH4</price-unit>
+                <output-unit>TgCH4</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="N2O">
+                <price-adjust fillout="1" year="2025">59.625</price-adjust>
+                <demand-adjust fillout="1" year="2025">218.625</demand-adjust>
+                <market>Cyprus</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tN2O</price-unit>
+                <output-unit>TgN2O</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="CH4_AWB">
+                <price-adjust fillout="1" year="2025">6.3</price-adjust>
+                <demand-adjust fillout="1" year="2025">23.1</demand-adjust>
+                <market>Cyprus</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tCH4</price-unit>
+                <output-unit>TgCH4</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="CH4_AGR">
+                <price-adjust fillout="1" year="2025">6.3</price-adjust>
+                <demand-adjust fillout="1" year="2025">23.1</demand-adjust>
+                <market>Cyprus</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tCH4</price-unit>
+                <output-unit>TgCH4</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="N2O_AWB">
+                <price-adjust fillout="1" year="2025">59.625</price-adjust>
+                <demand-adjust fillout="1" year="2025">218.625</demand-adjust>
+                <market>Cyprus</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tN2O</price-unit>
+                <output-unit>TgN2O</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="N2O_AGR">
+                <price-adjust fillout="1" year="2025">59.625</price-adjust>
+                <demand-adjust fillout="1" year="2025">218.625</demand-adjust>
+                <market>Cyprus</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tN2O</price-unit>
+                <output-unit>TgN2O</output-unit>
+            </linked-ghg-policy>
+        </region>
+        <region name="Czech Republic">
+            <ghgpolicy name="GHG">
+                <market>Czech Republic</market>
+                <constraint year="2025">92.59044873</constraint>
+                <constraint year="2030">78.21451152</constraint>
+                <constraint year="2035">58.66088364</constraint>
+
+            </ghgpolicy>
+            <linked-ghg-policy name="CO2">
+                <price-adjust fillout="1" year="2025">1</price-adjust>
+                <demand-adjust fillout="1" year="2025">3.666667</demand-adjust>
+                <market>Czech Republic</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tC</price-unit>
+                <output-unit>MTC</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="CH4">
+                <price-adjust fillout="1" year="2025">6.3</price-adjust>
+                <demand-adjust fillout="1" year="2025">23.1</demand-adjust>
+                <market>Czech Republic</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tCH4</price-unit>
+                <output-unit>TgCH4</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="N2O">
+                <price-adjust fillout="1" year="2025">59.625</price-adjust>
+                <demand-adjust fillout="1" year="2025">218.625</demand-adjust>
+                <market>Czech Republic</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tN2O</price-unit>
+                <output-unit>TgN2O</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="CH4_AWB">
+                <price-adjust fillout="1" year="2025">6.3</price-adjust>
+                <demand-adjust fillout="1" year="2025">23.1</demand-adjust>
+                <market>Czech Republic</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tCH4</price-unit>
+                <output-unit>TgCH4</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="CH4_AGR">
+                <price-adjust fillout="1" year="2025">6.3</price-adjust>
+                <demand-adjust fillout="1" year="2025">23.1</demand-adjust>
+                <market>Czech Republic</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tCH4</price-unit>
+                <output-unit>TgCH4</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="N2O_AWB">
+                <price-adjust fillout="1" year="2025">59.625</price-adjust>
+                <demand-adjust fillout="1" year="2025">218.625</demand-adjust>
+                <market>Czech Republic</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tN2O</price-unit>
+                <output-unit>TgN2O</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="N2O_AGR">
+                <price-adjust fillout="1" year="2025">59.625</price-adjust>
+                <demand-adjust fillout="1" year="2025">218.625</demand-adjust>
+                <market>Czech Republic</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tN2O</price-unit>
+                <output-unit>TgN2O</output-unit>
+            </linked-ghg-policy>
+        </region>
+        <region name="Denmark">
+            <ghgpolicy name="GHG">
+                <market>Denmark</market>
+                <constraint year="2025">38.16261002</constraint>
+                <constraint year="2030">34.87069426</constraint>
+                <constraint year="2035">26.15302069</constraint>
+
+            </ghgpolicy>
+            <linked-ghg-policy name="CO2">
+                <price-adjust fillout="1" year="2025">1</price-adjust>
+                <demand-adjust fillout="1" year="2025">3.666667</demand-adjust>
+                <market>Denmark</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tC</price-unit>
+                <output-unit>MTC</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="CH4">
+                <price-adjust fillout="1" year="2025">6.3</price-adjust>
+                <demand-adjust fillout="1" year="2025">23.1</demand-adjust>
+                <market>Denmark</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tCH4</price-unit>
+                <output-unit>TgCH4</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="N2O">
+                <price-adjust fillout="1" year="2025">59.625</price-adjust>
+                <demand-adjust fillout="1" year="2025">218.625</demand-adjust>
+                <market>Denmark</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tN2O</price-unit>
+                <output-unit>TgN2O</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="CH4_AWB">
+                <price-adjust fillout="1" year="2025">6.3</price-adjust>
+                <demand-adjust fillout="1" year="2025">23.1</demand-adjust>
+                <market>Denmark</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tCH4</price-unit>
+                <output-unit>TgCH4</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="CH4_AGR">
+                <price-adjust fillout="1" year="2025">6.3</price-adjust>
+                <demand-adjust fillout="1" year="2025">23.1</demand-adjust>
+                <market>Denmark</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tCH4</price-unit>
+                <output-unit>TgCH4</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="N2O_AWB">
+                <price-adjust fillout="1" year="2025">59.625</price-adjust>
+                <demand-adjust fillout="1" year="2025">218.625</demand-adjust>
+                <market>Denmark</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tN2O</price-unit>
+                <output-unit>TgN2O</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="N2O_AGR">
+                <price-adjust fillout="1" year="2025">59.625</price-adjust>
+                <demand-adjust fillout="1" year="2025">218.625</demand-adjust>
+                <market>Denmark</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tN2O</price-unit>
+                <output-unit>TgN2O</output-unit>
+            </linked-ghg-policy>
+        </region>
+        <region name="Estonia">
+            <ghgpolicy name="GHG">
+                <market>Estonia</market>
+                <constraint year="2025">18.61017386</constraint>
+                <constraint year="2030">18.37679861</constraint>
+                <constraint year="2035">13.78259896</constraint>
+
+            </ghgpolicy>
+            <linked-ghg-policy name="CO2">
+                <price-adjust fillout="1" year="2025">1</price-adjust>
+                <demand-adjust fillout="1" year="2025">3.666667</demand-adjust>
+                <market>Estonia</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tC</price-unit>
+                <output-unit>MTC</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="CH4">
+                <price-adjust fillout="1" year="2025">6.3</price-adjust>
+                <demand-adjust fillout="1" year="2025">23.1</demand-adjust>
+                <market>Estonia</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tCH4</price-unit>
+                <output-unit>TgCH4</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="N2O">
+                <price-adjust fillout="1" year="2025">59.625</price-adjust>
+                <demand-adjust fillout="1" year="2025">218.625</demand-adjust>
+                <market>Estonia</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tN2O</price-unit>
+                <output-unit>TgN2O</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="CH4_AWB">
+                <price-adjust fillout="1" year="2025">6.3</price-adjust>
+                <demand-adjust fillout="1" year="2025">23.1</demand-adjust>
+                <market>Estonia</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tCH4</price-unit>
+                <output-unit>TgCH4</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="CH4_AGR">
+                <price-adjust fillout="1" year="2025">6.3</price-adjust>
+                <demand-adjust fillout="1" year="2025">23.1</demand-adjust>
+                <market>Estonia</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tCH4</price-unit>
+                <output-unit>TgCH4</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="N2O_AWB">
+                <price-adjust fillout="1" year="2025">59.625</price-adjust>
+                <demand-adjust fillout="1" year="2025">218.625</demand-adjust>
+                <market>Estonia</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tN2O</price-unit>
+                <output-unit>TgN2O</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="N2O_AGR">
+                <price-adjust fillout="1" year="2025">59.625</price-adjust>
+                <demand-adjust fillout="1" year="2025">218.625</demand-adjust>
+                <market>Estonia</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tN2O</price-unit>
+                <output-unit>TgN2O</output-unit>
+            </linked-ghg-policy>
+        </region>
+        <region name="Finland">
+            <ghgpolicy name="GHG">
+                <market>Finland</market>
+                <constraint year="2025">36.63332318</constraint>
+                <constraint year="2030">21.14064379</constraint>
+                <constraint year="2035">15.85548284</constraint>
+
+            </ghgpolicy>
+            <linked-ghg-policy name="CO2">
+                <price-adjust fillout="1" year="2025">1</price-adjust>
+                <demand-adjust fillout="1" year="2025">3.666667</demand-adjust>
+                <market>Finland</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tC</price-unit>
+                <output-unit>MTC</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="CH4">
+                <price-adjust fillout="1" year="2025">6.3</price-adjust>
+                <demand-adjust fillout="1" year="2025">23.1</demand-adjust>
+                <market>Finland</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tCH4</price-unit>
+                <output-unit>TgCH4</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="N2O">
+                <price-adjust fillout="1" year="2025">59.625</price-adjust>
+                <demand-adjust fillout="1" year="2025">218.625</demand-adjust>
+                <market>Finland</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tN2O</price-unit>
+                <output-unit>TgN2O</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="CH4_AWB">
+                <price-adjust fillout="1" year="2025">6.3</price-adjust>
+                <demand-adjust fillout="1" year="2025">23.1</demand-adjust>
+                <market>Finland</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tCH4</price-unit>
+                <output-unit>TgCH4</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="CH4_AGR">
+                <price-adjust fillout="1" year="2025">6.3</price-adjust>
+                <demand-adjust fillout="1" year="2025">23.1</demand-adjust>
+                <market>Finland</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tCH4</price-unit>
+                <output-unit>TgCH4</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="N2O_AWB">
+                <price-adjust fillout="1" year="2025">59.625</price-adjust>
+                <demand-adjust fillout="1" year="2025">218.625</demand-adjust>
+                <market>Finland</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tN2O</price-unit>
+                <output-unit>TgN2O</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="N2O_AGR">
+                <price-adjust fillout="1" year="2025">59.625</price-adjust>
+                <demand-adjust fillout="1" year="2025">218.625</demand-adjust>
+                <market>Finland</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tN2O</price-unit>
+                <output-unit>TgN2O</output-unit>
+            </linked-ghg-policy>
+        </region>
+        <region name="France">
+            <ghgpolicy name="GHG">
+                <market>France</market>
+                <constraint year="2025">287.3792105</constraint>
+                <constraint year="2030">212.3524041</constraint>
+                <constraint year="2035">159.2643031</constraint>
+
+            </ghgpolicy>
+            <linked-ghg-policy name="CO2">
+                <price-adjust fillout="1" year="2025">1</price-adjust>
+                <demand-adjust fillout="1" year="2025">3.666667</demand-adjust>
+                <market>France</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tC</price-unit>
+                <output-unit>MTC</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="CH4">
+                <price-adjust fillout="1" year="2025">6.3</price-adjust>
+                <demand-adjust fillout="1" year="2025">23.1</demand-adjust>
+                <market>France</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tCH4</price-unit>
+                <output-unit>TgCH4</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="N2O">
+                <price-adjust fillout="1" year="2025">59.625</price-adjust>
+                <demand-adjust fillout="1" year="2025">218.625</demand-adjust>
+                <market>France</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tN2O</price-unit>
+                <output-unit>TgN2O</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="CH4_AWB">
+                <price-adjust fillout="1" year="2025">6.3</price-adjust>
+                <demand-adjust fillout="1" year="2025">23.1</demand-adjust>
+                <market>France</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tCH4</price-unit>
+                <output-unit>TgCH4</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="CH4_AGR">
+                <price-adjust fillout="1" year="2025">6.3</price-adjust>
+                <demand-adjust fillout="1" year="2025">23.1</demand-adjust>
+                <market>France</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tCH4</price-unit>
+                <output-unit>TgCH4</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="N2O_AWB">
+                <price-adjust fillout="1" year="2025">59.625</price-adjust>
+                <demand-adjust fillout="1" year="2025">218.625</demand-adjust>
+                <market>France</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tN2O</price-unit>
+                <output-unit>TgN2O</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="N2O_AGR">
+                <price-adjust fillout="1" year="2025">59.625</price-adjust>
+                <demand-adjust fillout="1" year="2025">218.625</demand-adjust>
+                <market>France</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tN2O</price-unit>
+                <output-unit>TgN2O</output-unit>
+            </linked-ghg-policy>
+        </region>
+        <region name="Germany">
+            <ghgpolicy name="GHG">
+                <market>Germany</market>
+                <constraint year="2025">636.7289038</constraint>
+                <constraint year="2030">555.3141133</constraint>
+                <constraint year="2035">416.485585</constraint>
+
+            </ghgpolicy>
+            <linked-ghg-policy name="CO2">
+                <price-adjust fillout="1" year="2025">1</price-adjust>
+                <demand-adjust fillout="1" year="2025">3.666667</demand-adjust>
+                <market>Germany</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tC</price-unit>
+                <output-unit>MTC</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="CH4">
+                <price-adjust fillout="1" year="2025">6.3</price-adjust>
+                <demand-adjust fillout="1" year="2025">23.1</demand-adjust>
+                <market>Germany</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tCH4</price-unit>
+                <output-unit>TgCH4</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="N2O">
+                <price-adjust fillout="1" year="2025">59.625</price-adjust>
+                <demand-adjust fillout="1" year="2025">218.625</demand-adjust>
+                <market>Germany</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tN2O</price-unit>
+                <output-unit>TgN2O</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="CH4_AWB">
+                <price-adjust fillout="1" year="2025">6.3</price-adjust>
+                <demand-adjust fillout="1" year="2025">23.1</demand-adjust>
+                <market>Germany</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tCH4</price-unit>
+                <output-unit>TgCH4</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="CH4_AGR">
+                <price-adjust fillout="1" year="2025">6.3</price-adjust>
+                <demand-adjust fillout="1" year="2025">23.1</demand-adjust>
+                <market>Germany</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tCH4</price-unit>
+                <output-unit>TgCH4</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="N2O_AWB">
+                <price-adjust fillout="1" year="2025">59.625</price-adjust>
+                <demand-adjust fillout="1" year="2025">218.625</demand-adjust>
+                <market>Germany</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tN2O</price-unit>
+                <output-unit>TgN2O</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="N2O_AGR">
+                <price-adjust fillout="1" year="2025">59.625</price-adjust>
+                <demand-adjust fillout="1" year="2025">218.625</demand-adjust>
+                <market>Germany</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tN2O</price-unit>
+                <output-unit>TgN2O</output-unit>
+            </linked-ghg-policy>
+        </region>
+        <region name="Greece">
+            <ghgpolicy name="GHG">
+                <market>Greece</market>
+                <constraint year="2025">58.71488971</constraint>
+                <constraint year="2030">46.09144461</constraint>
+                <constraint year="2035">34.56858346</constraint>
+
+            </ghgpolicy>
+            <linked-ghg-policy name="CO2">
+                <price-adjust fillout="1" year="2025">1</price-adjust>
+                <demand-adjust fillout="1" year="2025">3.666667</demand-adjust>
+                <market>Greece</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tC</price-unit>
+                <output-unit>MTC</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="CH4">
+                <price-adjust fillout="1" year="2025">6.3</price-adjust>
+                <demand-adjust fillout="1" year="2025">23.1</demand-adjust>
+                <market>Greece</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tCH4</price-unit>
+                <output-unit>TgCH4</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="N2O">
+                <price-adjust fillout="1" year="2025">59.625</price-adjust>
+                <demand-adjust fillout="1" year="2025">218.625</demand-adjust>
+                <market>Greece</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tN2O</price-unit>
+                <output-unit>TgN2O</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="CH4_AWB">
+                <price-adjust fillout="1" year="2025">6.3</price-adjust>
+                <demand-adjust fillout="1" year="2025">23.1</demand-adjust>
+                <market>Greece</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tCH4</price-unit>
+                <output-unit>TgCH4</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="CH4_AGR">
+                <price-adjust fillout="1" year="2025">6.3</price-adjust>
+                <demand-adjust fillout="1" year="2025">23.1</demand-adjust>
+                <market>Greece</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tCH4</price-unit>
+                <output-unit>TgCH4</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="N2O_AWB">
+                <price-adjust fillout="1" year="2025">59.625</price-adjust>
+                <demand-adjust fillout="1" year="2025">218.625</demand-adjust>
+                <market>Greece</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tN2O</price-unit>
+                <output-unit>TgN2O</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="N2O_AGR">
+                <price-adjust fillout="1" year="2025">59.625</price-adjust>
+                <demand-adjust fillout="1" year="2025">218.625</demand-adjust>
+                <market>Greece</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tN2O</price-unit>
+                <output-unit>TgN2O</output-unit>
+            </linked-ghg-policy>
+        </region>
+        <region name="Hungary">
+            <ghgpolicy name="GHG">
+                <market>Hungary</market>
+                <constraint year="2025">49.07125154</constraint>
+                <constraint year="2030">36.81556213</constraint>
+                <constraint year="2035">27.6116716</constraint>
+
+            </ghgpolicy>
+            <linked-ghg-policy name="CO2">
+                <price-adjust fillout="1" year="2025">1</price-adjust>
+                <demand-adjust fillout="1" year="2025">3.666667</demand-adjust>
+                <market>Hungary</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tC</price-unit>
+                <output-unit>MTC</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="CH4">
+                <price-adjust fillout="1" year="2025">6.3</price-adjust>
+                <demand-adjust fillout="1" year="2025">23.1</demand-adjust>
+                <market>Hungary</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tCH4</price-unit>
+                <output-unit>TgCH4</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="N2O">
+                <price-adjust fillout="1" year="2025">59.625</price-adjust>
+                <demand-adjust fillout="1" year="2025">218.625</demand-adjust>
+                <market>Hungary</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tN2O</price-unit>
+                <output-unit>TgN2O</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="CH4_AWB">
+                <price-adjust fillout="1" year="2025">6.3</price-adjust>
+                <demand-adjust fillout="1" year="2025">23.1</demand-adjust>
+                <market>Hungary</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tCH4</price-unit>
+                <output-unit>TgCH4</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="CH4_AGR">
+                <price-adjust fillout="1" year="2025">6.3</price-adjust>
+                <demand-adjust fillout="1" year="2025">23.1</demand-adjust>
+                <market>Hungary</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tCH4</price-unit>
+                <output-unit>TgCH4</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="N2O_AWB">
+                <price-adjust fillout="1" year="2025">59.625</price-adjust>
+                <demand-adjust fillout="1" year="2025">218.625</demand-adjust>
+                <market>Hungary</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tN2O</price-unit>
+                <output-unit>TgN2O</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="N2O_AGR">
+                <price-adjust fillout="1" year="2025">59.625</price-adjust>
+                <demand-adjust fillout="1" year="2025">218.625</demand-adjust>
+                <market>Hungary</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tN2O</price-unit>
+                <output-unit>TgN2O</output-unit>
+            </linked-ghg-policy>
+        </region>
+        <region name="Ireland">
+            <ghgpolicy name="GHG">
+                <market>Ireland</market>
+                <constraint year="2025">41.37711887</constraint>
+                <constraint year="2030">25.04369664</constraint>
+                <constraint year="2035">18.78277248</constraint>
+
+            </ghgpolicy>
+            <linked-ghg-policy name="CO2">
+                <price-adjust fillout="1" year="2025">1</price-adjust>
+                <demand-adjust fillout="1" year="2025">3.666667</demand-adjust>
+                <market>Ireland</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tC</price-unit>
+                <output-unit>MTC</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="CH4">
+                <price-adjust fillout="1" year="2025">6.3</price-adjust>
+                <demand-adjust fillout="1" year="2025">23.1</demand-adjust>
+                <market>Ireland</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tCH4</price-unit>
+                <output-unit>TgCH4</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="N2O">
+                <price-adjust fillout="1" year="2025">59.625</price-adjust>
+                <demand-adjust fillout="1" year="2025">218.625</demand-adjust>
+                <market>Ireland</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tN2O</price-unit>
+                <output-unit>TgN2O</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="CH4_AWB">
+                <price-adjust fillout="1" year="2025">6.3</price-adjust>
+                <demand-adjust fillout="1" year="2025">23.1</demand-adjust>
+                <market>Ireland</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tCH4</price-unit>
+                <output-unit>TgCH4</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="CH4_AGR">
+                <price-adjust fillout="1" year="2025">6.3</price-adjust>
+                <demand-adjust fillout="1" year="2025">23.1</demand-adjust>
+                <market>Ireland</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tCH4</price-unit>
+                <output-unit>TgCH4</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="N2O_AWB">
+                <price-adjust fillout="1" year="2025">59.625</price-adjust>
+                <demand-adjust fillout="1" year="2025">218.625</demand-adjust>
+                <market>Ireland</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tN2O</price-unit>
+                <output-unit>TgN2O</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="N2O_AGR">
+                <price-adjust fillout="1" year="2025">59.625</price-adjust>
+                <demand-adjust fillout="1" year="2025">218.625</demand-adjust>
+                <market>Ireland</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tN2O</price-unit>
+                <output-unit>TgN2O</output-unit>
+            </linked-ghg-policy>
+        </region>
+        <region name="Italy">
+            <ghgpolicy name="GHG">
+                <market>Italy</market>
+                <constraint year="2025">276.4719089</constraint>
+                <constraint year="2030">212.6200313</constraint>
+                <constraint year="2035">159.4650234</constraint>
+
+            </ghgpolicy>
+            <linked-ghg-policy name="CO2">
+                <price-adjust fillout="1" year="2025">1</price-adjust>
+                <demand-adjust fillout="1" year="2025">3.666667</demand-adjust>
+                <market>Italy</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tC</price-unit>
+                <output-unit>MTC</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="CH4">
+                <price-adjust fillout="1" year="2025">6.3</price-adjust>
+                <demand-adjust fillout="1" year="2025">23.1</demand-adjust>
+                <market>Italy</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tCH4</price-unit>
+                <output-unit>TgCH4</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="N2O">
+                <price-adjust fillout="1" year="2025">59.625</price-adjust>
+                <demand-adjust fillout="1" year="2025">218.625</demand-adjust>
+                <market>Italy</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tN2O</price-unit>
+                <output-unit>TgN2O</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="CH4_AWB">
+                <price-adjust fillout="1" year="2025">6.3</price-adjust>
+                <demand-adjust fillout="1" year="2025">23.1</demand-adjust>
+                <market>Italy</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tCH4</price-unit>
+                <output-unit>TgCH4</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="CH4_AGR">
+                <price-adjust fillout="1" year="2025">6.3</price-adjust>
+                <demand-adjust fillout="1" year="2025">23.1</demand-adjust>
+                <market>Italy</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tCH4</price-unit>
+                <output-unit>TgCH4</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="N2O_AWB">
+                <price-adjust fillout="1" year="2025">59.625</price-adjust>
+                <demand-adjust fillout="1" year="2025">218.625</demand-adjust>
+                <market>Italy</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tN2O</price-unit>
+                <output-unit>TgN2O</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="N2O_AGR">
+                <price-adjust fillout="1" year="2025">59.625</price-adjust>
+                <demand-adjust fillout="1" year="2025">218.625</demand-adjust>
+                <market>Italy</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tN2O</price-unit>
+                <output-unit>TgN2O</output-unit>
+            </linked-ghg-policy>
+        </region>
+        <region name="Latvia">
+            <ghgpolicy name="GHG">
+                <market>Latvia</market>
+                <constraint year="2025">8.688388254</constraint>
+                <constraint year="2030">5.951380876</constraint>
+                <constraint year="2035">4.463535657</constraint>
+
+            </ghgpolicy>
+            <linked-ghg-policy name="CO2">
+                <price-adjust fillout="1" year="2025">1</price-adjust>
+                <demand-adjust fillout="1" year="2025">3.666667</demand-adjust>
+                <market>Latvia</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tC</price-unit>
+                <output-unit>MTC</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="CH4">
+                <price-adjust fillout="1" year="2025">6.3</price-adjust>
+                <demand-adjust fillout="1" year="2025">23.1</demand-adjust>
+                <market>Latvia</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tCH4</price-unit>
+                <output-unit>TgCH4</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="N2O">
+                <price-adjust fillout="1" year="2025">59.625</price-adjust>
+                <demand-adjust fillout="1" year="2025">218.625</demand-adjust>
+                <market>Latvia</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tN2O</price-unit>
+                <output-unit>TgN2O</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="CH4_AWB">
+                <price-adjust fillout="1" year="2025">6.3</price-adjust>
+                <demand-adjust fillout="1" year="2025">23.1</demand-adjust>
+                <market>Latvia</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tCH4</price-unit>
+                <output-unit>TgCH4</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="CH4_AGR">
+                <price-adjust fillout="1" year="2025">6.3</price-adjust>
+                <demand-adjust fillout="1" year="2025">23.1</demand-adjust>
+                <market>Latvia</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tCH4</price-unit>
+                <output-unit>TgCH4</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="N2O_AWB">
+                <price-adjust fillout="1" year="2025">59.625</price-adjust>
+                <demand-adjust fillout="1" year="2025">218.625</demand-adjust>
+                <market>Latvia</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tN2O</price-unit>
+                <output-unit>TgN2O</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="N2O_AGR">
+                <price-adjust fillout="1" year="2025">59.625</price-adjust>
+                <demand-adjust fillout="1" year="2025">218.625</demand-adjust>
+                <market>Latvia</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tN2O</price-unit>
+                <output-unit>TgN2O</output-unit>
+            </linked-ghg-policy>
+        </region>
+        <region name="Lithuania">
+            <ghgpolicy name="GHG">
+                <market>Lithuania</market>
+                <constraint year="2025">18.55515936</constraint>
+                <constraint year="2030">16.3603004</constraint>
+                <constraint year="2035">12.2702253</constraint>
+
+            </ghgpolicy>
+            <linked-ghg-policy name="CO2">
+                <price-adjust fillout="1" year="2025">1</price-adjust>
+                <demand-adjust fillout="1" year="2025">3.666667</demand-adjust>
+                <market>Lithuania</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tC</price-unit>
+                <output-unit>MTC</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="CH4">
+                <price-adjust fillout="1" year="2025">6.3</price-adjust>
+                <demand-adjust fillout="1" year="2025">23.1</demand-adjust>
+                <market>Lithuania</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tCH4</price-unit>
+                <output-unit>TgCH4</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="N2O">
+                <price-adjust fillout="1" year="2025">59.625</price-adjust>
+                <demand-adjust fillout="1" year="2025">218.625</demand-adjust>
+                <market>Lithuania</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tN2O</price-unit>
+                <output-unit>TgN2O</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="CH4_AWB">
+                <price-adjust fillout="1" year="2025">6.3</price-adjust>
+                <demand-adjust fillout="1" year="2025">23.1</demand-adjust>
+                <market>Lithuania</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tCH4</price-unit>
+                <output-unit>TgCH4</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="CH4_AGR">
+                <price-adjust fillout="1" year="2025">6.3</price-adjust>
+                <demand-adjust fillout="1" year="2025">23.1</demand-adjust>
+                <market>Lithuania</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tCH4</price-unit>
+                <output-unit>TgCH4</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="N2O_AWB">
+                <price-adjust fillout="1" year="2025">59.625</price-adjust>
+                <demand-adjust fillout="1" year="2025">218.625</demand-adjust>
+                <market>Lithuania</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tN2O</price-unit>
+                <output-unit>TgN2O</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="N2O_AGR">
+                <price-adjust fillout="1" year="2025">59.625</price-adjust>
+                <demand-adjust fillout="1" year="2025">218.625</demand-adjust>
+                <market>Lithuania</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tN2O</price-unit>
+                <output-unit>TgN2O</output-unit>
+            </linked-ghg-policy>
+        </region>
+        <region name="Luxembourg">
+            <ghgpolicy name="GHG">
+                <market>Luxembourg</market>
+                <constraint year="2025">8.259494547</constraint>
+                <constraint year="2030">6.458271031</constraint>
+                <constraint year="2035">4.843703273</constraint>
+
+            </ghgpolicy>
+            <linked-ghg-policy name="CO2">
+                <price-adjust fillout="1" year="2025">1</price-adjust>
+                <demand-adjust fillout="1" year="2025">3.666667</demand-adjust>
+                <market>Luxembourg</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tC</price-unit>
+                <output-unit>MTC</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="CH4">
+                <price-adjust fillout="1" year="2025">6.3</price-adjust>
+                <demand-adjust fillout="1" year="2025">23.1</demand-adjust>
+                <market>Luxembourg</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tCH4</price-unit>
+                <output-unit>TgCH4</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="N2O">
+                <price-adjust fillout="1" year="2025">59.625</price-adjust>
+                <demand-adjust fillout="1" year="2025">218.625</demand-adjust>
+                <market>Luxembourg</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tN2O</price-unit>
+                <output-unit>TgN2O</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="CH4_AWB">
+                <price-adjust fillout="1" year="2025">6.3</price-adjust>
+                <demand-adjust fillout="1" year="2025">23.1</demand-adjust>
+                <market>Luxembourg</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tCH4</price-unit>
+                <output-unit>TgCH4</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="CH4_AGR">
+                <price-adjust fillout="1" year="2025">6.3</price-adjust>
+                <demand-adjust fillout="1" year="2025">23.1</demand-adjust>
+                <market>Luxembourg</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tCH4</price-unit>
+                <output-unit>TgCH4</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="N2O_AWB">
+                <price-adjust fillout="1" year="2025">59.625</price-adjust>
+                <demand-adjust fillout="1" year="2025">218.625</demand-adjust>
+                <market>Luxembourg</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tN2O</price-unit>
+                <output-unit>TgN2O</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="N2O_AGR">
+                <price-adjust fillout="1" year="2025">59.625</price-adjust>
+                <demand-adjust fillout="1" year="2025">218.625</demand-adjust>
+                <market>Luxembourg</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tN2O</price-unit>
+                <output-unit>TgN2O</output-unit>
+            </linked-ghg-policy>
+        </region>
+        <region name="Malta">
+            <ghgpolicy name="GHG">
+                <market>Malta</market>
+                <constraint year="2025">7.00839938</constraint>
+                <constraint year="2030">5.946071701</constraint>
+                <constraint year="2035">4.459553776</constraint>
+
+            </ghgpolicy>
+            <linked-ghg-policy name="CO2">
+                <price-adjust fillout="1" year="2025">1</price-adjust>
+                <demand-adjust fillout="1" year="2025">3.666667</demand-adjust>
+                <market>Malta</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tC</price-unit>
+                <output-unit>MTC</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="CH4">
+                <price-adjust fillout="1" year="2025">6.3</price-adjust>
+                <demand-adjust fillout="1" year="2025">23.1</demand-adjust>
+                <market>Malta</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tCH4</price-unit>
+                <output-unit>TgCH4</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="N2O">
+                <price-adjust fillout="1" year="2025">59.625</price-adjust>
+                <demand-adjust fillout="1" year="2025">218.625</demand-adjust>
+                <market>Malta</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tN2O</price-unit>
+                <output-unit>TgN2O</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="CH4_AWB">
+                <price-adjust fillout="1" year="2025">6.3</price-adjust>
+                <demand-adjust fillout="1" year="2025">23.1</demand-adjust>
+                <market>Malta</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tCH4</price-unit>
+                <output-unit>TgCH4</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="CH4_AGR">
+                <price-adjust fillout="1" year="2025">6.3</price-adjust>
+                <demand-adjust fillout="1" year="2025">23.1</demand-adjust>
+                <market>Malta</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tCH4</price-unit>
+                <output-unit>TgCH4</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="N2O_AWB">
+                <price-adjust fillout="1" year="2025">59.625</price-adjust>
+                <demand-adjust fillout="1" year="2025">218.625</demand-adjust>
+                <market>Malta</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tN2O</price-unit>
+                <output-unit>TgN2O</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="N2O_AGR">
+                <price-adjust fillout="1" year="2025">59.625</price-adjust>
+                <demand-adjust fillout="1" year="2025">218.625</demand-adjust>
+                <market>Malta</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tN2O</price-unit>
+                <output-unit>TgN2O</output-unit>
+            </linked-ghg-policy>
+        </region>
+        <region name="Netherlands">
+            <ghgpolicy name="GHG">
+                <market>Netherlands</market>
+                <constraint year="2025">165.5096501</constraint>
+                <constraint year="2030">128.8860381</constraint>
+                <constraint year="2035">96.66452855</constraint>
+
+            </ghgpolicy>
+            <linked-ghg-policy name="CO2">
+                <price-adjust fillout="1" year="2025">1</price-adjust>
+                <demand-adjust fillout="1" year="2025">3.666667</demand-adjust>
+                <market>Netherlands</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tC</price-unit>
+                <output-unit>MTC</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="CH4">
+                <price-adjust fillout="1" year="2025">6.3</price-adjust>
+                <demand-adjust fillout="1" year="2025">23.1</demand-adjust>
+                <market>Netherlands</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tCH4</price-unit>
+                <output-unit>TgCH4</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="N2O">
+                <price-adjust fillout="1" year="2025">59.625</price-adjust>
+                <demand-adjust fillout="1" year="2025">218.625</demand-adjust>
+                <market>Netherlands</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tN2O</price-unit>
+                <output-unit>TgN2O</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="CH4_AWB">
+                <price-adjust fillout="1" year="2025">6.3</price-adjust>
+                <demand-adjust fillout="1" year="2025">23.1</demand-adjust>
+                <market>Netherlands</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tCH4</price-unit>
+                <output-unit>TgCH4</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="CH4_AGR">
+                <price-adjust fillout="1" year="2025">6.3</price-adjust>
+                <demand-adjust fillout="1" year="2025">23.1</demand-adjust>
+                <market>Netherlands</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tCH4</price-unit>
+                <output-unit>TgCH4</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="N2O_AWB">
+                <price-adjust fillout="1" year="2025">59.625</price-adjust>
+                <demand-adjust fillout="1" year="2025">218.625</demand-adjust>
+                <market>Netherlands</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tN2O</price-unit>
+                <output-unit>TgN2O</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="N2O_AGR">
+                <price-adjust fillout="1" year="2025">59.625</price-adjust>
+                <demand-adjust fillout="1" year="2025">218.625</demand-adjust>
+                <market>Netherlands</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tN2O</price-unit>
+                <output-unit>TgN2O</output-unit>
+            </linked-ghg-policy>
+        </region>
+        <region name="Poland">
+            <ghgpolicy name="GHG">
+                <market>Poland</market>
+                <constraint year="2025">281.3432663</constraint>
+                <constraint year="2030">196.531806</constraint>
+                <constraint year="2035">147.3988545</constraint>
+
+            </ghgpolicy>
+            <linked-ghg-policy name="CO2">
+                <price-adjust fillout="1" year="2025">1</price-adjust>
+                <demand-adjust fillout="1" year="2025">3.666667</demand-adjust>
+                <market>Poland</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tC</price-unit>
+                <output-unit>MTC</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="CH4">
+                <price-adjust fillout="1" year="2025">6.3</price-adjust>
+                <demand-adjust fillout="1" year="2025">23.1</demand-adjust>
+                <market>Poland</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tCH4</price-unit>
+                <output-unit>TgCH4</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="N2O">
+                <price-adjust fillout="1" year="2025">59.625</price-adjust>
+                <demand-adjust fillout="1" year="2025">218.625</demand-adjust>
+                <market>Poland</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tN2O</price-unit>
+                <output-unit>TgN2O</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="CH4_AWB">
+                <price-adjust fillout="1" year="2025">6.3</price-adjust>
+                <demand-adjust fillout="1" year="2025">23.1</demand-adjust>
+                <market>Poland</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tCH4</price-unit>
+                <output-unit>TgCH4</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="CH4_AGR">
+                <price-adjust fillout="1" year="2025">6.3</price-adjust>
+                <demand-adjust fillout="1" year="2025">23.1</demand-adjust>
+                <market>Poland</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tCH4</price-unit>
+                <output-unit>TgCH4</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="N2O_AWB">
+                <price-adjust fillout="1" year="2025">59.625</price-adjust>
+                <demand-adjust fillout="1" year="2025">218.625</demand-adjust>
+                <market>Poland</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tN2O</price-unit>
+                <output-unit>TgN2O</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="N2O_AGR">
+                <price-adjust fillout="1" year="2025">59.625</price-adjust>
+                <demand-adjust fillout="1" year="2025">218.625</demand-adjust>
+                <market>Poland</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tN2O</price-unit>
+                <output-unit>TgN2O</output-unit>
+            </linked-ghg-policy>
+        </region>
+        <region name="Portugal">
+            <ghgpolicy name="GHG">
+                <market>Portugal</market>
+                <constraint year="2025">40.64668487</constraint>
+                <constraint year="2030">27.73115488</constraint>
+                <constraint year="2035">20.79836616</constraint>
+
+            </ghgpolicy>
+            <linked-ghg-policy name="CO2">
+                <price-adjust fillout="1" year="2025">1</price-adjust>
+                <demand-adjust fillout="1" year="2025">3.666667</demand-adjust>
+                <market>Portugal</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tC</price-unit>
+                <output-unit>MTC</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="CH4">
+                <price-adjust fillout="1" year="2025">6.3</price-adjust>
+                <demand-adjust fillout="1" year="2025">23.1</demand-adjust>
+                <market>Portugal</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tCH4</price-unit>
+                <output-unit>TgCH4</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="N2O">
+                <price-adjust fillout="1" year="2025">59.625</price-adjust>
+                <demand-adjust fillout="1" year="2025">218.625</demand-adjust>
+                <market>Portugal</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tN2O</price-unit>
+                <output-unit>TgN2O</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="CH4_AWB">
+                <price-adjust fillout="1" year="2025">6.3</price-adjust>
+                <demand-adjust fillout="1" year="2025">23.1</demand-adjust>
+                <market>Portugal</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tCH4</price-unit>
+                <output-unit>TgCH4</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="CH4_AGR">
+                <price-adjust fillout="1" year="2025">6.3</price-adjust>
+                <demand-adjust fillout="1" year="2025">23.1</demand-adjust>
+                <market>Portugal</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tCH4</price-unit>
+                <output-unit>TgCH4</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="N2O_AWB">
+                <price-adjust fillout="1" year="2025">59.625</price-adjust>
+                <demand-adjust fillout="1" year="2025">218.625</demand-adjust>
+                <market>Portugal</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tN2O</price-unit>
+                <output-unit>TgN2O</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="N2O_AGR">
+                <price-adjust fillout="1" year="2025">59.625</price-adjust>
+                <demand-adjust fillout="1" year="2025">218.625</demand-adjust>
+                <market>Portugal</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tN2O</price-unit>
+                <output-unit>TgN2O</output-unit>
+            </linked-ghg-policy>
+        </region>
+        <region name="Romania">
+            <ghgpolicy name="GHG">
+                <market>Romania</market>
+                <constraint year="2025">102.1391486</constraint>
+                <constraint year="2030">99.97373724</constraint>
+                <constraint year="2035">74.98030293</constraint>
+
+            </ghgpolicy>
+            <linked-ghg-policy name="CO2">
+                <price-adjust fillout="1" year="2025">1</price-adjust>
+                <demand-adjust fillout="1" year="2025">3.666667</demand-adjust>
+                <market>Romania</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tC</price-unit>
+                <output-unit>MTC</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="CH4">
+                <price-adjust fillout="1" year="2025">6.3</price-adjust>
+                <demand-adjust fillout="1" year="2025">23.1</demand-adjust>
+                <market>Romania</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tCH4</price-unit>
+                <output-unit>TgCH4</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="N2O">
+                <price-adjust fillout="1" year="2025">59.625</price-adjust>
+                <demand-adjust fillout="1" year="2025">218.625</demand-adjust>
+                <market>Romania</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tN2O</price-unit>
+                <output-unit>TgN2O</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="CH4_AWB">
+                <price-adjust fillout="1" year="2025">6.3</price-adjust>
+                <demand-adjust fillout="1" year="2025">23.1</demand-adjust>
+                <market>Romania</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tCH4</price-unit>
+                <output-unit>TgCH4</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="CH4_AGR">
+                <price-adjust fillout="1" year="2025">6.3</price-adjust>
+                <demand-adjust fillout="1" year="2025">23.1</demand-adjust>
+                <market>Romania</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tCH4</price-unit>
+                <output-unit>TgCH4</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="N2O_AWB">
+                <price-adjust fillout="1" year="2025">59.625</price-adjust>
+                <demand-adjust fillout="1" year="2025">218.625</demand-adjust>
+                <market>Romania</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tN2O</price-unit>
+                <output-unit>TgN2O</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="N2O_AGR">
+                <price-adjust fillout="1" year="2025">59.625</price-adjust>
+                <demand-adjust fillout="1" year="2025">218.625</demand-adjust>
+                <market>Romania</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tN2O</price-unit>
+                <output-unit>TgN2O</output-unit>
+            </linked-ghg-policy>
+        </region>
+        <region name="Slovakia">
+            <ghgpolicy name="GHG">
+                <market>Slovakia</market>
+                <constraint year="2025">30.33792936</constraint>
+                <constraint year="2030">24.81977856</constraint>
+                <constraint year="2035">18.61483392</constraint>
+
+            </ghgpolicy>
+            <linked-ghg-policy name="CO2">
+                <price-adjust fillout="1" year="2025">1</price-adjust>
+                <demand-adjust fillout="1" year="2025">3.666667</demand-adjust>
+                <market>Slovakia</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tC</price-unit>
+                <output-unit>MTC</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="CH4">
+                <price-adjust fillout="1" year="2025">6.3</price-adjust>
+                <demand-adjust fillout="1" year="2025">23.1</demand-adjust>
+                <market>Slovakia</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tCH4</price-unit>
+                <output-unit>TgCH4</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="N2O">
+                <price-adjust fillout="1" year="2025">59.625</price-adjust>
+                <demand-adjust fillout="1" year="2025">218.625</demand-adjust>
+                <market>Slovakia</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tN2O</price-unit>
+                <output-unit>TgN2O</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="CH4_AWB">
+                <price-adjust fillout="1" year="2025">6.3</price-adjust>
+                <demand-adjust fillout="1" year="2025">23.1</demand-adjust>
+                <market>Slovakia</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tCH4</price-unit>
+                <output-unit>TgCH4</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="CH4_AGR">
+                <price-adjust fillout="1" year="2025">6.3</price-adjust>
+                <demand-adjust fillout="1" year="2025">23.1</demand-adjust>
+                <market>Slovakia</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tCH4</price-unit>
+                <output-unit>TgCH4</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="N2O_AWB">
+                <price-adjust fillout="1" year="2025">59.625</price-adjust>
+                <demand-adjust fillout="1" year="2025">218.625</demand-adjust>
+                <market>Slovakia</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tN2O</price-unit>
+                <output-unit>TgN2O</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="N2O_AGR">
+                <price-adjust fillout="1" year="2025">59.625</price-adjust>
+                <demand-adjust fillout="1" year="2025">218.625</demand-adjust>
+                <market>Slovakia</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tN2O</price-unit>
+                <output-unit>TgN2O</output-unit>
+            </linked-ghg-policy>
+        </region>
+        <region name="Slovenia">
+            <ghgpolicy name="GHG">
+                <market>Slovenia</market>
+                <constraint year="2025">10.23948096</constraint>
+                <constraint year="2030">5.500117853</constraint>
+                <constraint year="2035">4.12508839</constraint>
+
+            </ghgpolicy>
+            <linked-ghg-policy name="CO2">
+                <price-adjust fillout="1" year="2025">1</price-adjust>
+                <demand-adjust fillout="1" year="2025">3.666667</demand-adjust>
+                <market>Slovenia</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tC</price-unit>
+                <output-unit>MTC</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="CH4">
+                <price-adjust fillout="1" year="2025">6.3</price-adjust>
+                <demand-adjust fillout="1" year="2025">23.1</demand-adjust>
+                <market>Slovenia</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tCH4</price-unit>
+                <output-unit>TgCH4</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="N2O">
+                <price-adjust fillout="1" year="2025">59.625</price-adjust>
+                <demand-adjust fillout="1" year="2025">218.625</demand-adjust>
+                <market>Slovenia</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tN2O</price-unit>
+                <output-unit>TgN2O</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="CH4_AWB">
+                <price-adjust fillout="1" year="2025">6.3</price-adjust>
+                <demand-adjust fillout="1" year="2025">23.1</demand-adjust>
+                <market>Slovenia</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tCH4</price-unit>
+                <output-unit>TgCH4</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="CH4_AGR">
+                <price-adjust fillout="1" year="2025">6.3</price-adjust>
+                <demand-adjust fillout="1" year="2025">23.1</demand-adjust>
+                <market>Slovenia</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tCH4</price-unit>
+                <output-unit>TgCH4</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="N2O_AWB">
+                <price-adjust fillout="1" year="2025">59.625</price-adjust>
+                <demand-adjust fillout="1" year="2025">218.625</demand-adjust>
+                <market>Slovenia</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tN2O</price-unit>
+                <output-unit>TgN2O</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="N2O_AGR">
+                <price-adjust fillout="1" year="2025">59.625</price-adjust>
+                <demand-adjust fillout="1" year="2025">218.625</demand-adjust>
+                <market>Slovenia</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tN2O</price-unit>
+                <output-unit>TgN2O</output-unit>
+            </linked-ghg-policy>
+        </region>
+        <region name="Spain">
+            <ghgpolicy name="GHG">
+                <market>Spain</market>
+                <constraint year="2025">206.8420861</constraint>
+                <constraint year="2030">124.7749366</constraint>
+                <constraint year="2035">93.58120248</constraint>
+
+            </ghgpolicy>
+            <linked-ghg-policy name="CO2">
+                <price-adjust fillout="1" year="2025">1</price-adjust>
+                <demand-adjust fillout="1" year="2025">3.666667</demand-adjust>
+                <market>Spain</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tC</price-unit>
+                <output-unit>MTC</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="CH4">
+                <price-adjust fillout="1" year="2025">6.3</price-adjust>
+                <demand-adjust fillout="1" year="2025">23.1</demand-adjust>
+                <market>Spain</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tCH4</price-unit>
+                <output-unit>TgCH4</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="N2O">
+                <price-adjust fillout="1" year="2025">59.625</price-adjust>
+                <demand-adjust fillout="1" year="2025">218.625</demand-adjust>
+                <market>Spain</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tN2O</price-unit>
+                <output-unit>TgN2O</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="CH4_AWB">
+                <price-adjust fillout="1" year="2025">6.3</price-adjust>
+                <demand-adjust fillout="1" year="2025">23.1</demand-adjust>
+                <market>Spain</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tCH4</price-unit>
+                <output-unit>TgCH4</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="CH4_AGR">
+                <price-adjust fillout="1" year="2025">6.3</price-adjust>
+                <demand-adjust fillout="1" year="2025">23.1</demand-adjust>
+                <market>Spain</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tCH4</price-unit>
+                <output-unit>TgCH4</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="N2O_AWB">
+                <price-adjust fillout="1" year="2025">59.625</price-adjust>
+                <demand-adjust fillout="1" year="2025">218.625</demand-adjust>
+                <market>Spain</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tN2O</price-unit>
+                <output-unit>TgN2O</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="N2O_AGR">
+                <price-adjust fillout="1" year="2025">59.625</price-adjust>
+                <demand-adjust fillout="1" year="2025">218.625</demand-adjust>
+                <market>Spain</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tN2O</price-unit>
+                <output-unit>TgN2O</output-unit>
+            </linked-ghg-policy>
+        </region>
+        <region name="Sweden">
+            <ghgpolicy name="GHG">
+                <market>Sweden</market>
+                <constraint year="2025">36.43504857</constraint>
+                <constraint year="2030">14.56913197</constraint>
+                <constraint year="2035">10.92684898</constraint>
+
+            </ghgpolicy>
+            <linked-ghg-policy name="CO2">
+                <price-adjust fillout="1" year="2025">1</price-adjust>
+                <demand-adjust fillout="1" year="2025">3.666667</demand-adjust>
+                <market>Sweden</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tC</price-unit>
+                <output-unit>MTC</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="CH4">
+                <price-adjust fillout="1" year="2025">6.3</price-adjust>
+                <demand-adjust fillout="1" year="2025">23.1</demand-adjust>
+                <market>Sweden</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tCH4</price-unit>
+                <output-unit>TgCH4</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="N2O">
+                <price-adjust fillout="1" year="2025">59.625</price-adjust>
+                <demand-adjust fillout="1" year="2025">218.625</demand-adjust>
+                <market>Sweden</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tN2O</price-unit>
+                <output-unit>TgN2O</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="CH4_AWB">
+                <price-adjust fillout="1" year="2025">6.3</price-adjust>
+                <demand-adjust fillout="1" year="2025">23.1</demand-adjust>
+                <market>Sweden</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tCH4</price-unit>
+                <output-unit>TgCH4</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="CH4_AGR">
+                <price-adjust fillout="1" year="2025">6.3</price-adjust>
+                <demand-adjust fillout="1" year="2025">23.1</demand-adjust>
+                <market>Sweden</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tCH4</price-unit>
+                <output-unit>TgCH4</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="N2O_AWB">
+                <price-adjust fillout="1" year="2025">59.625</price-adjust>
+                <demand-adjust fillout="1" year="2025">218.625</demand-adjust>
+                <market>Sweden</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tN2O</price-unit>
+                <output-unit>TgN2O</output-unit>
+            </linked-ghg-policy>
+            <linked-ghg-policy name="N2O_AGR">
+                <price-adjust fillout="1" year="2025">59.625</price-adjust>
+                <demand-adjust fillout="1" year="2025">218.625</demand-adjust>
+                <market>Sweden</market>
+                <linked-policy>GHG</linked-policy>
+                <price-unit>1990$/tN2O</price-unit>
+                <output-unit>TgN2O</output-unit>
+            </linked-ghg-policy>
+        </region>
+    
+    </world>
+</scenario>
