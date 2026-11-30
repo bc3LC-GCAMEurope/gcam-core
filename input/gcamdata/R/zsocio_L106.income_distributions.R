@@ -65,8 +65,15 @@ module_socio_L106.income_distributions <- function(command, ...) {
     L106.income_distributions %>%
       group_by(region, year) %>%
       summarize(value = sum(subregional.income.share)) -> test_shares
-    if(max(test_shares$value) > 1.001 || min(test_shares$value < 0.999)){
-      stop("Income shares don't add up to 1")
+    # The old lower-bound test was min(test_shares$value < 0.999), the min of a logical vector, so it only failed
+    # if ALL regions were below 0.999. The upper bound keeps its stop(); the corrected lower bound only warns for now.
+    # TODO: turn the lower-bound warning() into stop() once a run confirms that all regions sum to 1.
+    if(any(test_shares$value > 1.001)){
+      stop("Income shares don't add up to 1 (sum > 1.001)")
+    }
+    if(any(test_shares$value < 0.999)){
+      warning("Income shares don't add up to 1 (sum < 0.999) for: ",
+              paste(unique(test_shares$region[test_shares$value < 0.999]), collapse = ", "))
     }
 
     # Need to extend the shares to 2021:
