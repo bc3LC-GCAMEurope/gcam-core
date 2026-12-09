@@ -15475,8 +15475,8 @@
                     </subsector>
                 </nesting-subsector>
                 <nesting-subsector name="grid_storage">
-                    <subsector name="battery_peak">
-                        <technology name="battery_peak">
+                    <subsector name="battery_off_peak">
+                        <technology name="battery_off_peak">
                             <period year="1975">
                                 <CO2 name="CO2_ETS"/>
                             </period>
@@ -36172,8 +36172,8 @@
                     </subsector>
                 </nesting-subsector>
                 <nesting-subsector name="grid_storage">
-                    <subsector name="battery_peak">
-                        <technology name="battery_peak">
+                    <subsector name="battery_off_peak">
+                        <technology name="battery_off_peak">
                             <period year="1975">
                                 <CO2 name="CO2_ETS"/>
                             </period>
@@ -57489,8 +57489,8 @@
                     </subsector>
                 </nesting-subsector>
                 <nesting-subsector name="grid_storage">
-                    <subsector name="battery_peak">
-                        <technology name="battery_peak">
+                    <subsector name="battery_off_peak">
+                        <technology name="battery_off_peak">
                             <period year="1975">
                                 <CO2 name="CO2_ETS"/>
                             </period>
@@ -78876,8 +78876,8 @@
                     </subsector>
                 </nesting-subsector>
                 <nesting-subsector name="grid_storage">
-                    <subsector name="battery_peak">
-                        <technology name="battery_peak">
+                    <subsector name="battery_off_peak">
+                        <technology name="battery_off_peak">
                             <period year="1975">
                                 <CO2 name="CO2_ETS"/>
                             </period>
@@ -100053,8 +100053,8 @@
                     </subsector>
                 </nesting-subsector>
                 <nesting-subsector name="grid_storage">
-                    <subsector name="battery_peak">
-                        <technology name="battery_peak">
+                    <subsector name="battery_off_peak">
+                        <technology name="battery_off_peak">
                             <period year="1975">
                                 <CO2 name="CO2_ETS"/>
                             </period>
@@ -118842,8 +118842,8 @@
                     </subsector>
                 </nesting-subsector>
                 <nesting-subsector name="grid_storage">
-                    <subsector name="battery_peak">
-                        <technology name="battery_peak">
+                    <subsector name="battery_off_peak">
+                        <technology name="battery_off_peak">
                             <period year="1975">
                                 <CO2 name="CO2_ETS"/>
                             </period>
@@ -139749,8 +139749,8 @@
                     </subsector>
                 </nesting-subsector>
                 <nesting-subsector name="grid_storage">
-                    <subsector name="battery_peak">
-                        <technology name="battery_peak">
+                    <subsector name="battery_off_peak">
+                        <technology name="battery_off_peak">
                             <period year="1975">
                                 <CO2 name="CO2_ETS"/>
                             </period>
@@ -161136,8 +161136,8 @@
                     </subsector>
                 </nesting-subsector>
                 <nesting-subsector name="grid_storage">
-                    <subsector name="battery_peak">
-                        <technology name="battery_peak">
+                    <subsector name="battery_off_peak">
+                        <technology name="battery_off_peak">
                             <period year="1975">
                                 <CO2 name="CO2_ETS"/>
                             </period>
@@ -182523,8 +182523,8 @@
                     </subsector>
                 </nesting-subsector>
                 <nesting-subsector name="grid_storage">
-                    <subsector name="battery_peak">
-                        <technology name="battery_peak">
+                    <subsector name="battery_off_peak">
+                        <technology name="battery_off_peak">
                             <period year="1975">
                                 <CO2 name="CO2_ETS"/>
                             </period>
@@ -203910,8 +203910,8 @@
                     </subsector>
                 </nesting-subsector>
                 <nesting-subsector name="grid_storage">
-                    <subsector name="battery_peak">
-                        <technology name="battery_peak">
+                    <subsector name="battery_off_peak">
+                        <technology name="battery_off_peak">
                             <period year="1975">
                                 <CO2 name="CO2_ETS"/>
                             </period>
@@ -225087,8 +225087,8 @@
                     </subsector>
                 </nesting-subsector>
                 <nesting-subsector name="grid_storage">
-                    <subsector name="battery_peak">
-                        <technology name="battery_peak">
+                    <subsector name="battery_off_peak">
+                        <technology name="battery_off_peak">
                             <period year="1975">
                                 <CO2 name="CO2_ETS"/>
                             </period>
@@ -246404,8 +246404,8 @@
                     </subsector>
                 </nesting-subsector>
                 <nesting-subsector name="grid_storage">
-                    <subsector name="battery_peak">
-                        <technology name="battery_peak">
+                    <subsector name="battery_off_peak">
+                        <technology name="battery_off_peak">
                             <period year="1975">
                                 <CO2 name="CO2_ETS"/>
                             </period>
@@ -265263,8 +265263,8 @@
                     </subsector>
                 </nesting-subsector>
                 <nesting-subsector name="grid_storage">
-                    <subsector name="battery_peak">
-                        <technology name="battery_peak">
+                    <subsector name="battery_off_peak">
+                        <technology name="battery_off_peak">
                             <period year="1975">
                                 <CO2 name="CO2_ETS"/>
                             </period>
@@ -285752,8 +285752,8 @@
                     </subsector>
                 </nesting-subsector>
                 <nesting-subsector name="grid_storage">
-                    <subsector name="battery_peak">
-                        <technology name="battery_peak">
+                    <subsector name="battery_off_peak">
+                        <technology name="battery_off_peak">
                             <period year="1975">
                                 <CO2 name="CO2_ETS"/>
                             </period>
@@ -307139,8 +307139,8 @@
                     </subsector>
                 </nesting-subsector>
                 <nesting-subsector name="grid_storage">
-                    <subsector name="battery_peak">
-                        <technology name="battery_peak">
+                    <subsector name="battery_off_peak">
+                        <technology name="battery_off_peak">
                             <period year="1975">
                                 <CO2 name="CO2_ETS"/>
                             </period>
@@ -328526,8 +328526,8 @@
                     </subsector>
                 </nesting-subsector>
                 <nesting-subsector name="grid_storage">
-                    <subsector name="battery_peak">
-                        <technology name="battery_peak">
+                    <subsector name="battery_off_peak">
+                        <technology name="battery_off_peak">
                             <period year="1975">
                                 <CO2 name="CO2_ETS"/>
                             </period>
@@ -349913,8 +349913,8 @@
                     </subsector>
                 </nesting-subsector>
                 <nesting-subsector name="grid_storage">
-                    <subsector name="battery_peak">
-                        <technology name="battery_peak">
+                    <subsector name="battery_off_peak">
+                        <technology name="battery_off_peak">
                             <period year="1975">
                                 <CO2 name="CO2_ETS"/>
                             </period>
@@ -368354,8 +368354,8 @@
                     </subsector>
                 </nesting-subsector>
                 <nesting-subsector name="grid_storage">
-                    <subsector name="battery_peak">
-                        <technology name="battery_peak">
+                    <subsector name="battery_off_peak">
+                        <technology name="battery_off_peak">
                             <period year="1975">
                                 <CO2 name="CO2_ETS"/>
                             </period>
@@ -389261,8 +389261,8 @@
                     </subsector>
                 </nesting-subsector>
                 <nesting-subsector name="grid_storage">
-                    <subsector name="battery_peak">
-                        <technology name="battery_peak">
+                    <subsector name="battery_off_peak">
+                        <technology name="battery_off_peak">
                             <period year="1975">
                                 <CO2 name="CO2_ETS"/>
                             </period>
@@ -410438,8 +410438,8 @@
                     </subsector>
                 </nesting-subsector>
                 <nesting-subsector name="grid_storage">
-                    <subsector name="battery_peak">
-                        <technology name="battery_peak">
+                    <subsector name="battery_off_peak">
+                        <technology name="battery_off_peak">
                             <period year="1975">
                                 <CO2 name="CO2_ETS"/>
                             </period>
@@ -431755,8 +431755,8 @@
                     </subsector>
                 </nesting-subsector>
                 <nesting-subsector name="grid_storage">
-                    <subsector name="battery_peak">
-                        <technology name="battery_peak">
+                    <subsector name="battery_off_peak">
+                        <technology name="battery_off_peak">
                             <period year="1975">
                                 <CO2 name="CO2_ETS"/>
                             </period>
@@ -452724,8 +452724,8 @@
                     </subsector>
                 </nesting-subsector>
                 <nesting-subsector name="grid_storage">
-                    <subsector name="battery_peak">
-                        <technology name="battery_peak">
+                    <subsector name="battery_off_peak">
+                        <technology name="battery_off_peak">
                             <period year="1975">
                                 <CO2 name="CO2_ETS"/>
                             </period>
@@ -474111,8 +474111,8 @@
                     </subsector>
                 </nesting-subsector>
                 <nesting-subsector name="grid_storage">
-                    <subsector name="battery_peak">
-                        <technology name="battery_peak">
+                    <subsector name="battery_off_peak">
+                        <technology name="battery_off_peak">
                             <period year="1975">
                                 <CO2 name="CO2_ETS"/>
                             </period>
@@ -492970,8 +492970,8 @@
                     </subsector>
                 </nesting-subsector>
                 <nesting-subsector name="grid_storage">
-                    <subsector name="battery_peak">
-                        <technology name="battery_peak">
+                    <subsector name="battery_off_peak">
+                        <technology name="battery_off_peak">
                             <period year="1975">
                                 <CO2 name="CO2_ETS"/>
                             </period>
@@ -511349,8 +511349,8 @@
                     </subsector>
                 </nesting-subsector>
                 <nesting-subsector name="grid_storage">
-                    <subsector name="battery_peak">
-                        <technology name="battery_peak">
+                    <subsector name="battery_off_peak">
+                        <technology name="battery_off_peak">
                             <period year="1975">
                                 <CO2 name="CO2_ETS"/>
                             </period>
@@ -531838,8 +531838,8 @@
                     </subsector>
                 </nesting-subsector>
                 <nesting-subsector name="grid_storage">
-                    <subsector name="battery_peak">
-                        <technology name="battery_peak">
+                    <subsector name="battery_off_peak">
+                        <technology name="battery_off_peak">
                             <period year="1975">
                                 <CO2 name="CO2_ETS"/>
                             </period>
@@ -553225,8 +553225,8 @@
                     </subsector>
                 </nesting-subsector>
                 <nesting-subsector name="grid_storage">
-                    <subsector name="battery_peak">
-                        <technology name="battery_peak">
+                    <subsector name="battery_off_peak">
+                        <technology name="battery_off_peak">
                             <period year="1975">
                                 <CO2 name="CO2_ETS"/>
                             </period>
