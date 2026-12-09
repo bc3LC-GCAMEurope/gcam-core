@@ -1,11 +1,11 @@
-# File: A23.elecS_subsector_shrwt_interpto.csv
-# Title: Multiple Load Segments Subsector Shareweights
-# Units: unitless
-# Comments: Subsector shareweights for subsectors that are not fixed at calibration values. 
-# These subsectors need a to-value which specifies the value to which the shareweight is being interpolated.
-# Supplysector set to either segment or electricity to apply to all segments not listed
-# Column types: cccccnc 
-# ----------
+# File: A23.elecS_subsector_shrwt_interpto.csv,,,,,,
+# Title: Multiple Load Segments Subsector Shareweights,,,,,,
+# Units: unitless,,,,,,
+# Comments: Subsector shareweights for subsectors that are not fixed at calibration values. ,,,,,,
+# These subsectors need a to-value which specifies the value to which the shareweight is being interpolated.,,,,,,
+# Supplysector set to either segment or electricity to apply to all segments not listed,,,,,,
+# Column types: cccccnc ,,,,,,
+# ----------,,,,,,
 supplysector,subsector,apply.to,from.year,to.year,to.value,interpolation.function
 electricity,coal,share-weight,final-calibration-year,2030,1,linear
 electricity,coal,share-weight,2030,end-year,1,fixed
@@ -24,5 +24,6 @@ electricity,solar,share-weight,2030,end-year,1,fixed
 elect_td_bld,rooftop_pv,share-weight,final-calibration-year,2030,0.25,linear
 elect_td_bld,rooftop_pv,share-weight,2030,end-year,0.25,fixed
 peak generation,grid_storage,share-weight,final-calibration-year,end-year,1,linear
+subpeak generation,grid_storage,share-weight,final-calibration-year,end-year,1,linear
 peak generation,geothermal,share-weight,initial-future-year,end-year,0,fixed
 subpeak generation,geothermal,share-weight,initial-future-year,end-year,0,fixed

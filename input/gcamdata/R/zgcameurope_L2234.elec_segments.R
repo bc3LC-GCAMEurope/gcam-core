@@ -53,6 +53,7 @@ module_gcameurope_L2234.elec_segments <- function(command, ...) {
                      FILE = "gcam-europe/A23.elecS_naming",
                      FILE = "gcam-europe/elecS_time_fraction",
                      FILE = "gcam-europe/A23.elecS_globaltech_non_energy_inputs",
+                     FILE = "gcam-europe/A23.globalinttech_EUR",
                      "L1239.R_elec_supply",
                      "L1233.globaltech_capital_JRC_battery_EUR",
                      unname(unique(JRC_COST_TABLES)),
@@ -181,6 +182,33 @@ module_gcameurope_L2234.elec_segments <- function(command, ...) {
     L2234.R_elec_supply <- L1239.R_elec_supply %>% left_join_error_no_match(GCAM_region_names, by = "GCAM_region_ID") %>%
       select(region, supplysector = segment, subsector = fuel, year, fraction)
 
+    # Replace value factor intercept and slope with EUR-specific values from A23.globalinttech_EUR
+    # Map the single wind_offshore row to both wind_offshore_fixed and wind_offshore_floating
+    A23.globalinttech_EUR_expanded <- A23.globalinttech_EUR %>%
+      filter(intermittent.technology != "wind_offshore") %>%
+      bind_rows(
+        A23.globalinttech_EUR %>%
+          filter(intermittent.technology == "wind_offshore") %>%
+          select(-intermittent.technology) %>%
+          repeat_add_columns(tibble(intermittent.technology = c("wind_offshore_fixed", "wind_offshore_floating")))
+      )
+
+    L223.GlobalIntTechValueFactor_elec <- L223.GlobalIntTechValueFactor_elec %>%
+      left_join(
+        A23.globalinttech_EUR_expanded %>%
+          select(sector.name = supplysector,
+                 subsector.name = subsector,
+                 intermittent.technology,
+                 eur_intercept = value.factor.intercept,
+                 eur_slope = value.factor.slope),
+        by = c("sector.name", "subsector.name", "intermittent.technology")
+      ) %>%
+      mutate(
+        value.factor.intercept = if_else(!is.na(eur_intercept), eur_intercept, value.factor.intercept),
+        value.factor.slope = if_else(!is.na(eur_slope), eur_slope, value.factor.slope)
+      ) %>%
+      select(-eur_intercept, -eur_slope)
+
     # filter all stub tech inputs to only grid region countries
     for(input_nm in MODULE_INPUTS){
       if(grepl("StubTech", input_nm)){
@@ -299,7 +327,8 @@ module_gcameurope_L2234.elec_segments <- function(command, ...) {
                add_units(attributes(get(input_nm))$unit) %>%
                add_precursors(c(input_nm, "gcam-europe/A23.elecS_naming",
                                 if(input_nm %in% OFFSHORE_TABLES) sub("_elec$", "_offshore_EUR", input_nm),
-                                if(input_nm %in% names(JRC_COST_TABLES)) JRC_COST_TABLES[[input_nm]])),
+                                if(input_nm %in% names(JRC_COST_TABLES)) JRC_COST_TABLES[[input_nm]],
+                                if(input_nm == "L223.GlobalIntTechValueFactor_elec") "gcam-europe/A23.globalinttech_EUR")),
              envir = globalenv() )})
 
     # 4. Calibration Year Outputs ---------------------------------
@@ -417,8 +446,8 @@ module_gcameurope_L2234.elec_segments <- function(command, ...) {
     grid_storage_elecS <- A23.elecS_globaltech_shrwt %>%
       filter(subsector == "grid_storage") %>%
       left_join_error_no_match(A23.elecS_naming, by = "supplysector") %>%
-      mutate(technology = paste(technology, name_adder, sep = "_")) %>%
-      distinct(supplysector,subsector, elecS_tech = technology)
+      mutate(elecS_tech = paste(technology, name_adder, sep = "_")) %>%
+      distinct(supplysector, subsector, technology, elecS_tech)
 
 
     # Battery: same approach as the former L113.elecS_globaltech_capital_battery_ATB of GCAM-core/GCAM-USA.
@@ -427,10 +456,11 @@ module_gcameurope_L2234.elec_segments <- function(command, ...) {
     # battery costs (L1233.globaltech_capital_JRC_battery_EUR, Moderate case)
     L2234.battery_ATB_costs <- L1233.globaltech_capital_JRC_battery_EUR %>%
       filter(case == "Moderate") %>%
-      select(technology, period = year, capital.cost, fixed.om, variable.om) %>%
+      select(period = year, capital.cost, fixed.om, variable.om) %>%
       mutate(capital.cost = round(capital.cost, energy.DIGITS_CAPITAL),
              fixed.om = round(fixed.om, energy.DIGITS_OM),
-             variable.om = round(variable.om, energy.DIGITS_OM))
+             variable.om = round(variable.om, energy.DIGITS_OM)) %>%
+      repeat_add_columns(tibble(technology = unique(A23.elecS_globaltech_non_energy_inputs$technology)))
 
     L2234.elecS_globaltech_capital_battery_ATB <- A23.elecS_globaltech_non_energy_inputs %>%
       # expand to all model years (e.g. the final base year may not be in the assumption file) and fill the structure
@@ -442,7 +472,7 @@ module_gcameurope_L2234.elec_segments <- function(command, ...) {
       tidyr::fill(lifetime, steepness, half.life, fcr, capacity.factor, .direction = "up") %>%
       filter(period %in% MODEL_YEARS) %>%
       left_join_error_no_match(L2234.battery_ATB_costs, by = c("technology", "period")) %>%
-      left_join_error_no_match(grid_storage_elecS, by = c("supplysector", "subsector")) %>%
+      left_join_error_no_match(grid_storage_elecS, by = c("supplysector", "subsector", "technology")) %>%
       select(-technology) %>%
       rename(technology = elecS_tech)
 
@@ -494,10 +524,10 @@ module_gcameurope_L2234.elec_segments <- function(command, ...) {
                                                                  "period", "minicam.energy.input", "market.name", "efficiency"),
                                                                region_list = grid_regions$region) %>%
       left_join_error_no_match(grid_regions, by = "region") %>%
-      left_join_error_no_match(L2234.elecS_globaltech_capital_battery_ATB %>% distinct(supplysector, subsector, technology),
-                               by = c("supplysector", "subsector")) %>%
+      left_join_error_no_match(grid_storage_elecS,
+                               by = c("supplysector", "subsector", "stub.technology" = "technology")) %>%
       mutate(market.name = if_else(market.name == "grid_region", grid_region, region),
-             stub.technology = technology) %>%
+             stub.technology = elecS_tech) %>%
       select(region, supplysector, subsector, stub.technology, year = period,
              minicam.energy.input, efficiency, market.name)
 

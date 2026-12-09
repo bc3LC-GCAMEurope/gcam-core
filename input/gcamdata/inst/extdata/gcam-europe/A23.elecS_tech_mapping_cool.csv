@@ -1,9 +1,9 @@
-# File: A23.elecS_tech_mapping_cool.csv
-# Title: Multiple Load Segments to Single Electricity Sector / Cooling Technology Mapping
-# Units: NA
-# Comments: Mapping file between single electricity sector and multiple load segments electricity sector technologies
-# Column types: cccccccccc
-# ----------
+# File: A23.elecS_tech_mapping_cool.csv,,,,,,,,,
+# Title: Multiple Load Segments to Single Electricity Sector / Cooling Technology Mapping,,,,,,,,,
+# Units: NA,,,,,,,,,
+# Comments: Mapping file between single electricity sector and multiple load segments electricity sector technologies,,,,,,,,,
+# Column types: cccccccccc,,,,,,,,,
+# ----------,,,,,,,,,
 Electric.sector,subsector,Electric.sector.technology,supplysector,subsector_1,technology,to.technology,plant_type,cooling_system,water_type
 base load generation,coal,coal_base_conv pul,electricity,coal,coal (conv pul),coal (conv pul) (once through),coal,once through,fresh
 base load generation,coal,coal_base_conv pul,electricity,coal,coal (conv pul),coal (conv pul) (seawater),coal,once through,seawater
@@ -487,7 +487,10 @@ intermediate generation,hydro,hydro_int,electricity,hydro,hydro,hydro_int,no coo
 subpeak generation,hydro,hydro_subpeak,electricity,hydro,hydro,hydro_subpeak,no cooling,none,fresh
 peak generation,hydro,hydro_peak,electricity,hydro,hydro,hydro_peak,no cooling,none,fresh
 elect_td_bld,rooftop_pv,rooftop_pv,electricity,rooftop_pv,rooftop_pv,rooftop_pv,rooftop_pv,rooftop_pv,rooftop_pv
-peak generation,grid_storage,battery,grid_storage,grid_storage,grid_storage,grid_storage,battery,battery,battery
+peak generation,grid_storage,battery_off,grid_storage,grid_storage,grid_storage,grid_storage,battery,battery,battery
+subpeak generation,grid_storage,battery_off,grid_storage,grid_storage,grid_storage,grid_storage,battery,battery,battery
+peak generation,grid_storage,battery_int,grid_storage,grid_storage,grid_storage,grid_storage,battery,battery,battery
+subpeak generation,grid_storage,battery_int,grid_storage,grid_storage,grid_storage,grid_storage,battery,battery,battery
 base load generation,solar,PV_base,electricity,PV,PV,PV_base_storage,no cooling,none,fresh
 intermediate generation,solar,PV_int,electricity,PV,PV,PV_int,no cooling,none,fresh
 subpeak generation,solar,PV_subpeak,electricity,PV,PV,PV_subpeak,no cooling,none,fresh

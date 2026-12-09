@@ -1,0 +1,12 @@
+# File: A23.globalinttech_EUR.csv
+# Title: Electricity sector intermittent technology information
+# Units: unitless for value factor intercept and slope
+# Description: parameters used to calculate value factors for variable techs as a linear function of market share (bounds = (0;1)) for GCAM-Europe countries
+# Column types: cccccnn 
+# ----------
+supplysector,subsector,intermittent.technology,electric.sector.name,trial.market.name,value.factor.intercept,value.factor.slope
+electricity,wind,wind,electricity,wind,0.895,-1.239
+electricity,solar,PV,electricity,solar,0.961,-1.684
+electricity,solar,CSP,electricity,solar,0.961,-1.684
+elect_td_bld,rooftop_pv,rooftop_pv,electricity,solar,0.961,-1.684
+electricity,wind,wind_offshore,electricity,wind_offshore,0.913,-1.628
