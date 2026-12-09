@@ -247,3 +247,81 @@ policy_fueltax_eums_fix2024,Romania,refined liquids transport,refined liquids tr
 policy_fueltax_eums_fix2024,Sweden,refined liquids transport,refined liquids transport,refined liquids transport,trnfuel-tax,2.868875107,2.868875107,2.868875107,2.868875107,2.868875107,2.868875107,5.162638852
 policy_fueltax_eums_fix2024,Slovenia,refined liquids transport,refined liquids transport,refined liquids transport,trnfuel-tax,3.298901515,3.298901515,3.298901515,3.298901515,3.298901515,3.298901515,4.723021794
 policy_fueltax_eums_fix2024,Slovakia,refined liquids transport,refined liquids transport,refined liquids transport,trnfuel-tax,2.961897605,2.961897605,2.961897605,2.961897605,2.961897605,2.961897605,4.078764539
+biogas_manure_adp_preedit.xml,Albania,gas processing,biomass gasification,biomass gasification,biogas_manure_adp,-3.83625,-3.7429,-3.6111,-3.4793,-3.387,-3.2947,-3.2947
+biogas_manure_adp_preedit.xml,Austria,gas processing,biomass gasification,biomass gasification,biogas_manure_adp,-3.83625,-3.7429,-3.6111,-3.4793,-3.387,-3.2947,-3.2947
+biogas_manure_adp_preedit.xml,Belarus,gas processing,biomass gasification,biomass gasification,biogas_manure_adp,-3.83625,-3.7429,-3.6111,-3.4793,-3.387,-3.2947,-3.2947
+biogas_manure_adp_preedit.xml,Belgium,gas processing,biomass gasification,biomass gasification,biogas_manure_adp,-3.83625,-3.7429,-3.6111,-3.4793,-3.387,-3.2947,-3.2947
+biogas_manure_adp_preedit.xml,Bosnia and Herzegovina,gas processing,biomass gasification,biomass gasification,biogas_manure_adp,-3.83625,-3.7429,-3.6111,-3.4793,-3.387,-3.2947,-3.2947
+biogas_manure_adp_preedit.xml,Bulgaria,gas processing,biomass gasification,biomass gasification,biogas_manure_adp,-3.83625,-3.7429,-3.6111,-3.4793,-3.387,-3.2947,-3.2947
+biogas_manure_adp_preedit.xml,Croatia,gas processing,biomass gasification,biomass gasification,biogas_manure_adp,-3.83625,-3.7429,-3.6111,-3.4793,-3.387,-3.2947,-3.2947
+biogas_manure_adp_preedit.xml,Cyprus,gas processing,biomass gasification,biomass gasification,biogas_manure_adp,-3.83625,-3.7429,-3.6111,-3.4793,-3.387,-3.2947,-3.2947
+biogas_manure_adp_preedit.xml,Czech Republic,gas processing,biomass gasification,biomass gasification,biogas_manure_adp,-3.83625,-3.7429,-3.6111,-3.4793,-3.387,-3.2947,-3.2947
+biogas_manure_adp_preedit.xml,Denmark,gas processing,biomass gasification,biomass gasification,biogas_manure_adp,-3.83625,-3.7429,-3.6111,-3.4793,-3.387,-3.2947,-3.2947
+biogas_manure_adp_preedit.xml,Estonia,gas processing,biomass gasification,biomass gasification,biogas_manure_adp,-3.83625,-3.7429,-3.6111,-3.4793,-3.387,-3.2947,-3.2947
+biogas_manure_adp_preedit.xml,Finland,gas processing,biomass gasification,biomass gasification,biogas_manure_adp,-3.83625,-3.7429,-3.6111,-3.4793,-3.387,-3.2947,-3.2947
+biogas_manure_adp_preedit.xml,France,gas processing,biomass gasification,biomass gasification,biogas_manure_adp,-3.83625,-3.7429,-3.6111,-3.4793,-3.387,-3.2947,-3.2947
+biogas_manure_adp_preedit.xml,Germany,gas processing,biomass gasification,biomass gasification,biogas_manure_adp,-3.83625,-3.7429,-3.6111,-3.4793,-3.387,-3.2947,-3.2947
+biogas_manure_adp_preedit.xml,Greece,gas processing,biomass gasification,biomass gasification,biogas_manure_adp,-3.83625,-3.7429,-3.6111,-3.4793,-3.387,-3.2947,-3.2947
+biogas_manure_adp_preedit.xml,Hungary,gas processing,biomass gasification,biomass gasification,biogas_manure_adp,-3.83625,-3.7429,-3.6111,-3.4793,-3.387,-3.2947,-3.2947
+biogas_manure_adp_preedit.xml,Iceland,gas processing,biomass gasification,biomass gasification,biogas_manure_adp,-3.83625,-3.7429,-3.6111,-3.4793,-3.387,-3.2947,-3.2947
+biogas_manure_adp_preedit.xml,Ireland,gas processing,biomass gasification,biomass gasification,biogas_manure_adp,-3.83625,-3.7429,-3.6111,-3.4793,-3.387,-3.2947,-3.2947
+biogas_manure_adp_preedit.xml,Italy,gas processing,biomass gasification,biomass gasification,biogas_manure_adp,-3.83625,-3.7429,-3.6111,-3.4793,-3.387,-3.2947,-3.2947
+biogas_manure_adp_preedit.xml,Latvia,gas processing,biomass gasification,biomass gasification,biogas_manure_adp,-3.83625,-3.7429,-3.6111,-3.4793,-3.387,-3.2947,-3.2947
+biogas_manure_adp_preedit.xml,Lithuania,gas processing,biomass gasification,biomass gasification,biogas_manure_adp,-3.83625,-3.7429,-3.6111,-3.4793,-3.387,-3.2947,-3.2947
+biogas_manure_adp_preedit.xml,Luxembourg,gas processing,biomass gasification,biomass gasification,biogas_manure_adp,-3.83625,-3.7429,-3.6111,-3.4793,-3.387,-3.2947,-3.2947
+biogas_manure_adp_preedit.xml,Macedonia,gas processing,biomass gasification,biomass gasification,biogas_manure_adp,-3.83625,-3.7429,-3.6111,-3.4793,-3.387,-3.2947,-3.2947
+biogas_manure_adp_preedit.xml,Malta,gas processing,biomass gasification,biomass gasification,biogas_manure_adp,-3.83625,-3.7429,-3.6111,-3.4793,-3.387,-3.2947,-3.2947
+biogas_manure_adp_preedit.xml,Moldova,gas processing,biomass gasification,biomass gasification,biogas_manure_adp,-3.83625,-3.7429,-3.6111,-3.4793,-3.387,-3.2947,-3.2947
+biogas_manure_adp_preedit.xml,Netherlands,gas processing,biomass gasification,biomass gasification,biogas_manure_adp,-3.83625,-3.7429,-3.6111,-3.4793,-3.387,-3.2947,-3.2947
+biogas_manure_adp_preedit.xml,Norway,gas processing,biomass gasification,biomass gasification,biogas_manure_adp,-3.83625,-3.7429,-3.6111,-3.4793,-3.387,-3.2947,-3.2947
+biogas_manure_adp_preedit.xml,Poland,gas processing,biomass gasification,biomass gasification,biogas_manure_adp,-3.83625,-3.7429,-3.6111,-3.4793,-3.387,-3.2947,-3.2947
+biogas_manure_adp_preedit.xml,Portugal,gas processing,biomass gasification,biomass gasification,biogas_manure_adp,-3.83625,-3.7429,-3.6111,-3.4793,-3.387,-3.2947,-3.2947
+biogas_manure_adp_preedit.xml,Romania,gas processing,biomass gasification,biomass gasification,biogas_manure_adp,-3.83625,-3.7429,-3.6111,-3.4793,-3.387,-3.2947,-3.2947
+biogas_manure_adp_preedit.xml,Serbia and Montenegro,gas processing,biomass gasification,biomass gasification,biogas_manure_adp,-3.83625,-3.7429,-3.6111,-3.4793,-3.387,-3.2947,-3.2947
+biogas_manure_adp_preedit.xml,Slovakia,gas processing,biomass gasification,biomass gasification,biogas_manure_adp,-3.83625,-3.7429,-3.6111,-3.4793,-3.387,-3.2947,-3.2947
+biogas_manure_adp_preedit.xml,Slovenia,gas processing,biomass gasification,biomass gasification,biogas_manure_adp,-3.83625,-3.7429,-3.6111,-3.4793,-3.387,-3.2947,-3.2947
+biogas_manure_adp_preedit.xml,Spain,gas processing,biomass gasification,biomass gasification,biogas_manure_adp,-3.83625,-3.7429,-3.6111,-3.4793,-3.387,-3.2947,-3.2947
+biogas_manure_adp_preedit.xml,Sweden,gas processing,biomass gasification,biomass gasification,biogas_manure_adp,-3.83625,-3.7429,-3.6111,-3.4793,-3.387,-3.2947,-3.2947
+biogas_manure_adp_preedit.xml,Switzerland,gas processing,biomass gasification,biomass gasification,biogas_manure_adp,-3.83625,-3.7429,-3.6111,-3.4793,-3.387,-3.2947,-3.2947
+biogas_manure_adp_preedit.xml,Turkey,gas processing,biomass gasification,biomass gasification,biogas_manure_adp,-3.83625,-3.7429,-3.6111,-3.4793,-3.387,-3.2947,-3.2947
+biogas_manure_adp_preedit.xml,UK,gas processing,biomass gasification,biomass gasification,biogas_manure_adp,-3.83625,-3.7429,-3.6111,-3.4793,-3.387,-3.2947,-3.2947
+biogas_manure_adp_preedit.xml,Ukraine,gas processing,biomass gasification,biomass gasification,biogas_manure_adp,-3.83625,-3.7429,-3.6111,-3.4793,-3.387,-3.2947,-3.2947
+biogas_manure_adp_2021_preedit.xml,Albania,gas processing,biomass gasification,biomass gasification,biogas_manure_adp,-3.9296,,,,,,
+biogas_manure_adp_2021_preedit.xml,Austria,gas processing,biomass gasification,biomass gasification,biogas_manure_adp,-3.9296,,,,,,
+biogas_manure_adp_2021_preedit.xml,Belarus,gas processing,biomass gasification,biomass gasification,biogas_manure_adp,-3.9296,,,,,,
+biogas_manure_adp_2021_preedit.xml,Belgium,gas processing,biomass gasification,biomass gasification,biogas_manure_adp,-3.9296,,,,,,
+biogas_manure_adp_2021_preedit.xml,Bosnia and Herzegovina,gas processing,biomass gasification,biomass gasification,biogas_manure_adp,-3.9296,,,,,,
+biogas_manure_adp_2021_preedit.xml,Bulgaria,gas processing,biomass gasification,biomass gasification,biogas_manure_adp,-3.9296,,,,,,
+biogas_manure_adp_2021_preedit.xml,Croatia,gas processing,biomass gasification,biomass gasification,biogas_manure_adp,-3.9296,,,,,,
+biogas_manure_adp_2021_preedit.xml,Cyprus,gas processing,biomass gasification,biomass gasification,biogas_manure_adp,-3.9296,,,,,,
+biogas_manure_adp_2021_preedit.xml,Czech Republic,gas processing,biomass gasification,biomass gasification,biogas_manure_adp,-3.9296,,,,,,
+biogas_manure_adp_2021_preedit.xml,Denmark,gas processing,biomass gasification,biomass gasification,biogas_manure_adp,-3.9296,,,,,,
+biogas_manure_adp_2021_preedit.xml,Estonia,gas processing,biomass gasification,biomass gasification,biogas_manure_adp,-3.9296,,,,,,
+biogas_manure_adp_2021_preedit.xml,Finland,gas processing,biomass gasification,biomass gasification,biogas_manure_adp,-3.9296,,,,,,
+biogas_manure_adp_2021_preedit.xml,France,gas processing,biomass gasification,biomass gasification,biogas_manure_adp,-3.9296,,,,,,
+biogas_manure_adp_2021_preedit.xml,Germany,gas processing,biomass gasification,biomass gasification,biogas_manure_adp,-3.9296,,,,,,
+biogas_manure_adp_2021_preedit.xml,Greece,gas processing,biomass gasification,biomass gasification,biogas_manure_adp,-3.9296,,,,,,
+biogas_manure_adp_2021_preedit.xml,Hungary,gas processing,biomass gasification,biomass gasification,biogas_manure_adp,-3.9296,,,,,,
+biogas_manure_adp_2021_preedit.xml,Iceland,gas processing,biomass gasification,biomass gasification,biogas_manure_adp,-3.9296,,,,,,
+biogas_manure_adp_2021_preedit.xml,Ireland,gas processing,biomass gasification,biomass gasification,biogas_manure_adp,-3.9296,,,,,,
+biogas_manure_adp_2021_preedit.xml,Italy,gas processing,biomass gasification,biomass gasification,biogas_manure_adp,-3.9296,,,,,,
+biogas_manure_adp_2021_preedit.xml,Latvia,gas processing,biomass gasification,biomass gasification,biogas_manure_adp,-3.9296,,,,,,
+biogas_manure_adp_2021_preedit.xml,Lithuania,gas processing,biomass gasification,biomass gasification,biogas_manure_adp,-3.9296,,,,,,
+biogas_manure_adp_2021_preedit.xml,Luxembourg,gas processing,biomass gasification,biomass gasification,biogas_manure_adp,-3.9296,,,,,,
+biogas_manure_adp_2021_preedit.xml,Macedonia,gas processing,biomass gasification,biomass gasification,biogas_manure_adp,-3.9296,,,,,,
+biogas_manure_adp_2021_preedit.xml,Malta,gas processing,biomass gasification,biomass gasification,biogas_manure_adp,-3.9296,,,,,,
+biogas_manure_adp_2021_preedit.xml,Moldova,gas processing,biomass gasification,biomass gasification,biogas_manure_adp,-3.9296,,,,,,
+biogas_manure_adp_2021_preedit.xml,Netherlands,gas processing,biomass gasification,biomass gasification,biogas_manure_adp,-3.9296,,,,,,
+biogas_manure_adp_2021_preedit.xml,Norway,gas processing,biomass gasification,biomass gasification,biogas_manure_adp,-3.9296,,,,,,
+biogas_manure_adp_2021_preedit.xml,Poland,gas processing,biomass gasification,biomass gasification,biogas_manure_adp,-3.9296,,,,,,
+biogas_manure_adp_2021_preedit.xml,Portugal,gas processing,biomass gasification,biomass gasification,biogas_manure_adp,-3.9296,,,,,,
+biogas_manure_adp_2021_preedit.xml,Romania,gas processing,biomass gasification,biomass gasification,biogas_manure_adp,-3.9296,,,,,,
+biogas_manure_adp_2021_preedit.xml,Serbia and Montenegro,gas processing,biomass gasification,biomass gasification,biogas_manure_adp,-3.9296,,,,,,
+biogas_manure_adp_2021_preedit.xml,Slovakia,gas processing,biomass gasification,biomass gasification,biogas_manure_adp,-3.9296,,,,,,
+biogas_manure_adp_2021_preedit.xml,Slovenia,gas processing,biomass gasification,biomass gasification,biogas_manure_adp,-3.9296,,,,,,
+biogas_manure_adp_2021_preedit.xml,Spain,gas processing,biomass gasification,biomass gasification,biogas_manure_adp,-3.9296,,,,,,
+biogas_manure_adp_2021_preedit.xml,Sweden,gas processing,biomass gasification,biomass gasification,biogas_manure_adp,-3.9296,,,,,,
+biogas_manure_adp_2021_preedit.xml,Switzerland,gas processing,biomass gasification,biomass gasification,biogas_manure_adp,-3.9296,,,,,,
+biogas_manure_adp_2021_preedit.xml,Turkey,gas processing,biomass gasification,biomass gasification,biogas_manure_adp,-3.9296,,,,,,
+biogas_manure_adp_2021_preedit.xml,UK,gas processing,biomass gasification,biomass gasification,biogas_manure_adp,-3.9296,,,,,,
+biogas_manure_adp_2021_preedit.xml,Ukraine,gas processing,biomass gasification,biomass gasification,biogas_manure_adp,-3.9296,,,,,,

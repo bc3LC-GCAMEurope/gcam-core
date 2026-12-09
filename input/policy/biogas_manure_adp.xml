@@ -1,0 +1,3945 @@
+<?xml version="1.0" encoding="UTF-8"?><scenario>
+<world>
+        <region name="Albania">
+            <supplysector name="gas processing">
+                <subsector name="biomass gasification">
+                    <stub-technology name="biomass gasification">
+                        <period year="2021">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.9296</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                    </stub-technology>
+                </subsector>
+            </supplysector>
+        </region>
+        <region name="Austria">
+            <supplysector name="gas processing">
+                <subsector name="biomass gasification">
+                    <stub-technology name="biomass gasification">
+                        <period year="2021">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.9296</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                    </stub-technology>
+                </subsector>
+            </supplysector>
+        </region>
+        <region name="Belarus">
+            <supplysector name="gas processing">
+                <subsector name="biomass gasification">
+                    <stub-technology name="biomass gasification">
+                        <period year="2021">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.9296</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                    </stub-technology>
+                </subsector>
+            </supplysector>
+        </region>
+        <region name="Belgium">
+            <supplysector name="gas processing">
+                <subsector name="biomass gasification">
+                    <stub-technology name="biomass gasification">
+                        <period year="2021">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.9296</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                    </stub-technology>
+                </subsector>
+            </supplysector>
+        </region>
+        <region name="Bosnia and Herzegovina">
+            <supplysector name="gas processing">
+                <subsector name="biomass gasification">
+                    <stub-technology name="biomass gasification">
+                        <period year="2021">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.9296</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                    </stub-technology>
+                </subsector>
+            </supplysector>
+        </region>
+        <region name="Bulgaria">
+            <supplysector name="gas processing">
+                <subsector name="biomass gasification">
+                    <stub-technology name="biomass gasification">
+                        <period year="2021">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.9296</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                    </stub-technology>
+                </subsector>
+            </supplysector>
+        </region>
+        <region name="Croatia">
+            <supplysector name="gas processing">
+                <subsector name="biomass gasification">
+                    <stub-technology name="biomass gasification">
+                        <period year="2021">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.9296</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                    </stub-technology>
+                </subsector>
+            </supplysector>
+        </region>
+        <region name="Cyprus">
+            <supplysector name="gas processing">
+                <subsector name="biomass gasification">
+                    <stub-technology name="biomass gasification">
+                        <period year="2021">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.9296</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                    </stub-technology>
+                </subsector>
+            </supplysector>
+        </region>
+        <region name="Czech Republic">
+            <supplysector name="gas processing">
+                <subsector name="biomass gasification">
+                    <stub-technology name="biomass gasification">
+                        <period year="2021">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.9296</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                    </stub-technology>
+                </subsector>
+            </supplysector>
+        </region>
+        <region name="Denmark">
+            <supplysector name="gas processing">
+                <subsector name="biomass gasification">
+                    <stub-technology name="biomass gasification">
+                        <period year="2021">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.9296</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                    </stub-technology>
+                </subsector>
+            </supplysector>
+        </region>
+        <region name="Estonia">
+            <supplysector name="gas processing">
+                <subsector name="biomass gasification">
+                    <stub-technology name="biomass gasification">
+                        <period year="2021">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.9296</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                    </stub-technology>
+                </subsector>
+            </supplysector>
+        </region>
+        <region name="Finland">
+            <supplysector name="gas processing">
+                <subsector name="biomass gasification">
+                    <stub-technology name="biomass gasification">
+                        <period year="2021">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.9296</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                    </stub-technology>
+                </subsector>
+            </supplysector>
+        </region>
+        <region name="France">
+            <supplysector name="gas processing">
+                <subsector name="biomass gasification">
+                    <stub-technology name="biomass gasification">
+                        <period year="2021">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.9296</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                    </stub-technology>
+                </subsector>
+            </supplysector>
+        </region>
+        <region name="Germany">
+            <supplysector name="gas processing">
+                <subsector name="biomass gasification">
+                    <stub-technology name="biomass gasification">
+                        <period year="2021">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.9296</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                    </stub-technology>
+                </subsector>
+            </supplysector>
+        </region>
+        <region name="Greece">
+            <supplysector name="gas processing">
+                <subsector name="biomass gasification">
+                    <stub-technology name="biomass gasification">
+                        <period year="2021">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.9296</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                    </stub-technology>
+                </subsector>
+            </supplysector>
+        </region>
+        <region name="Hungary">
+            <supplysector name="gas processing">
+                <subsector name="biomass gasification">
+                    <stub-technology name="biomass gasification">
+                        <period year="2021">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.9296</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                    </stub-technology>
+                </subsector>
+            </supplysector>
+        </region>
+        <region name="Iceland">
+            <supplysector name="gas processing">
+                <subsector name="biomass gasification">
+                    <stub-technology name="biomass gasification">
+                        <period year="2021">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.9296</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                    </stub-technology>
+                </subsector>
+            </supplysector>
+        </region>
+        <region name="Ireland">
+            <supplysector name="gas processing">
+                <subsector name="biomass gasification">
+                    <stub-technology name="biomass gasification">
+                        <period year="2021">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.9296</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                    </stub-technology>
+                </subsector>
+            </supplysector>
+        </region>
+        <region name="Italy">
+            <supplysector name="gas processing">
+                <subsector name="biomass gasification">
+                    <stub-technology name="biomass gasification">
+                        <period year="2021">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.9296</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                    </stub-technology>
+                </subsector>
+            </supplysector>
+        </region>
+        <region name="Latvia">
+            <supplysector name="gas processing">
+                <subsector name="biomass gasification">
+                    <stub-technology name="biomass gasification">
+                        <period year="2021">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.9296</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                    </stub-technology>
+                </subsector>
+            </supplysector>
+        </region>
+        <region name="Lithuania">
+            <supplysector name="gas processing">
+                <subsector name="biomass gasification">
+                    <stub-technology name="biomass gasification">
+                        <period year="2021">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.9296</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                    </stub-technology>
+                </subsector>
+            </supplysector>
+        </region>
+        <region name="Luxembourg">
+            <supplysector name="gas processing">
+                <subsector name="biomass gasification">
+                    <stub-technology name="biomass gasification">
+                        <period year="2021">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.9296</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                    </stub-technology>
+                </subsector>
+            </supplysector>
+        </region>
+        <region name="Macedonia">
+            <supplysector name="gas processing">
+                <subsector name="biomass gasification">
+                    <stub-technology name="biomass gasification">
+                        <period year="2021">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.9296</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                    </stub-technology>
+                </subsector>
+            </supplysector>
+        </region>
+        <region name="Malta">
+            <supplysector name="gas processing">
+                <subsector name="biomass gasification">
+                    <stub-technology name="biomass gasification">
+                        <period year="2021">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.9296</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                    </stub-technology>
+                </subsector>
+            </supplysector>
+        </region>
+        <region name="Moldova">
+            <supplysector name="gas processing">
+                <subsector name="biomass gasification">
+                    <stub-technology name="biomass gasification">
+                        <period year="2021">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.9296</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                    </stub-technology>
+                </subsector>
+            </supplysector>
+        </region>
+        <region name="Netherlands">
+            <supplysector name="gas processing">
+                <subsector name="biomass gasification">
+                    <stub-technology name="biomass gasification">
+                        <period year="2021">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.9296</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                    </stub-technology>
+                </subsector>
+            </supplysector>
+        </region>
+        <region name="Norway">
+            <supplysector name="gas processing">
+                <subsector name="biomass gasification">
+                    <stub-technology name="biomass gasification">
+                        <period year="2021">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.9296</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                    </stub-technology>
+                </subsector>
+            </supplysector>
+        </region>
+        <region name="Poland">
+            <supplysector name="gas processing">
+                <subsector name="biomass gasification">
+                    <stub-technology name="biomass gasification">
+                        <period year="2021">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.9296</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                    </stub-technology>
+                </subsector>
+            </supplysector>
+        </region>
+        <region name="Portugal">
+            <supplysector name="gas processing">
+                <subsector name="biomass gasification">
+                    <stub-technology name="biomass gasification">
+                        <period year="2021">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.9296</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                    </stub-technology>
+                </subsector>
+            </supplysector>
+        </region>
+        <region name="Romania">
+            <supplysector name="gas processing">
+                <subsector name="biomass gasification">
+                    <stub-technology name="biomass gasification">
+                        <period year="2021">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.9296</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                    </stub-technology>
+                </subsector>
+            </supplysector>
+        </region>
+        <region name="Serbia and Montenegro">
+            <supplysector name="gas processing">
+                <subsector name="biomass gasification">
+                    <stub-technology name="biomass gasification">
+                        <period year="2021">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.9296</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                    </stub-technology>
+                </subsector>
+            </supplysector>
+        </region>
+        <region name="Slovakia">
+            <supplysector name="gas processing">
+                <subsector name="biomass gasification">
+                    <stub-technology name="biomass gasification">
+                        <period year="2021">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.9296</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                    </stub-technology>
+                </subsector>
+            </supplysector>
+        </region>
+        <region name="Slovenia">
+            <supplysector name="gas processing">
+                <subsector name="biomass gasification">
+                    <stub-technology name="biomass gasification">
+                        <period year="2021">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.9296</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                    </stub-technology>
+                </subsector>
+            </supplysector>
+        </region>
+        <region name="Spain">
+            <supplysector name="gas processing">
+                <subsector name="biomass gasification">
+                    <stub-technology name="biomass gasification">
+                        <period year="2021">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.9296</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                    </stub-technology>
+                </subsector>
+            </supplysector>
+        </region>
+        <region name="Sweden">
+            <supplysector name="gas processing">
+                <subsector name="biomass gasification">
+                    <stub-technology name="biomass gasification">
+                        <period year="2021">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.9296</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                    </stub-technology>
+                </subsector>
+            </supplysector>
+        </region>
+        <region name="Switzerland">
+            <supplysector name="gas processing">
+                <subsector name="biomass gasification">
+                    <stub-technology name="biomass gasification">
+                        <period year="2021">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.9296</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                    </stub-technology>
+                </subsector>
+            </supplysector>
+        </region>
+        <region name="Turkey">
+            <supplysector name="gas processing">
+                <subsector name="biomass gasification">
+                    <stub-technology name="biomass gasification">
+                        <period year="2021">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.9296</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                    </stub-technology>
+                </subsector>
+            </supplysector>
+        </region>
+        <region name="UK">
+            <supplysector name="gas processing">
+                <subsector name="biomass gasification">
+                    <stub-technology name="biomass gasification">
+                        <period year="2021">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.9296</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                    </stub-technology>
+                </subsector>
+            </supplysector>
+        </region>
+        <region name="Ukraine">
+            <supplysector name="gas processing">
+                <subsector name="biomass gasification">
+                    <stub-technology name="biomass gasification">
+                        <period year="2021">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.9296</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                    </stub-technology>
+                </subsector>
+            </supplysector>
+        </region>
+    </world>
+    <world>
+        <region name="Albania">
+            <supplysector name="gas processing">
+                <subsector name="biomass gasification">
+                    <stub-technology name="biomass gasification">
+                        <period year="2025">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.83625</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2030">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.7429</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2035">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.6111</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2040">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.4793</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2045">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.387</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2050">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2055">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2060">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2065">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2070">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2075">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2080">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2085">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2090">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2095">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2100">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                    </stub-technology>
+                </subsector>
+            </supplysector>
+        </region>
+        <region name="Austria">
+            <supplysector name="gas processing">
+                <subsector name="biomass gasification">
+                    <stub-technology name="biomass gasification">
+                        <period year="2025">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.83625</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2030">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.7429</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2035">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.6111</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2040">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.4793</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2045">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.387</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2050">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2055">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2060">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2065">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2070">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2075">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2080">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2085">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2090">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2095">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2100">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                    </stub-technology>
+                </subsector>
+            </supplysector>
+        </region>
+        <region name="Belarus">
+            <supplysector name="gas processing">
+                <subsector name="biomass gasification">
+                    <stub-technology name="biomass gasification">
+                        <period year="2025">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.83625</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2030">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.7429</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2035">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.6111</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2040">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.4793</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2045">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.387</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2050">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2055">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2060">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2065">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2070">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2075">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2080">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2085">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2090">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2095">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2100">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                    </stub-technology>
+                </subsector>
+            </supplysector>
+        </region>
+        <region name="Belgium">
+            <supplysector name="gas processing">
+                <subsector name="biomass gasification">
+                    <stub-technology name="biomass gasification">
+                        <period year="2025">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.83625</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2030">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.7429</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2035">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.6111</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2040">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.4793</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2045">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.387</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2050">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2055">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2060">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2065">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2070">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2075">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2080">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2085">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2090">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2095">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2100">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                    </stub-technology>
+                </subsector>
+            </supplysector>
+        </region>
+        <region name="Bosnia and Herzegovina">
+            <supplysector name="gas processing">
+                <subsector name="biomass gasification">
+                    <stub-technology name="biomass gasification">
+                        <period year="2025">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.83625</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2030">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.7429</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2035">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.6111</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2040">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.4793</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2045">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.387</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2050">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2055">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2060">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2065">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2070">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2075">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2080">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2085">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2090">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2095">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2100">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                    </stub-technology>
+                </subsector>
+            </supplysector>
+        </region>
+        <region name="Bulgaria">
+            <supplysector name="gas processing">
+                <subsector name="biomass gasification">
+                    <stub-technology name="biomass gasification">
+                        <period year="2025">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.83625</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2030">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.7429</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2035">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.6111</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2040">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.4793</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2045">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.387</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2050">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2055">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2060">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2065">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2070">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2075">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2080">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2085">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2090">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2095">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2100">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                    </stub-technology>
+                </subsector>
+            </supplysector>
+        </region>
+        <region name="Croatia">
+            <supplysector name="gas processing">
+                <subsector name="biomass gasification">
+                    <stub-technology name="biomass gasification">
+                        <period year="2025">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.83625</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2030">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.7429</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2035">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.6111</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2040">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.4793</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2045">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.387</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2050">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2055">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2060">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2065">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2070">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2075">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2080">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2085">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2090">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2095">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2100">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                    </stub-technology>
+                </subsector>
+            </supplysector>
+        </region>
+        <region name="Cyprus">
+            <supplysector name="gas processing">
+                <subsector name="biomass gasification">
+                    <stub-technology name="biomass gasification">
+                        <period year="2025">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.83625</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2030">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.7429</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2035">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.6111</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2040">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.4793</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2045">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.387</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2050">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2055">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2060">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2065">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2070">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2075">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2080">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2085">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2090">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2095">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2100">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                    </stub-technology>
+                </subsector>
+            </supplysector>
+        </region>
+        <region name="Czech Republic">
+            <supplysector name="gas processing">
+                <subsector name="biomass gasification">
+                    <stub-technology name="biomass gasification">
+                        <period year="2025">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.83625</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2030">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.7429</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2035">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.6111</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2040">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.4793</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2045">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.387</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2050">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2055">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2060">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2065">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2070">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2075">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2080">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2085">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2090">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2095">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2100">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                    </stub-technology>
+                </subsector>
+            </supplysector>
+        </region>
+        <region name="Denmark">
+            <supplysector name="gas processing">
+                <subsector name="biomass gasification">
+                    <stub-technology name="biomass gasification">
+                        <period year="2025">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.83625</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2030">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.7429</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2035">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.6111</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2040">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.4793</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2045">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.387</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2050">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2055">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2060">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2065">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2070">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2075">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2080">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2085">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2090">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2095">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2100">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                    </stub-technology>
+                </subsector>
+            </supplysector>
+        </region>
+        <region name="Estonia">
+            <supplysector name="gas processing">
+                <subsector name="biomass gasification">
+                    <stub-technology name="biomass gasification">
+                        <period year="2025">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.83625</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2030">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.7429</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2035">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.6111</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2040">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.4793</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2045">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.387</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2050">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2055">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2060">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2065">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2070">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2075">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2080">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2085">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2090">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2095">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2100">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                    </stub-technology>
+                </subsector>
+            </supplysector>
+        </region>
+        <region name="Finland">
+            <supplysector name="gas processing">
+                <subsector name="biomass gasification">
+                    <stub-technology name="biomass gasification">
+                        <period year="2025">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.83625</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2030">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.7429</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2035">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.6111</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2040">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.4793</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2045">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.387</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2050">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2055">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2060">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2065">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2070">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2075">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2080">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2085">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2090">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2095">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2100">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                    </stub-technology>
+                </subsector>
+            </supplysector>
+        </region>
+        <region name="France">
+            <supplysector name="gas processing">
+                <subsector name="biomass gasification">
+                    <stub-technology name="biomass gasification">
+                        <period year="2025">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.83625</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2030">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.7429</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2035">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.6111</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2040">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.4793</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2045">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.387</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2050">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2055">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2060">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2065">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2070">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2075">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2080">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2085">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2090">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2095">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2100">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                    </stub-technology>
+                </subsector>
+            </supplysector>
+        </region>
+        <region name="Germany">
+            <supplysector name="gas processing">
+                <subsector name="biomass gasification">
+                    <stub-technology name="biomass gasification">
+                        <period year="2025">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.83625</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2030">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.7429</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2035">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.6111</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2040">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.4793</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2045">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.387</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2050">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2055">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2060">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2065">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2070">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2075">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2080">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2085">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2090">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2095">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2100">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                    </stub-technology>
+                </subsector>
+            </supplysector>
+        </region>
+        <region name="Greece">
+            <supplysector name="gas processing">
+                <subsector name="biomass gasification">
+                    <stub-technology name="biomass gasification">
+                        <period year="2025">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.83625</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2030">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.7429</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2035">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.6111</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2040">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.4793</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2045">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.387</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2050">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2055">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2060">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2065">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2070">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2075">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2080">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2085">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2090">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2095">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2100">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                    </stub-technology>
+                </subsector>
+            </supplysector>
+        </region>
+        <region name="Hungary">
+            <supplysector name="gas processing">
+                <subsector name="biomass gasification">
+                    <stub-technology name="biomass gasification">
+                        <period year="2025">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.83625</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2030">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.7429</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2035">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.6111</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2040">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.4793</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2045">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.387</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2050">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2055">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2060">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2065">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2070">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2075">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2080">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2085">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2090">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2095">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2100">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                    </stub-technology>
+                </subsector>
+            </supplysector>
+        </region>
+        <region name="Iceland">
+            <supplysector name="gas processing">
+                <subsector name="biomass gasification">
+                    <stub-technology name="biomass gasification">
+                        <period year="2025">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.83625</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2030">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.7429</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2035">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.6111</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2040">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.4793</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2045">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.387</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2050">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2055">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2060">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2065">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2070">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2075">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2080">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2085">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2090">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2095">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2100">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                    </stub-technology>
+                </subsector>
+            </supplysector>
+        </region>
+        <region name="Ireland">
+            <supplysector name="gas processing">
+                <subsector name="biomass gasification">
+                    <stub-technology name="biomass gasification">
+                        <period year="2025">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.83625</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2030">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.7429</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2035">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.6111</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2040">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.4793</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2045">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.387</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2050">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2055">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2060">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2065">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2070">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2075">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2080">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2085">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2090">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2095">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2100">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                    </stub-technology>
+                </subsector>
+            </supplysector>
+        </region>
+        <region name="Italy">
+            <supplysector name="gas processing">
+                <subsector name="biomass gasification">
+                    <stub-technology name="biomass gasification">
+                        <period year="2025">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.83625</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2030">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.7429</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2035">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.6111</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2040">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.4793</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2045">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.387</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2050">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2055">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2060">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2065">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2070">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2075">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2080">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2085">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2090">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2095">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2100">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                    </stub-technology>
+                </subsector>
+            </supplysector>
+        </region>
+        <region name="Latvia">
+            <supplysector name="gas processing">
+                <subsector name="biomass gasification">
+                    <stub-technology name="biomass gasification">
+                        <period year="2025">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.83625</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2030">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.7429</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2035">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.6111</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2040">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.4793</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2045">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.387</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2050">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2055">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2060">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2065">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2070">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2075">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2080">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2085">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2090">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2095">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2100">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                    </stub-technology>
+                </subsector>
+            </supplysector>
+        </region>
+        <region name="Lithuania">
+            <supplysector name="gas processing">
+                <subsector name="biomass gasification">
+                    <stub-technology name="biomass gasification">
+                        <period year="2025">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.83625</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2030">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.7429</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2035">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.6111</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2040">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.4793</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2045">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.387</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2050">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2055">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2060">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2065">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2070">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2075">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2080">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2085">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2090">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2095">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2100">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                    </stub-technology>
+                </subsector>
+            </supplysector>
+        </region>
+        <region name="Luxembourg">
+            <supplysector name="gas processing">
+                <subsector name="biomass gasification">
+                    <stub-technology name="biomass gasification">
+                        <period year="2025">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.83625</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2030">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.7429</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2035">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.6111</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2040">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.4793</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2045">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.387</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2050">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2055">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2060">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2065">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2070">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2075">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2080">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2085">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2090">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2095">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2100">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                    </stub-technology>
+                </subsector>
+            </supplysector>
+        </region>
+        <region name="Macedonia">
+            <supplysector name="gas processing">
+                <subsector name="biomass gasification">
+                    <stub-technology name="biomass gasification">
+                        <period year="2025">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.83625</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2030">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.7429</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2035">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.6111</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2040">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.4793</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2045">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.387</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2050">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2055">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2060">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2065">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2070">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2075">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2080">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2085">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2090">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2095">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2100">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                    </stub-technology>
+                </subsector>
+            </supplysector>
+        </region>
+        <region name="Malta">
+            <supplysector name="gas processing">
+                <subsector name="biomass gasification">
+                    <stub-technology name="biomass gasification">
+                        <period year="2025">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.83625</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2030">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.7429</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2035">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.6111</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2040">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.4793</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2045">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.387</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2050">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2055">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2060">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2065">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2070">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2075">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2080">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2085">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2090">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2095">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2100">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                    </stub-technology>
+                </subsector>
+            </supplysector>
+        </region>
+        <region name="Moldova">
+            <supplysector name="gas processing">
+                <subsector name="biomass gasification">
+                    <stub-technology name="biomass gasification">
+                        <period year="2025">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.83625</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2030">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.7429</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2035">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.6111</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2040">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.4793</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2045">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.387</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2050">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2055">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2060">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2065">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2070">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2075">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2080">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2085">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2090">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2095">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2100">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                    </stub-technology>
+                </subsector>
+            </supplysector>
+        </region>
+        <region name="Netherlands">
+            <supplysector name="gas processing">
+                <subsector name="biomass gasification">
+                    <stub-technology name="biomass gasification">
+                        <period year="2025">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.83625</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2030">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.7429</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2035">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.6111</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2040">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.4793</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2045">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.387</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2050">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2055">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2060">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2065">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2070">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2075">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2080">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2085">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2090">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2095">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2100">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                    </stub-technology>
+                </subsector>
+            </supplysector>
+        </region>
+        <region name="Norway">
+            <supplysector name="gas processing">
+                <subsector name="biomass gasification">
+                    <stub-technology name="biomass gasification">
+                        <period year="2025">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.83625</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2030">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.7429</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2035">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.6111</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2040">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.4793</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2045">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.387</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2050">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2055">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2060">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2065">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2070">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2075">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2080">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2085">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2090">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2095">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2100">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                    </stub-technology>
+                </subsector>
+            </supplysector>
+        </region>
+        <region name="Poland">
+            <supplysector name="gas processing">
+                <subsector name="biomass gasification">
+                    <stub-technology name="biomass gasification">
+                        <period year="2025">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.83625</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2030">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.7429</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2035">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.6111</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2040">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.4793</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2045">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.387</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2050">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2055">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2060">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2065">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2070">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2075">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2080">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2085">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2090">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2095">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2100">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                    </stub-technology>
+                </subsector>
+            </supplysector>
+        </region>
+        <region name="Portugal">
+            <supplysector name="gas processing">
+                <subsector name="biomass gasification">
+                    <stub-technology name="biomass gasification">
+                        <period year="2025">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.83625</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2030">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.7429</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2035">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.6111</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2040">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.4793</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2045">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.387</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2050">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2055">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2060">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2065">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2070">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2075">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2080">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2085">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2090">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2095">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2100">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                    </stub-technology>
+                </subsector>
+            </supplysector>
+        </region>
+        <region name="Romania">
+            <supplysector name="gas processing">
+                <subsector name="biomass gasification">
+                    <stub-technology name="biomass gasification">
+                        <period year="2025">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.83625</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2030">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.7429</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2035">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.6111</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2040">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.4793</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2045">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.387</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2050">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2055">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2060">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2065">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2070">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2075">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2080">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2085">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2090">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2095">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2100">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                    </stub-technology>
+                </subsector>
+            </supplysector>
+        </region>
+        <region name="Serbia and Montenegro">
+            <supplysector name="gas processing">
+                <subsector name="biomass gasification">
+                    <stub-technology name="biomass gasification">
+                        <period year="2025">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.83625</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2030">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.7429</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2035">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.6111</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2040">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.4793</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2045">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.387</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2050">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2055">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2060">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2065">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2070">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2075">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2080">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2085">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2090">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2095">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2100">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                    </stub-technology>
+                </subsector>
+            </supplysector>
+        </region>
+        <region name="Slovakia">
+            <supplysector name="gas processing">
+                <subsector name="biomass gasification">
+                    <stub-technology name="biomass gasification">
+                        <period year="2025">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.83625</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2030">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.7429</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2035">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.6111</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2040">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.4793</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2045">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.387</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2050">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2055">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2060">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2065">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2070">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2075">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2080">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2085">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2090">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2095">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2100">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                    </stub-technology>
+                </subsector>
+            </supplysector>
+        </region>
+        <region name="Slovenia">
+            <supplysector name="gas processing">
+                <subsector name="biomass gasification">
+                    <stub-technology name="biomass gasification">
+                        <period year="2025">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.83625</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2030">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.7429</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2035">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.6111</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2040">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.4793</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2045">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.387</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2050">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2055">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2060">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2065">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2070">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2075">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2080">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2085">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2090">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2095">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2100">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                    </stub-technology>
+                </subsector>
+            </supplysector>
+        </region>
+        <region name="Spain">
+            <supplysector name="gas processing">
+                <subsector name="biomass gasification">
+                    <stub-technology name="biomass gasification">
+                        <period year="2025">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.83625</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2030">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.7429</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2035">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.6111</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2040">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.4793</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2045">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.387</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2050">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2055">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2060">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2065">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2070">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2075">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2080">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2085">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2090">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2095">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2100">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                    </stub-technology>
+                </subsector>
+            </supplysector>
+        </region>
+        <region name="Sweden">
+            <supplysector name="gas processing">
+                <subsector name="biomass gasification">
+                    <stub-technology name="biomass gasification">
+                        <period year="2025">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.83625</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2030">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.7429</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2035">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.6111</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2040">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.4793</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2045">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.387</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2050">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2055">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2060">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2065">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2070">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2075">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2080">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2085">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2090">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2095">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2100">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                    </stub-technology>
+                </subsector>
+            </supplysector>
+        </region>
+        <region name="Switzerland">
+            <supplysector name="gas processing">
+                <subsector name="biomass gasification">
+                    <stub-technology name="biomass gasification">
+                        <period year="2025">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.83625</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2030">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.7429</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2035">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.6111</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2040">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.4793</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2045">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.387</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2050">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2055">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2060">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2065">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2070">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2075">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2080">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2085">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2090">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2095">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2100">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                    </stub-technology>
+                </subsector>
+            </supplysector>
+        </region>
+        <region name="Turkey">
+            <supplysector name="gas processing">
+                <subsector name="biomass gasification">
+                    <stub-technology name="biomass gasification">
+                        <period year="2025">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.83625</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2030">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.7429</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2035">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.6111</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2040">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.4793</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2045">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.387</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2050">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2055">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2060">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2065">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2070">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2075">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2080">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2085">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2090">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2095">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2100">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                    </stub-technology>
+                </subsector>
+            </supplysector>
+        </region>
+        <region name="UK">
+            <supplysector name="gas processing">
+                <subsector name="biomass gasification">
+                    <stub-technology name="biomass gasification">
+                        <period year="2025">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.83625</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2030">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.7429</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2035">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.6111</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2040">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.4793</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2045">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.387</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2050">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2055">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2060">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2065">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2070">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2075">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2080">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2085">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2090">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2095">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2100">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                    </stub-technology>
+                </subsector>
+            </supplysector>
+        </region>
+        <region name="Ukraine">
+            <supplysector name="gas processing">
+                <subsector name="biomass gasification">
+                    <stub-technology name="biomass gasification">
+                        <period year="2025">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.83625</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2030">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.7429</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2035">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.6111</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2040">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.4793</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2045">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.387</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2050">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2055">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2060">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2065">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2070">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2075">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2080">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2085">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2090">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2095">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                        <period year="2100">
+                            <minicam-non-energy-input name="biogas_manure_adp">
+        <input-cost>-3.2947</input-cost>
+                            </minicam-non-energy-input>
+                        </period>
+                    </stub-technology>
+                </subsector>
+            </supplysector>
+        </region>
+    </world>
+</scenario>
