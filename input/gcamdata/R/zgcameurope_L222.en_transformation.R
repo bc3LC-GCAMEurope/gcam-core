@@ -27,6 +27,9 @@ module_gcameurope_L222.en_transformation <- function(command, ...) {
 
   MODULE_INPUTS <- c("L101.GCAM_EUR_regions",
                      FILE = "energy/calibrated_techs",
+                     FILE = "gcam-europe/A22.globaltech_shrwt_EUR",
+                     FILE = "gcam-europe/A22.subsector_interp_EUR",
+                     FILE = "gcam-europe/A22.subsector_shrwt_EUR",
                      "L122.out_EJ_R_gasproc_F_Yh_EUR",
                      "L122.out_EJ_R_refining_F_Yh_EUR",
                      "L122.IO_R_oilrefining_F_Yh_EUR",
@@ -38,6 +41,8 @@ module_gcameurope_L222.en_transformation <- function(command, ...) {
   MODULE_OUTPUTS <- c("L222.StubTechProd_gasproc_EUR",
                       "L222.StubTechProd_refining_EUR",
                       "L222.StubTechCoef_refining_EUR",
+                      "L222.StubTechSCurve_en_EUR",
+                      "L222.StubTechShrwt_en_EUR",
                       # "L222.StubTechProd_IEA_TPES_diff_EUR",
                       # "L222.GlobalTechCoef_en_EUR",
                       # "L222.GlobalTechShrwt_en_EUR",
@@ -67,6 +72,70 @@ module_gcameurope_L222.en_transformation <- function(command, ...) {
 
     # Create outputs that are simply copied from main scripts and filtered to Eurostat regions
     copy_filter_europe(all_data, OUTPUTS_TO_COPY_FILTER)
+
+    # 1. Discard global subsector interpolation tables for EUR and rebuild solely from A22.subsector_interp_EUR
+    eur_regions <- L222.StubTech_en_EUR %>% distinct(region)
+
+    A22.subsector_interp_EUR_clean <- A22.subsector_interp_EUR %>%
+      set_years() %>%
+      mutate(from.year = as.integer(from.year),
+             to.year = as.integer(to.year),
+             to.value = as.numeric(to.value))
+
+    L222.SubsectorInterp_en_EUR <- eur_regions %>%
+      repeat_add_columns(A22.subsector_interp_EUR_clean %>% filter(is.na(to.value)) %>% select(-to.value)) %>%
+      select(LEVEL2_DATA_NAMES[["SubsectorInterp"]])
+
+    L222.SubsectorInterpTo_en_EUR <- eur_regions %>%
+      repeat_add_columns(A22.subsector_interp_EUR_clean %>% filter(!is.na(to.value))) %>%
+      select(LEVEL2_DATA_NAMES[["SubsectorInterpTo"]])
+
+    # 2. Discard global tech shareweights for EUR and build solely from A22.globaltech_shrwt_EUR
+    # Any EUR stub.technology omitted from A22.globaltech_shrwt_EUR gets share.weight = 0 in future years
+    A22.globaltech_shrwt_EUR_long <- A22.globaltech_shrwt_EUR %>%
+      rename(stub.technology = technology) %>%
+      gather_years("share.weight") %>%
+      complete(nesting(supplysector, subsector, stub.technology),
+               year = unique(c(year, MODEL_BASE_YEARS, MODEL_FUTURE_YEARS))) %>%
+      arrange(supplysector, subsector, stub.technology, year) %>%
+      group_by(supplysector, subsector, stub.technology) %>%
+      mutate(share.weight = approx_fun(year, share.weight)) %>%
+      ungroup() %>%
+      filter(year %in% MODEL_FUTURE_YEARS)
+
+    L222.StubTechShrwt_en_EUR <- L222.StubTech_en_EUR %>%
+      repeat_add_columns(tibble(year = MODEL_FUTURE_YEARS)) %>%
+      left_join(A22.globaltech_shrwt_EUR_long,
+                by = c("supplysector", "subsector", "stub.technology", "year")) %>%
+      tidyr::replace_na(list(share.weight = 0)) %>%
+      select(LEVEL2_DATA_NAMES[["StubTechShrwt"]])
+
+    # 3. Discard global subsector shareweight tables for EUR and rebuild solely from A22.subsector_shrwt_EUR
+    A22.subsector_shrwt_EUR_clean <- A22.subsector_shrwt_EUR %>%
+      set_years() %>%
+      mutate(year.fillout = as.integer(year.fillout),
+             year = as.integer(year),
+             share.weight = as.numeric(share.weight))
+
+    L222.SubsectorShrwtFllt_en_EUR <- eur_regions %>%
+      repeat_add_columns(A22.subsector_shrwt_EUR_clean %>% filter(!is.na(year.fillout)) %>% select(-year)) %>%
+      select(LEVEL2_DATA_NAMES[["SubsectorShrwtFllt"]])
+
+    L222.SubsectorShrwt_en_EUR <- eur_regions %>%
+      repeat_add_columns(A22.subsector_shrwt_EUR_clean %>% filter(!is.na(year)) %>% select(-year.fillout)) %>%
+      select(LEVEL2_DATA_NAMES[["SubsectorShrwt"]])
+
+    # L222.StubTechSCurve_en_EUR: lifetime and half.life for biomass gasification in EUR regions only
+    L222.StubTech_en_EUR %>%
+      filter(supplysector == "gas processing",
+             subsector == "biomass gasification",
+             stub.technology == "biomass gasification") %>%
+      repeat_add_columns(tibble(year = MODEL_YEARS[MODEL_YEARS >= MODEL_FINAL_BASE_YEAR])) %>%
+      mutate(lifetime = 25,
+             steepness = 0.1,
+             half.life = 15) %>%
+      select(LEVEL2_DATA_NAMES[["StubTechSCurve"]]) ->
+      L222.StubTechSCurve_en_EUR
 
     # Gas production ===================================================
     #  generate base year calibrated outputs of gas processing by interpolating from historical values
@@ -267,6 +336,20 @@ module_gcameurope_L222.en_transformation <- function(command, ...) {
       add_comments("Historical values of ratio of inputs to outputs in the oil refining sector by region") %>%
       add_precursors("L122.IO_R_oilrefining_F_Yh_EUR", "energy/calibrated_techs", "L101.GCAM_EUR_regions") ->
       L222.StubTechCoef_refining_EUR
+
+    L222.StubTechSCurve_en_EUR %>%
+      add_title("Lifetime and S-curve retirement parameters for biomass gasification in EUR regions", overwrite = TRUE) %>%
+      add_units("years (lifetime, half.life); unitless (steepness)") %>%
+      add_comments("Sets vintage lifetime, half-life, and steepness for biomass gasification in gas processing for EUR regions") %>%
+      add_precursors("L222.StubTech_en", "L101.GCAM_EUR_regions") ->
+      L222.StubTechSCurve_en_EUR
+
+    L222.StubTechShrwt_en_EUR %>%
+      add_title("Standalone EUR future technology shareweights for energy transformation", overwrite = TRUE) %>%
+      add_units("unitless") %>%
+      add_comments("Replaces global A22.globaltech_shrwt with standalone A22.globaltech_shrwt_EUR for all EUR stub technologies") %>%
+      add_precursors("gcam-europe/A22.globaltech_shrwt_EUR", "L222.StubTech_en", "L101.GCAM_EUR_regions") ->
+      L222.StubTechShrwt_en_EUR
 
     return_data(MODULE_OUTPUTS)
   } else {

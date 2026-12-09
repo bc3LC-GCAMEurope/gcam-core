@@ -22,7 +22,9 @@ module_gcameurope_en_transformation_xml <- function(command, ...) {
                      "L222.SubsectorShrwtFllt_en_EUR",
                      "L222.SubsectorInterp_en_EUR",
                      "L222.SubsectorInterpTo_en_EUR",
-                     "L222.StubTech_en_EUR")
+                     "L222.StubTech_en_EUR",
+                     "L222.StubTechSCurve_en_EUR",
+                     "L222.StubTechShrwt_en_EUR")
                      # "L222.StubTechProd_IEA_TPES_diff_EUR",
                      # "L222.GlobalTechCoef_en_EUR",
                      # "L222.GlobalTechShrwt_en_EUR",
@@ -56,6 +58,8 @@ module_gcameurope_en_transformation_xml <- function(command, ...) {
       add_xml_data(L222.StubTechProd_gasproc_EUR, "StubTechProd") %>%
       add_xml_data(L222.StubTechProd_refining_EUR, "StubTechProd") %>%
       add_xml_data(L222.StubTechCoef_refining_EUR, "StubTechCoef") %>%
+      add_xml_data(L222.StubTechSCurve_en_EUR, "StubTechSCurve") %>%
+      add_xml_data(L222.StubTechShrwt_en_EUR, "StubTechShrwt") %>%
       # add_xml_data(L222.StubTechProd_IEA_TPES_diff_EUR, "StubTechProd") %>%
       # add_xml_data(L222.GlobalTechCoef_en_EUR, "GlobalTechCoef") %>%
       # add_xml_data(L222.GlobalTechShrwt_en_EUR, "GlobalTechShrwt") %>%
