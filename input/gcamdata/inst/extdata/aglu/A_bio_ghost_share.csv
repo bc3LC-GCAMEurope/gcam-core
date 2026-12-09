@@ -1,10 +1,10 @@
-# File: A_bio_ghost_share.csv
-# Title: A_bio_ghost_share
-# Units: NA
-# Description: Biomass unormalized ghost shares by year used to phase in biomass as a new crop/technology in future years.
-# Original source: Land_nesting_structure.xls
-# Column types: icn 
-# ----------
+# File: A_bio_ghost_share.csv,,
+# Title: A_bio_ghost_share,,
+# Units: NA,,
+# Description: Biomass unormalized ghost shares by year used to phase in biomass as a new crop/technology in future years.,,
+# Original source: Land_nesting_structure.xls,,
+# Column types: icn ,,
+# ----------,,
 year,preference,ghost.share
 2020,High,0
 2025,High,0.01
@@ -16,3 +16,8 @@ year,preference,ghost.share
 2035,Low,0.01
 2050,Low,0.02
 2100,Low,0.02
+2020,Lowest,0
+2025,Lowest,0.001
+2035,Lowest,0.004
+2050,Lowest,0.007
+2100,Lowest,0.01

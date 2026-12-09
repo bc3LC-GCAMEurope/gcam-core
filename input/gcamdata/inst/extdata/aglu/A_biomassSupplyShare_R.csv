@@ -1,74 +1,74 @@
-# File: A_biomassSupplyShare_R.csv
-# Title: Whether a region currently has bioenergy supports
-# Units: NA
-# Comments: These data include preference assumptions to adjust supply side share weights, possibly by region. Regions not included here are set to USA's value. Only the preference column is used.
-# Source: NA
-# Column types: iccc
-# ----------
+# File: A_biomassSupplyShare_R.csv,,,
+# Title: Whether a region currently has bioenergy supports,,,
+# Units: NA,,,
+# Comments: These data include preference assumptions to adjust supply side share weights, possibly by region. Regions not included here are set to USA's value. Only the preference column is used.,,
+# Source: NA,,,
+# Column types: iccc,,,
+# ----------,,,
 GCAM_region_ID,region,preference,preference_alternative
-1,USA,High,High
-2,Africa_Eastern,High,Low
-3,Africa_Northern,High,Low
-4,Africa_Southern,High,Low
-5,Africa_Western,High,Low
-6,Australia_NZ,High,High
-7,Brazil,High,High
-8,Canada,High,High
-9,Central America and Caribbean,High,Low
-10,Central Asia,High,Low
-11,China,High,High
-12,India,High,Low
-13,Indonesia,High,Low
-14,Japan,High,Low
-15,Mexico,High,Low
-16,Middle East,High,Low
-17,Pakistan,High,Low
-18,Russia,High,Low
-19,South Africa,High,Low
-20,South America_Northern,High,Low
-21,South America_Southern,High,Low
-22,South Asia,High,Low
-23,South Korea,High,Low
-24,Southeast Asia,High,Low
-25,Taiwan,High,Low
-26,Argentina,High,High
-27,Colombia,High,Low
-28,Austria,High,High
-29,Belgium,High,High
-30,Bulgaria,High,High
-31,Croatia,High,High
-32,Cyprus,High,High
-33,Czech Republic,High,High
-34,Denmark,High,High
-35,Estonia,High,High
-36,Finland,High,High
-37,France,High,High
-38,Germany,High,High
-39,Greece,High,High
-40,Hungary,High,High
-41,Ireland,High,High
-42,Italy,High,High
-43,Latvia,High,High
-44,Lithuania,High,High
-45,Luxembourg,High,High
-46,Malta,High,High
-47,Netherlands,High,High
-48,Poland,High,High
-49,Portugal,High,High
-50,Romania,High,High
-51,Slovakia,High,High
-52,Slovenia,High,High
-53,Spain,High,High
-54,Sweden,High,High
-55,Albania,High,High
-56,Belarus,High,High
-57,Bosnia and Herzegovina,High,High
-58,Iceland,High,High
-59,Macedonia,High,High
-60,Moldova,High,High
-61,Norway,High,High
-62,Serbia and Montenegro,High,High
-63,Switzerland,High,High
-64,Turkey,High,High
-65,UK,High,High
-66,Ukraine,High,High
+1,USA,Low,High
+2,Africa_Eastern,Lowest,Low
+3,Africa_Northern,Lowest,Low
+4,Africa_Southern,Lowest,Low
+5,Africa_Western,Lowest,Low
+6,Australia_NZ,Low,High
+7,Brazil,Low,High
+8,Canada,Low,High
+9,Central America and Caribbean,Lowest,Low
+10,Central Asia,Lowest,Low
+11,China,Low,High
+12,India,Lowest,Low
+13,Indonesia,Lowest,Low
+14,Japan,Lowest,Low
+15,Mexico,Lowest,Low
+16,Middle East,Lowest,Low
+17,Pakistan,Lowest,Low
+18,Russia,Lowest,Low
+19,South Africa,Lowest,Low
+20,South America_Northern,Lowest,Low
+21,South America_Southern,Lowest,Low
+22,South Asia,Lowest,Low
+23,South Korea,Lowest,Low
+24,Southeast Asia,Lowest,Low
+25,Taiwan,Lowest,Low
+26,Argentina,Low,High
+27,Colombia,Lowest,Low
+28,Austria,Lowest,Low
+29,Belgium,Lowest,Low
+30,Bulgaria,Lowest,Low
+31,Croatia,Lowest,Low
+32,Cyprus,Lowest,Low
+33,Czech Republic,Lowest,Low
+34,Denmark,Lowest,Low
+35,Estonia,Lowest,Low
+36,Finland,Lowest,Low
+37,France,Lowest,Low
+38,Germany,Lowest,Low
+39,Greece,Lowest,Low
+40,Hungary,Lowest,Low
+41,Ireland,Lowest,Low
+42,Italy,Lowest,Low
+43,Latvia,Lowest,Low
+44,Lithuania,Lowest,Low
+45,Luxembourg,Lowest,Low
+46,Malta,Lowest,Low
+47,Netherlands,Lowest,Low
+48,Poland,Lowest,Low
+49,Portugal,Lowest,Low
+50,Romania,Lowest,Low
+51,Slovakia,Lowest,Low
+52,Slovenia,Lowest,Low
+53,Spain,Lowest,Low
+54,Sweden,Lowest,Low
+55,Albania,Lowest,Low
+56,Belarus,Lowest,Low
+57,Bosnia and Herzegovina,Lowest,Low
+58,Iceland,Lowest,Low
+59,Macedonia,Lowest,Low
+60,Moldova,Lowest,Low
+61,Norway,Lowest,Low
+62,Serbia and Montenegro,Lowest,Low
+63,Switzerland,Lowest,Low
+64,Turkey,Lowest,Low
+65,UK,Lowest,Low
+66,Ukraine,Lowest,Low
