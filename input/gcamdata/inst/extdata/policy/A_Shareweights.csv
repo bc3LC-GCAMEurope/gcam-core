@@ -1,9 +1,9 @@
-# File: A_Shareweights.csv
-# Title: Shareweight Overwrites
-# Units: NA
-# Comments: Will write the last year forward to 2100
-# Column types: cccccnnnnnnnnnnnnnnnn
-# ----------
+# File: A_Shareweights.csv,,,,,,,,,,,,,,,,,,,,
+# Title: Shareweight Overwrites,,,,,,,,,,,,,,,,,,,,
+# Units: NA,,,,,,,,,,,,,,,,,,,,
+# Comments: Will write the last year forward to 2100,,,,,,,,,,,,,,,,,,,,
+# Column types: cccccnnnnnnnnnnnnnnnn,,,,,,,,,,,,,,,,,,,,
+# ----------,,,,,,,,,,,,,,,,,,,,
 xml,region,supplysector,subsector,stub.technology,2025,2030,2035,2040,2045,2050,2055,2060,2065,2070,2075,2080,2085,2090,2095,2100
 policy_coalPhaseout_can.xml,Canada,electricity,coal,,0,,,,,,,,,,,,,,,
 policy_coalPhaseout_mex.xml,Mexico,electricity,coal,,0,,,,,,,,,,,,,,,
@@ -728,3 +728,31 @@ EV_calib_basel.xml,Portugal,trn_pass_road_LDV_4W,Large Car and Truck,BEV,0.37424
 EV_calib_basel.xml,Spain,trn_pass_road_LDV_4W,Large Car and Truck,BEV,1.67602089,3.152688498,3.197821552,3.197821552,3.197821552,3.197821552,,,,,,,,,,
 EV_calib_basel.xml,Sweden,trn_pass_road_LDV_4W,Large Car and Truck,BEV,0.5,1.515563318,1.515654239,1.515654239,1.515654239,1.515654239,,,,,,,,,,
 EEAoil_0sw.xml,USA,traded oil,European_Single_Market traded oil,,0,0,0,0,0,0,,,,,,,,,,
+wind_offshore_cal_swadjust_preedit.xml,UK,base load generation,wind_base,,0.0985074,0.0985074,0.0985074,0.0985074,0.0985074,0.0985074,,,,,,,,,,
+wind_offshore_cal_swadjust_preedit.xml,Belgium,base load generation,wind_base,,0.23513,0.23513,0.23513,0.23513,0.23513,0.23513,,,,,,,,,,
+wind_offshore_cal_swadjust_preedit.xml,UK,intermediate generation,wind_int,,0.0985074,0.0985074,0.0985074,0.0985074,0.0985074,0.0985074,,,,,,,,,,
+wind_offshore_cal_swadjust_preedit.xml,Belgium,intermediate generation,wind_int,,0.23513,0.23513,0.23513,0.23513,0.23513,0.23513,,,,,,,,,,
+wind_offshore_cal_swadjust_preedit.xml,UK,subpeak generation,wind_subpeak,,0.0985074,0.0985074,0.0985074,0.0985074,0.0985074,0.0985074,,,,,,,,,,
+wind_offshore_cal_swadjust_preedit.xml,Belgium,subpeak generation,wind_subpeak,,0.23513,0.23513,0.23513,0.23513,0.23513,0.23513,,,,,,,,,,
+wind_offshore_cal_swadjust_preedit.xml,UK,peak generation,wind_peak,,0.0985074,0.0985074,0.0985074,0.0985074,0.0985074,0.0985074,,,,,,,,,,
+wind_offshore_cal_swadjust_preedit.xml,Belgium,peak generation,wind_peak,,0.23513,0.23513,0.23513,0.23513,0.23513,0.23513,,,,,,,,,,
+wind_offshore_cal_swadjust_preedit.xml,UK,base load generation,wind_storage_base,,0.0985074,0.0985074,0.0985074,0.0985074,0.0985074,0.0985074,,,,,,,,,,
+wind_offshore_cal_swadjust_preedit.xml,Belgium,base load generation,wind_storage_base,,0.23513,0.23513,0.23513,0.23513,0.23513,0.23513,,,,,,,,,,
+wind_offshore_cal_swadjust_preedit.xml,UK,intermediate generation,wind_storage_int,,0.0985074,0.0985074,0.0985074,0.0985074,0.0985074,0.0985074,,,,,,,,,,
+wind_offshore_cal_swadjust_preedit.xml,Belgium,intermediate generation,wind_storage_int,,0.23513,0.23513,0.23513,0.23513,0.23513,0.23513,,,,,,,,,,
+wind_offshore_cal_swadjust_preedit.xml,UK,subpeak generation,wind_storage_subpeak,,0.0985074,0.0985074,0.0985074,0.0985074,0.0985074,0.0985074,,,,,,,,,,
+wind_offshore_cal_swadjust_preedit.xml,Belgium,subpeak generation,wind_storage_subpeak,,0.23513,0.23513,0.23513,0.23513,0.23513,0.23513,,,,,,,,,,
+wind_offshore_cal_swadjust_preedit.xml,UK,peak generation,wind_storage_peak,,0.0985074,0.0985074,0.0985074,0.0985074,0.0985074,0.0985074,,,,,,,,,,
+wind_offshore_cal_swadjust_preedit.xml,Belgium,peak generation,wind_storage_peak,,0.23513,0.23513,0.23513,0.23513,0.23513,0.23513,,,,,,,,,,
+wind_offshore_cal_swadjust_preedit.xml,Denmark,base load generation,wind_offshore_fixed_base,,4.24734,4.24734,4.24734,4.24734,4.24734,4.24734,,,,,,,,,,
+wind_offshore_cal_swadjust_preedit.xml,Germany,base load generation,wind_offshore_fixed_base,,1.01532,1.01532,1.01532,1.01532,1.01532,1.01532,,,,,,,,,,
+wind_offshore_cal_swadjust_preedit.xml,Netherlands,base load generation,wind_offshore_fixed_base,,5.74836,5.74836,5.74836,5.74836,5.74836,5.74836,,,,,,,,,,
+wind_offshore_cal_swadjust_preedit.xml,Denmark,intermediate generation,wind_offshore_fixed_int,,4.24734,4.24734,4.24734,4.24734,4.24734,4.24734,,,,,,,,,,
+wind_offshore_cal_swadjust_preedit.xml,Germany,intermediate generation,wind_offshore_fixed_int,,1.01532,1.01532,1.01532,1.01532,1.01532,1.01532,,,,,,,,,,
+wind_offshore_cal_swadjust_preedit.xml,Netherlands,intermediate generation,wind_offshore_fixed_int,,5.74836,5.74836,5.74836,5.74836,5.74836,5.74836,,,,,,,,,,
+wind_offshore_cal_swadjust_preedit.xml,Denmark,peak generation,wind_offshore_fixed_peak,,4.24734,4.24734,4.24734,4.24734,4.24734,4.24734,,,,,,,,,,
+wind_offshore_cal_swadjust_preedit.xml,Germany,peak generation,wind_offshore_fixed_peak,,1.01532,1.01532,1.01532,1.01532,1.01532,1.01532,,,,,,,,,,
+wind_offshore_cal_swadjust_preedit.xml,Netherlands,peak generation,wind_offshore_fixed_peak,,5.74836,5.74836,5.74836,5.74836,5.74836,5.74836,,,,,,,,,,
+wind_offshore_cal_swadjust_preedit.xml,Denmark,subpeak generation,wind_offshore_fixed_subpeak,,4.24734,4.24734,4.24734,4.24734,4.24734,4.24734,,,,,,,,,,
+wind_offshore_cal_swadjust_preedit.xml,Germany,subpeak generation,wind_offshore_fixed_subpeak,,1.01532,1.01532,1.01532,1.01532,1.01532,1.01532,,,,,,,,,,
+wind_offshore_cal_swadjust_preedit.xml,Netherlands,subpeak generation,wind_offshore_fixed_subpeak,,5.74836,5.74836,5.74836,5.74836,5.74836,5.74836,,,,,,,,,,
