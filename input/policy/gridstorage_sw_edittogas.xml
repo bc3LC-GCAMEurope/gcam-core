@@ -1,0 +1,1012 @@
+<?xml version="1.0" encoding="UTF-8"?><scenario>
+    <world>
+        <region name="Albania">
+            <supplysector name="peak generation">
+<nesting-subsector name="grid_storage"> 
+                    <interpolation-rule apply-to="share-weight" delete="1" from-year="2050" to-year="2100">
+                        <interpolation-function name="fixed"/>
+                    </interpolation-rule>
+                    <share-weight year="2025">0.166666667</share-weight>
+                    <share-weight year="2030">0.333333333</share-weight>
+                    <share-weight year="2035">0.5</share-weight>
+                    <share-weight year="2040">0.666666667</share-weight>
+                    <share-weight year="2045">0.833333333</share-weight>
+                    <share-weight year="2050">1</share-weight>
+                </nesting-subsector>
+            </supplysector>
+            <supplysector name="subpeak generation">
+<nesting-subsector name="grid_storage"> 
+                    <interpolation-rule apply-to="share-weight" delete="1" from-year="2050" to-year="2100">
+                        <interpolation-function name="fixed"/>
+                    </interpolation-rule>
+                    <share-weight year="2025">0.166666667</share-weight>
+                    <share-weight year="2030">0.333333333</share-weight>
+                    <share-weight year="2035">0.5</share-weight>
+                    <share-weight year="2040">0.666666667</share-weight>
+                    <share-weight year="2045">0.833333333</share-weight>
+                    <share-weight year="2050">1</share-weight>
+                </nesting-subsector>
+            </supplysector>
+        </region>
+        <region name="Austria">
+            <supplysector name="peak generation">
+<nesting-subsector name="grid_storage"> 
+                    <interpolation-rule apply-to="share-weight" delete="1" from-year="2050" to-year="2100">
+                        <interpolation-function name="fixed"/>
+                    </interpolation-rule>
+                    <share-weight year="2025">0.166666667</share-weight>
+                    <share-weight year="2030">0.333333333</share-weight>
+                    <share-weight year="2035">0.5</share-weight>
+                    <share-weight year="2040">0.666666667</share-weight>
+                    <share-weight year="2045">0.833333333</share-weight>
+                    <share-weight year="2050">1</share-weight>
+                </nesting-subsector>
+            </supplysector>
+            <supplysector name="subpeak generation">
+<nesting-subsector name="grid_storage"> 
+                    <interpolation-rule apply-to="share-weight" delete="1" from-year="2050" to-year="2100">
+                        <interpolation-function name="fixed"/>
+                    </interpolation-rule>
+                    <share-weight year="2025">0.166666667</share-weight>
+                    <share-weight year="2030">0.333333333</share-weight>
+                    <share-weight year="2035">0.5</share-weight>
+                    <share-weight year="2040">0.666666667</share-weight>
+                    <share-weight year="2045">0.833333333</share-weight>
+                    <share-weight year="2050">1</share-weight>
+                </nesting-subsector>
+            </supplysector>
+        </region>
+        <region name="Belgium">
+            <supplysector name="peak generation">
+<nesting-subsector name="grid_storage"> 
+                    <interpolation-rule apply-to="share-weight" delete="1" from-year="2050" to-year="2100">
+                        <interpolation-function name="fixed"/>
+                    </interpolation-rule>
+                    <share-weight year="2025">0.00037149</share-weight>
+                    <share-weight year="2030">0.00074298</share-weight>
+                    <share-weight year="2035">0.00111447</share-weight>
+                    <share-weight year="2040">0.00148596</share-weight>
+                    <share-weight year="2045">0.00185745</share-weight>
+                    <share-weight year="2050">0.00222894</share-weight>
+                </nesting-subsector>
+            </supplysector>
+            <supplysector name="subpeak generation">
+<nesting-subsector name="grid_storage"> 
+                    <interpolation-rule apply-to="share-weight" delete="1" from-year="2050" to-year="2100">
+                        <interpolation-function name="fixed"/>
+                    </interpolation-rule>
+                    <share-weight year="2025">0.00157064</share-weight>
+                    <share-weight year="2030">0.00314128</share-weight>
+                    <share-weight year="2035">0.00471192</share-weight>
+                    <share-weight year="2040">0.00628256</share-weight>
+                    <share-weight year="2045">0.0078532</share-weight>
+                    <share-weight year="2050">0.00942384</share-weight>
+                </nesting-subsector>
+            </supplysector>
+        </region>
+        <region name="Bosnia and Herzegovina">
+            <supplysector name="peak generation">
+<nesting-subsector name="grid_storage"> 
+                    <interpolation-rule apply-to="share-weight" delete="1" from-year="2050" to-year="2100">
+                        <interpolation-function name="fixed"/>
+                    </interpolation-rule>
+                    <share-weight year="2025">2.6035e-05</share-weight>
+                    <share-weight year="2030">5.207e-05</share-weight>
+                    <share-weight year="2035">7.8105e-05</share-weight>
+                    <share-weight year="2040">0.00010414</share-weight>
+                    <share-weight year="2045">0.000130175</share-weight>
+                    <share-weight year="2050">0.000156</share-weight>
+                </nesting-subsector>
+            </supplysector>
+            <supplysector name="subpeak generation">
+<nesting-subsector name="grid_storage"> 
+                    <interpolation-rule apply-to="share-weight" delete="1" from-year="2050" to-year="2100">
+                        <interpolation-function name="fixed"/>
+                    </interpolation-rule>
+                    <share-weight year="2025">6.03062e-05</share-weight>
+                    <share-weight year="2030">0.000120612</share-weight>
+                    <share-weight year="2035">0.000180919</share-weight>
+                    <share-weight year="2040">0.000241225</share-weight>
+                    <share-weight year="2045">0.000301531</share-weight>
+                    <share-weight year="2050">0.000362</share-weight>
+                </nesting-subsector>
+            </supplysector>
+        </region>
+        <region name="Bulgaria">
+            <supplysector name="peak generation">
+<nesting-subsector name="grid_storage"> 
+                    <interpolation-rule apply-to="share-weight" delete="1" from-year="2050" to-year="2100">
+                        <interpolation-function name="fixed"/>
+                    </interpolation-rule>
+                    <share-weight year="2025">0.000270415</share-weight>
+                    <share-weight year="2030">0.00054083</share-weight>
+                    <share-weight year="2035">0.000811245</share-weight>
+                    <share-weight year="2040">0.00108166</share-weight>
+                    <share-weight year="2045">0.001352075</share-weight>
+                    <share-weight year="2050">0.00162249</share-weight>
+                </nesting-subsector>
+            </supplysector>
+            <supplysector name="subpeak generation">
+<nesting-subsector name="grid_storage"> 
+                    <interpolation-rule apply-to="share-weight" delete="1" from-year="2050" to-year="2100">
+                        <interpolation-function name="fixed"/>
+                    </interpolation-rule>
+                    <share-weight year="2025">0.002098367</share-weight>
+                    <share-weight year="2030">0.004196733</share-weight>
+                    <share-weight year="2035">0.0062951</share-weight>
+                    <share-weight year="2040">0.008393467</share-weight>
+                    <share-weight year="2045">0.010491833</share-weight>
+                    <share-weight year="2050">0.0126</share-weight>
+                </nesting-subsector>
+            </supplysector>
+        </region>
+        <region name="Croatia">
+            <supplysector name="peak generation">
+<nesting-subsector name="grid_storage"> 
+                    <interpolation-rule apply-to="share-weight" delete="1" from-year="2050" to-year="2100">
+                        <interpolation-function name="fixed"/>
+                    </interpolation-rule>
+                    <share-weight year="2025">0.166666667</share-weight>
+                    <share-weight year="2030">0.333333333</share-weight>
+                    <share-weight year="2035">0.5</share-weight>
+                    <share-weight year="2040">0.666666667</share-weight>
+                    <share-weight year="2045">0.833333333</share-weight>
+                    <share-weight year="2050">1</share-weight>
+                </nesting-subsector>
+            </supplysector>
+            <supplysector name="subpeak generation">
+<nesting-subsector name="grid_storage"> 
+                    <interpolation-rule apply-to="share-weight" delete="1" from-year="2050" to-year="2100">
+                        <interpolation-function name="fixed"/>
+                    </interpolation-rule>
+                    <share-weight year="2025">0.166666667</share-weight>
+                    <share-weight year="2030">0.333333333</share-weight>
+                    <share-weight year="2035">0.5</share-weight>
+                    <share-weight year="2040">0.666666667</share-weight>
+                    <share-weight year="2045">0.833333333</share-weight>
+                    <share-weight year="2050">1</share-weight>
+                </nesting-subsector>
+            </supplysector>
+        </region>
+        <region name="Cyprus">
+            <supplysector name="peak generation">
+<nesting-subsector name="grid_storage"> 
+                    <interpolation-rule apply-to="share-weight" delete="1" from-year="2050" to-year="2100">
+                        <interpolation-function name="fixed"/>
+                    </interpolation-rule>
+                    <share-weight year="2025">0.001255607</share-weight>
+                    <share-weight year="2030">0.002511213</share-weight>
+                    <share-weight year="2035">0.00376682</share-weight>
+                    <share-weight year="2040">0.005022427</share-weight>
+                    <share-weight year="2045">0.006278033</share-weight>
+                    <share-weight year="2050">0.00753364</share-weight>
+                </nesting-subsector>
+            </supplysector>
+            <supplysector name="subpeak generation">
+<nesting-subsector name="grid_storage"> 
+                    <interpolation-rule apply-to="share-weight" delete="1" from-year="2050" to-year="2100">
+                        <interpolation-function name="fixed"/>
+                    </interpolation-rule>
+                    <share-weight year="2025">0.001818517</share-weight>
+                    <share-weight year="2030">0.003637033</share-weight>
+                    <share-weight year="2035">0.00545555</share-weight>
+                    <share-weight year="2040">0.007274067</share-weight>
+                    <share-weight year="2045">0.009092583</share-weight>
+                    <share-weight year="2050">0.0109111</share-weight>
+                </nesting-subsector>
+            </supplysector>
+        </region>
+        <region name="Czech Republic">
+            <supplysector name="peak generation">
+<nesting-subsector name="grid_storage"> 
+                    <interpolation-rule apply-to="share-weight" delete="1" from-year="2050" to-year="2100">
+                        <interpolation-function name="fixed"/>
+                    </interpolation-rule>
+                    <share-weight year="2025">0.010462617</share-weight>
+                    <share-weight year="2030">0.020925233</share-weight>
+                    <share-weight year="2035">0.03138785</share-weight>
+                    <share-weight year="2040">0.041850467</share-weight>
+                    <share-weight year="2045">0.052313083</share-weight>
+                    <share-weight year="2050">0.0627757</share-weight>
+                </nesting-subsector>
+            </supplysector>
+            <supplysector name="subpeak generation">
+<nesting-subsector name="grid_storage"> 
+                    <interpolation-rule apply-to="share-weight" delete="1" from-year="2050" to-year="2100">
+                        <interpolation-function name="fixed"/>
+                    </interpolation-rule>
+                    <share-weight year="2025">0.001319087</share-weight>
+                    <share-weight year="2030">0.002638173</share-weight>
+                    <share-weight year="2035">0.00395726</share-weight>
+                    <share-weight year="2040">0.005276347</share-weight>
+                    <share-weight year="2045">0.006595433</share-weight>
+                    <share-weight year="2050">0.00791452</share-weight>
+                </nesting-subsector>
+            </supplysector>
+        </region>
+        <region name="Denmark">
+            <supplysector name="peak generation">
+<nesting-subsector name="grid_storage"> 
+                    <interpolation-rule apply-to="share-weight" delete="1" from-year="2050" to-year="2100">
+                        <interpolation-function name="fixed"/>
+                    </interpolation-rule>
+                    <share-weight year="2025">0.071017833</share-weight>
+                    <share-weight year="2030">0.142035667</share-weight>
+                    <share-weight year="2035">0.2130535</share-weight>
+                    <share-weight year="2040">0.284071333</share-weight>
+                    <share-weight year="2045">0.355089167</share-weight>
+                    <share-weight year="2050">0.426107</share-weight>
+                </nesting-subsector>
+            </supplysector>
+            <supplysector name="subpeak generation">
+<nesting-subsector name="grid_storage"> 
+                    <interpolation-rule apply-to="share-weight" delete="1" from-year="2050" to-year="2100">
+                        <interpolation-function name="fixed"/>
+                    </interpolation-rule>
+                    <share-weight year="2025">0.0128351</share-weight>
+                    <share-weight year="2030">0.0256702</share-weight>
+                    <share-weight year="2035">0.0385053</share-weight>
+                    <share-weight year="2040">0.0513404</share-weight>
+                    <share-weight year="2045">0.0641755</share-weight>
+                    <share-weight year="2050">0.0770106</share-weight>
+                </nesting-subsector>
+            </supplysector>
+        </region>
+        <region name="Estonia">
+            <supplysector name="peak generation">
+<nesting-subsector name="grid_storage"> 
+                    <interpolation-rule apply-to="share-weight" delete="1" from-year="2050" to-year="2100">
+                        <interpolation-function name="fixed"/>
+                    </interpolation-rule>
+                    <share-weight year="2025">0.00312395</share-weight>
+                    <share-weight year="2030">0.0062479</share-weight>
+                    <share-weight year="2035">0.00937185</share-weight>
+                    <share-weight year="2040">0.0124958</share-weight>
+                    <share-weight year="2045">0.01561975</share-weight>
+                    <share-weight year="2050">0.0187437</share-weight>
+                </nesting-subsector>
+            </supplysector>
+            <supplysector name="subpeak generation">
+<nesting-subsector name="grid_storage"> 
+                    <interpolation-rule apply-to="share-weight" delete="1" from-year="2050" to-year="2100">
+                        <interpolation-function name="fixed"/>
+                    </interpolation-rule>
+                    <share-weight year="2025">0.015760283</share-weight>
+                    <share-weight year="2030">0.031520567</share-weight>
+                    <share-weight year="2035">0.04728085</share-weight>
+                    <share-weight year="2040">0.063041133</share-weight>
+                    <share-weight year="2045">0.078801417</share-weight>
+                    <share-weight year="2050">0.0945617</share-weight>
+                </nesting-subsector>
+            </supplysector>
+        </region>
+        <region name="Finland">
+            <supplysector name="peak generation">
+<nesting-subsector name="grid_storage"> 
+                    <interpolation-rule apply-to="share-weight" delete="1" from-year="2050" to-year="2100">
+                        <interpolation-function name="fixed"/>
+                    </interpolation-rule>
+                    <share-weight year="2025">0.000218283</share-weight>
+                    <share-weight year="2030">0.000436567</share-weight>
+                    <share-weight year="2035">0.00065485</share-weight>
+                    <share-weight year="2040">0.000873133</share-weight>
+                    <share-weight year="2045">0.001091417</share-weight>
+                    <share-weight year="2050">0.0013097</share-weight>
+                </nesting-subsector>
+            </supplysector>
+            <supplysector name="subpeak generation">
+<nesting-subsector name="grid_storage"> 
+                    <interpolation-rule apply-to="share-weight" delete="1" from-year="2050" to-year="2100">
+                        <interpolation-function name="fixed"/>
+                    </interpolation-rule>
+                    <share-weight year="2025">0.001222605</share-weight>
+                    <share-weight year="2030">0.00244521</share-weight>
+                    <share-weight year="2035">0.003667815</share-weight>
+                    <share-weight year="2040">0.00489042</share-weight>
+                    <share-weight year="2045">0.006113025</share-weight>
+                    <share-weight year="2050">0.00733563</share-weight>
+                </nesting-subsector>
+            </supplysector>
+        </region>
+        <region name="France">
+            <supplysector name="peak generation">
+<nesting-subsector name="grid_storage"> 
+                    <interpolation-rule apply-to="share-weight" delete="1" from-year="2050" to-year="2100">
+                        <interpolation-function name="fixed"/>
+                    </interpolation-rule>
+                    <share-weight year="2025">0.00011089</share-weight>
+                    <share-weight year="2030">0.000221779</share-weight>
+                    <share-weight year="2035">0.000332669</share-weight>
+                    <share-weight year="2040">0.000443559</share-weight>
+                    <share-weight year="2045">0.000554448</share-weight>
+                    <share-weight year="2050">0.000665</share-weight>
+                </nesting-subsector>
+            </supplysector>
+            <supplysector name="subpeak generation">
+<nesting-subsector name="grid_storage"> 
+                    <interpolation-rule apply-to="share-weight" delete="1" from-year="2050" to-year="2100">
+                        <interpolation-function name="fixed"/>
+                    </interpolation-rule>
+                    <share-weight year="2025">0.00052186</share-weight>
+                    <share-weight year="2030">0.00104372</share-weight>
+                    <share-weight year="2035">0.00156558</share-weight>
+                    <share-weight year="2040">0.00208744</share-weight>
+                    <share-weight year="2045">0.0026093</share-weight>
+                    <share-weight year="2050">0.00313116</share-weight>
+                </nesting-subsector>
+            </supplysector>
+        </region>
+        <region name="Germany">
+            <supplysector name="peak generation">
+<nesting-subsector name="grid_storage"> 
+                    <interpolation-rule apply-to="share-weight" delete="1" from-year="2050" to-year="2100">
+                        <interpolation-function name="fixed"/>
+                    </interpolation-rule>
+                    <share-weight year="2025">0.029395333</share-weight>
+                    <share-weight year="2030">0.058790667</share-weight>
+                    <share-weight year="2035">0.088186</share-weight>
+                    <share-weight year="2040">0.117581333</share-weight>
+                    <share-weight year="2045">0.146976667</share-weight>
+                    <share-weight year="2050">0.176372</share-weight>
+                </nesting-subsector>
+            </supplysector>
+            <supplysector name="subpeak generation">
+<nesting-subsector name="grid_storage"> 
+                    <interpolation-rule apply-to="share-weight" delete="1" from-year="2050" to-year="2100">
+                        <interpolation-function name="fixed"/>
+                    </interpolation-rule>
+                    <share-weight year="2025">0.100389833</share-weight>
+                    <share-weight year="2030">0.200779667</share-weight>
+                    <share-weight year="2035">0.3011695</share-weight>
+                    <share-weight year="2040">0.401559333</share-weight>
+                    <share-weight year="2045">0.501949167</share-weight>
+                    <share-weight year="2050">0.602339</share-weight>
+                </nesting-subsector>
+            </supplysector>
+        </region>
+        <region name="Greece">
+            <supplysector name="peak generation">
+<nesting-subsector name="grid_storage"> 
+                    <interpolation-rule apply-to="share-weight" delete="1" from-year="2050" to-year="2100">
+                        <interpolation-function name="fixed"/>
+                    </interpolation-rule>
+                    <share-weight year="2025">0.166666667</share-weight>
+                    <share-weight year="2030">0.333333333</share-weight>
+                    <share-weight year="2035">0.5</share-weight>
+                    <share-weight year="2040">0.666666667</share-weight>
+                    <share-weight year="2045">0.833333333</share-weight>
+                    <share-weight year="2050">1</share-weight>
+                </nesting-subsector>
+            </supplysector>
+            <supplysector name="subpeak generation">
+<nesting-subsector name="grid_storage"> 
+                    <interpolation-rule apply-to="share-weight" delete="1" from-year="2050" to-year="2100">
+                        <interpolation-function name="fixed"/>
+                    </interpolation-rule>
+                    <share-weight year="2025">0.166666667</share-weight>
+                    <share-weight year="2030">0.333333333</share-weight>
+                    <share-weight year="2035">0.5</share-weight>
+                    <share-weight year="2040">0.666666667</share-weight>
+                    <share-weight year="2045">0.833333333</share-weight>
+                    <share-weight year="2050">1</share-weight>
+                </nesting-subsector>
+            </supplysector>
+        </region>
+        <region name="Hungary">
+            <supplysector name="peak generation">
+<nesting-subsector name="grid_storage"> 
+                    <interpolation-rule apply-to="share-weight" delete="1" from-year="2050" to-year="2100">
+                        <interpolation-function name="fixed"/>
+                    </interpolation-rule>
+                    <share-weight year="2025">0.000571713</share-weight>
+                    <share-weight year="2030">0.001143427</share-weight>
+                    <share-weight year="2035">0.00171514</share-weight>
+                    <share-weight year="2040">0.002286853</share-weight>
+                    <share-weight year="2045">0.002858567</share-weight>
+                    <share-weight year="2050">0.00343028</share-weight>
+                </nesting-subsector>
+            </supplysector>
+            <supplysector name="subpeak generation">
+<nesting-subsector name="grid_storage"> 
+                    <interpolation-rule apply-to="share-weight" delete="1" from-year="2050" to-year="2100">
+                        <interpolation-function name="fixed"/>
+                    </interpolation-rule>
+                    <share-weight year="2025">0.002446183</share-weight>
+                    <share-weight year="2030">0.004892367</share-weight>
+                    <share-weight year="2035">0.00733855</share-weight>
+                    <share-weight year="2040">0.009784733</share-weight>
+                    <share-weight year="2045">0.012230917</share-weight>
+                    <share-weight year="2050">0.0146771</share-weight>
+                </nesting-subsector>
+            </supplysector>
+        </region>
+        <region name="Ireland">
+            <supplysector name="peak generation">
+<nesting-subsector name="grid_storage"> 
+                    <interpolation-rule apply-to="share-weight" delete="1" from-year="2050" to-year="2100">
+                        <interpolation-function name="fixed"/>
+                    </interpolation-rule>
+                    <share-weight year="2025">0.166666667</share-weight>
+                    <share-weight year="2030">0.333333333</share-weight>
+                    <share-weight year="2035">0.5</share-weight>
+                    <share-weight year="2040">0.666666667</share-weight>
+                    <share-weight year="2045">0.833333333</share-weight>
+                    <share-weight year="2050">1</share-weight>
+                </nesting-subsector>
+            </supplysector>
+            <supplysector name="subpeak generation">
+<nesting-subsector name="grid_storage"> 
+                    <interpolation-rule apply-to="share-weight" delete="1" from-year="2050" to-year="2100">
+                        <interpolation-function name="fixed"/>
+                    </interpolation-rule>
+                    <share-weight year="2025">0.166666667</share-weight>
+                    <share-weight year="2030">0.333333333</share-weight>
+                    <share-weight year="2035">0.5</share-weight>
+                    <share-weight year="2040">0.666666667</share-weight>
+                    <share-weight year="2045">0.833333333</share-weight>
+                    <share-weight year="2050">1</share-weight>
+                </nesting-subsector>
+            </supplysector>
+        </region>
+        <region name="Italy">
+            <supplysector name="peak generation">
+<nesting-subsector name="grid_storage"> 
+                    <interpolation-rule apply-to="share-weight" delete="1" from-year="2050" to-year="2100">
+                        <interpolation-function name="fixed"/>
+                    </interpolation-rule>
+                    <share-weight year="2025">0.166666667</share-weight>
+                    <share-weight year="2030">0.333333333</share-weight>
+                    <share-weight year="2035">0.5</share-weight>
+                    <share-weight year="2040">0.666666667</share-weight>
+                    <share-weight year="2045">0.833333333</share-weight>
+                    <share-weight year="2050">1</share-weight>
+                </nesting-subsector>
+            </supplysector>
+            <supplysector name="subpeak generation">
+<nesting-subsector name="grid_storage"> 
+                    <interpolation-rule apply-to="share-weight" delete="1" from-year="2050" to-year="2100">
+                        <interpolation-function name="fixed"/>
+                    </interpolation-rule>
+                    <share-weight year="2025">0.166666667</share-weight>
+                    <share-weight year="2030">0.333333333</share-weight>
+                    <share-weight year="2035">0.5</share-weight>
+                    <share-weight year="2040">0.666666667</share-weight>
+                    <share-weight year="2045">0.833333333</share-weight>
+                    <share-weight year="2050">1</share-weight>
+                </nesting-subsector>
+            </supplysector>
+        </region>
+        <region name="Latvia">
+            <supplysector name="peak generation">
+<nesting-subsector name="grid_storage"> 
+                    <interpolation-rule apply-to="share-weight" delete="1" from-year="2050" to-year="2100">
+                        <interpolation-function name="fixed"/>
+                    </interpolation-rule>
+                    <share-weight year="2025">0.166666667</share-weight>
+                    <share-weight year="2030">0.333333333</share-weight>
+                    <share-weight year="2035">0.5</share-weight>
+                    <share-weight year="2040">0.666666667</share-weight>
+                    <share-weight year="2045">0.833333333</share-weight>
+                    <share-weight year="2050">1</share-weight>
+                </nesting-subsector>
+            </supplysector>
+            <supplysector name="subpeak generation">
+<nesting-subsector name="grid_storage"> 
+                    <interpolation-rule apply-to="share-weight" delete="1" from-year="2050" to-year="2100">
+                        <interpolation-function name="fixed"/>
+                    </interpolation-rule>
+                    <share-weight year="2025">0.166666667</share-weight>
+                    <share-weight year="2030">0.333333333</share-weight>
+                    <share-weight year="2035">0.5</share-weight>
+                    <share-weight year="2040">0.666666667</share-weight>
+                    <share-weight year="2045">0.833333333</share-weight>
+                    <share-weight year="2050">1</share-weight>
+                </nesting-subsector>
+            </supplysector>
+        </region>
+        <region name="Lithuania">
+            <supplysector name="peak generation">
+<nesting-subsector name="grid_storage"> 
+                    <interpolation-rule apply-to="share-weight" delete="1" from-year="2050" to-year="2100">
+                        <interpolation-function name="fixed"/>
+                    </interpolation-rule>
+                    <share-weight year="2025">0.166666667</share-weight>
+                    <share-weight year="2030">0.333333333</share-weight>
+                    <share-weight year="2035">0.5</share-weight>
+                    <share-weight year="2040">0.666666667</share-weight>
+                    <share-weight year="2045">0.833333333</share-weight>
+                    <share-weight year="2050">1</share-weight>
+                </nesting-subsector>
+            </supplysector>
+            <supplysector name="subpeak generation">
+<nesting-subsector name="grid_storage"> 
+                    <interpolation-rule apply-to="share-weight" delete="1" from-year="2050" to-year="2100">
+                        <interpolation-function name="fixed"/>
+                    </interpolation-rule>
+                    <share-weight year="2025">0.301518333</share-weight>
+                    <share-weight year="2030">0.603036667</share-weight>
+                    <share-weight year="2035">0.904555</share-weight>
+                    <share-weight year="2040">1.206073333</share-weight>
+                    <share-weight year="2045">1.507591667</share-weight>
+                    <share-weight year="2050">1.80911</share-weight>
+                </nesting-subsector>
+            </supplysector>
+        </region>
+        <region name="Luxembourg">
+            <supplysector name="peak generation">
+<nesting-subsector name="grid_storage"> 
+                    <interpolation-rule apply-to="share-weight" delete="1" from-year="2050" to-year="2100">
+                        <interpolation-function name="fixed"/>
+                    </interpolation-rule>
+                    <share-weight year="2025">0.00358565</share-weight>
+                    <share-weight year="2030">0.0071713</share-weight>
+                    <share-weight year="2035">0.01075695</share-weight>
+                    <share-weight year="2040">0.0143426</share-weight>
+                    <share-weight year="2045">0.01792825</share-weight>
+                    <share-weight year="2050">0.0215139</share-weight>
+                </nesting-subsector>
+            </supplysector>
+            <supplysector name="subpeak generation">
+<nesting-subsector name="grid_storage"> 
+                    <interpolation-rule apply-to="share-weight" delete="1" from-year="2050" to-year="2100">
+                        <interpolation-function name="fixed"/>
+                    </interpolation-rule>
+                    <share-weight year="2025">0.005000083</share-weight>
+                    <share-weight year="2030">0.010000167</share-weight>
+                    <share-weight year="2035">0.01500025</share-weight>
+                    <share-weight year="2040">0.020000333</share-weight>
+                    <share-weight year="2045">0.025000417</share-weight>
+                    <share-weight year="2050">0.0300005</share-weight>
+                </nesting-subsector>
+            </supplysector>
+        </region>
+        <region name="Macedonia">
+            <supplysector name="peak generation">
+<nesting-subsector name="grid_storage"> 
+                    <interpolation-rule apply-to="share-weight" delete="1" from-year="2050" to-year="2100">
+                        <interpolation-function name="fixed"/>
+                    </interpolation-rule>
+                    <share-weight year="2025">0.166666667</share-weight>
+                    <share-weight year="2030">0.333333333</share-weight>
+                    <share-weight year="2035">0.5</share-weight>
+                    <share-weight year="2040">0.666666667</share-weight>
+                    <share-weight year="2045">0.833333333</share-weight>
+                    <share-weight year="2050">1</share-weight>
+                </nesting-subsector>
+            </supplysector>
+            <supplysector name="subpeak generation">
+<nesting-subsector name="grid_storage"> 
+                    <interpolation-rule apply-to="share-weight" delete="1" from-year="2050" to-year="2100">
+                        <interpolation-function name="fixed"/>
+                    </interpolation-rule>
+                    <share-weight year="2025">0.0938245</share-weight>
+                    <share-weight year="2030">0.187649</share-weight>
+                    <share-weight year="2035">0.2814735</share-weight>
+                    <share-weight year="2040">0.375298</share-weight>
+                    <share-weight year="2045">0.4691225</share-weight>
+                    <share-weight year="2050">0.562947</share-weight>
+                </nesting-subsector>
+            </supplysector>
+        </region>
+        <region name="Malta">
+            <supplysector name="peak generation">
+<nesting-subsector name="grid_storage"> 
+                    <interpolation-rule apply-to="share-weight" delete="1" from-year="2050" to-year="2100">
+                        <interpolation-function name="fixed"/>
+                    </interpolation-rule>
+                    <share-weight year="2025">0.166666667</share-weight>
+                    <share-weight year="2030">0.333333333</share-weight>
+                    <share-weight year="2035">0.5</share-weight>
+                    <share-weight year="2040">0.666666667</share-weight>
+                    <share-weight year="2045">0.833333333</share-weight>
+                    <share-weight year="2050">1</share-weight>
+                </nesting-subsector>
+            </supplysector>
+            <supplysector name="subpeak generation">
+<nesting-subsector name="grid_storage"> 
+                    <interpolation-rule apply-to="share-weight" delete="1" from-year="2050" to-year="2100">
+                        <interpolation-function name="fixed"/>
+                    </interpolation-rule>
+                    <share-weight year="2025">0.166666667</share-weight>
+                    <share-weight year="2030">0.333333333</share-weight>
+                    <share-weight year="2035">0.5</share-weight>
+                    <share-weight year="2040">0.666666667</share-weight>
+                    <share-weight year="2045">0.833333333</share-weight>
+                    <share-weight year="2050">1</share-weight>
+                </nesting-subsector>
+            </supplysector>
+        </region>
+        <region name="Moldova">
+            <supplysector name="peak generation">
+<nesting-subsector name="grid_storage"> 
+                    <interpolation-rule apply-to="share-weight" delete="1" from-year="2050" to-year="2100">
+                        <interpolation-function name="fixed"/>
+                    </interpolation-rule>
+                    <share-weight year="2025">0.166666667</share-weight>
+                    <share-weight year="2030">0.333333333</share-weight>
+                    <share-weight year="2035">0.5</share-weight>
+                    <share-weight year="2040">0.666666667</share-weight>
+                    <share-weight year="2045">0.833333333</share-weight>
+                    <share-weight year="2050">1</share-weight>
+                </nesting-subsector>
+            </supplysector>
+            <supplysector name="subpeak generation">
+<nesting-subsector name="grid_storage"> 
+                    <interpolation-rule apply-to="share-weight" delete="1" from-year="2050" to-year="2100">
+                        <interpolation-function name="fixed"/>
+                    </interpolation-rule>
+                    <share-weight year="2025">0.166666667</share-weight>
+                    <share-weight year="2030">0.333333333</share-weight>
+                    <share-weight year="2035">0.5</share-weight>
+                    <share-weight year="2040">0.666666667</share-weight>
+                    <share-weight year="2045">0.833333333</share-weight>
+                    <share-weight year="2050">1</share-weight>
+                </nesting-subsector>
+            </supplysector>
+        </region>
+        <region name="Netherlands">
+            <supplysector name="peak generation">
+<nesting-subsector name="grid_storage"> 
+                    <interpolation-rule apply-to="share-weight" delete="1" from-year="2050" to-year="2100">
+                        <interpolation-function name="fixed"/>
+                    </interpolation-rule>
+                    <share-weight year="2025">0.166666667</share-weight>
+                    <share-weight year="2030">0.333333333</share-weight>
+                    <share-weight year="2035">0.5</share-weight>
+                    <share-weight year="2040">0.666666667</share-weight>
+                    <share-weight year="2045">0.833333333</share-weight>
+                    <share-weight year="2050">1</share-weight>
+                </nesting-subsector>
+            </supplysector>
+            <supplysector name="subpeak generation">
+<nesting-subsector name="grid_storage"> 
+                    <interpolation-rule apply-to="share-weight" delete="1" from-year="2050" to-year="2100">
+                        <interpolation-function name="fixed"/>
+                    </interpolation-rule>
+                    <share-weight year="2025">0.166666667</share-weight>
+                    <share-weight year="2030">0.333333333</share-weight>
+                    <share-weight year="2035">0.5</share-weight>
+                    <share-weight year="2040">0.666666667</share-weight>
+                    <share-weight year="2045">0.833333333</share-weight>
+                    <share-weight year="2050">1</share-weight>
+                </nesting-subsector>
+            </supplysector>
+        </region>
+        <region name="Norway">
+            <supplysector name="peak generation">
+<nesting-subsector name="grid_storage"> 
+                    <interpolation-rule apply-to="share-weight" delete="1" from-year="2050" to-year="2100">
+                        <interpolation-function name="fixed"/>
+                    </interpolation-rule>
+                    <share-weight year="2025">0.000135968</share-weight>
+                    <share-weight year="2030">0.000271936</share-weight>
+                    <share-weight year="2035">0.000407904</share-weight>
+                    <share-weight year="2040">0.000543872</share-weight>
+                    <share-weight year="2045">0.00067984</share-weight>
+                    <share-weight year="2050">0.000816</share-weight>
+                </nesting-subsector>
+            </supplysector>
+            <supplysector name="subpeak generation">
+<nesting-subsector name="grid_storage"> 
+                    <interpolation-rule apply-to="share-weight" delete="1" from-year="2050" to-year="2100">
+                        <interpolation-function name="fixed"/>
+                    </interpolation-rule>
+                    <share-weight year="2025">1.936e-05</share-weight>
+                    <share-weight year="2030">3.872e-05</share-weight>
+                    <share-weight year="2035">5.808e-05</share-weight>
+                    <share-weight year="2040">7.744e-05</share-weight>
+                    <share-weight year="2045">9.68e-05</share-weight>
+                    <share-weight year="2050">0.000116</share-weight>
+                </nesting-subsector>
+            </supplysector>
+        </region>
+        <region name="Poland">
+            <supplysector name="peak generation">
+<nesting-subsector name="grid_storage"> 
+                    <interpolation-rule apply-to="share-weight" delete="1" from-year="2050" to-year="2100">
+                        <interpolation-function name="fixed"/>
+                    </interpolation-rule>
+                    <share-weight year="2025">0.003438233</share-weight>
+                    <share-weight year="2030">0.006876467</share-weight>
+                    <share-weight year="2035">0.0103147</share-weight>
+                    <share-weight year="2040">0.013752933</share-weight>
+                    <share-weight year="2045">0.017191167</share-weight>
+                    <share-weight year="2050">0.0206294</share-weight>
+                </nesting-subsector>
+            </supplysector>
+            <supplysector name="subpeak generation">
+<nesting-subsector name="grid_storage"> 
+                    <interpolation-rule apply-to="share-weight" delete="1" from-year="2050" to-year="2100">
+                        <interpolation-function name="fixed"/>
+                    </interpolation-rule>
+                    <share-weight year="2025">0.01051485</share-weight>
+                    <share-weight year="2030">0.0210297</share-weight>
+                    <share-weight year="2035">0.03154455</share-weight>
+                    <share-weight year="2040">0.0420594</share-weight>
+                    <share-weight year="2045">0.05257425</share-weight>
+                    <share-weight year="2050">0.0630891</share-weight>
+                </nesting-subsector>
+            </supplysector>
+        </region>
+        <region name="Portugal">
+            <supplysector name="peak generation">
+<nesting-subsector name="grid_storage"> 
+                    <interpolation-rule apply-to="share-weight" delete="1" from-year="2050" to-year="2100">
+                        <interpolation-function name="fixed"/>
+                    </interpolation-rule>
+                    <share-weight year="2025">0.166666667</share-weight>
+                    <share-weight year="2030">0.333333333</share-weight>
+                    <share-weight year="2035">0.5</share-weight>
+                    <share-weight year="2040">0.666666667</share-weight>
+                    <share-weight year="2045">0.833333333</share-weight>
+                    <share-weight year="2050">1</share-weight>
+                </nesting-subsector>
+            </supplysector>
+            <supplysector name="subpeak generation">
+<nesting-subsector name="grid_storage"> 
+                    <interpolation-rule apply-to="share-weight" delete="1" from-year="2050" to-year="2100">
+                        <interpolation-function name="fixed"/>
+                    </interpolation-rule>
+                    <share-weight year="2025">0.061780333</share-weight>
+                    <share-weight year="2030">0.123560667</share-weight>
+                    <share-weight year="2035">0.185341</share-weight>
+                    <share-weight year="2040">0.247121333</share-weight>
+                    <share-weight year="2045">0.308901667</share-weight>
+                    <share-weight year="2050">0.370682</share-weight>
+                </nesting-subsector>
+            </supplysector>
+        </region>
+        <region name="Romania">
+            <supplysector name="peak generation">
+<nesting-subsector name="grid_storage"> 
+                    <interpolation-rule apply-to="share-weight" delete="1" from-year="2050" to-year="2100">
+                        <interpolation-function name="fixed"/>
+                    </interpolation-rule>
+                    <share-weight year="2025">0.166666667</share-weight>
+                    <share-weight year="2030">0.333333333</share-weight>
+                    <share-weight year="2035">0.5</share-weight>
+                    <share-weight year="2040">0.666666667</share-weight>
+                    <share-weight year="2045">0.833333333</share-weight>
+                    <share-weight year="2050">1</share-weight>
+                </nesting-subsector>
+            </supplysector>
+            <supplysector name="subpeak generation">
+<nesting-subsector name="grid_storage"> 
+                    <interpolation-rule apply-to="share-weight" delete="1" from-year="2050" to-year="2100">
+                        <interpolation-function name="fixed"/>
+                    </interpolation-rule>
+                    <share-weight year="2025">0.0037321</share-weight>
+                    <share-weight year="2030">0.0074642</share-weight>
+                    <share-weight year="2035">0.0111963</share-weight>
+                    <share-weight year="2040">0.0149284</share-weight>
+                    <share-weight year="2045">0.0186605</share-weight>
+                    <share-weight year="2050">0.0223926</share-weight>
+                </nesting-subsector>
+            </supplysector>
+        </region>
+        <region name="Serbia and Montenegro">
+            <supplysector name="peak generation">
+<nesting-subsector name="grid_storage"> 
+                    <interpolation-rule apply-to="share-weight" delete="1" from-year="2050" to-year="2100">
+                        <interpolation-function name="fixed"/>
+                    </interpolation-rule>
+                    <share-weight year="2025">0.001662598</share-weight>
+                    <share-weight year="2030">0.003325197</share-weight>
+                    <share-weight year="2035">0.004987795</share-weight>
+                    <share-weight year="2040">0.006650393</share-weight>
+                    <share-weight year="2045">0.008312992</share-weight>
+                    <share-weight year="2050">0.00997559</share-weight>
+                </nesting-subsector>
+            </supplysector>
+            <supplysector name="subpeak generation">
+<nesting-subsector name="grid_storage"> 
+                    <interpolation-rule apply-to="share-weight" delete="1" from-year="2050" to-year="2100">
+                        <interpolation-function name="fixed"/>
+                    </interpolation-rule>
+                    <share-weight year="2025">0.005611283</share-weight>
+                    <share-weight year="2030">0.011222567</share-weight>
+                    <share-weight year="2035">0.01683385</share-weight>
+                    <share-weight year="2040">0.022445133</share-weight>
+                    <share-weight year="2045">0.028056417</share-weight>
+                    <share-weight year="2050">0.0336677</share-weight>
+                </nesting-subsector>
+            </supplysector>
+        </region>
+        <region name="Slovakia">
+            <supplysector name="peak generation">
+<nesting-subsector name="grid_storage"> 
+                    <interpolation-rule apply-to="share-weight" delete="1" from-year="2050" to-year="2100">
+                        <interpolation-function name="fixed"/>
+                    </interpolation-rule>
+                    <share-weight year="2025">0.00029467</share-weight>
+                    <share-weight year="2030">0.00058934</share-weight>
+                    <share-weight year="2035">0.00088401</share-weight>
+                    <share-weight year="2040">0.00117868</share-weight>
+                    <share-weight year="2045">0.00147335</share-weight>
+                    <share-weight year="2050">0.00176802</share-weight>
+                </nesting-subsector>
+            </supplysector>
+            <supplysector name="subpeak generation">
+<nesting-subsector name="grid_storage"> 
+                    <interpolation-rule apply-to="share-weight" delete="1" from-year="2050" to-year="2100">
+                        <interpolation-function name="fixed"/>
+                    </interpolation-rule>
+                    <share-weight year="2025">0.001545422</share-weight>
+                    <share-weight year="2030">0.003090843</share-weight>
+                    <share-weight year="2035">0.004636265</share-weight>
+                    <share-weight year="2040">0.006181687</share-weight>
+                    <share-weight year="2045">0.007727108</share-weight>
+                    <share-weight year="2050">0.00927253</share-weight>
+                </nesting-subsector>
+            </supplysector>
+        </region>
+        <region name="Slovenia">
+            <supplysector name="peak generation">
+<nesting-subsector name="grid_storage"> 
+                    <interpolation-rule apply-to="share-weight" delete="1" from-year="2050" to-year="2100">
+                        <interpolation-function name="fixed"/>
+                    </interpolation-rule>
+                    <share-weight year="2025">8.31513000000001e-05</share-weight>
+                    <share-weight year="2030">0.000166303</share-weight>
+                    <share-weight year="2035">0.000249454</share-weight>
+                    <share-weight year="2040">0.000332605</share-weight>
+                    <share-weight year="2045">0.000415757</share-weight>
+                    <share-weight year="2050">0.000499</share-weight>
+                </nesting-subsector>
+            </supplysector>
+            <supplysector name="subpeak generation">
+<nesting-subsector name="grid_storage"> 
+                    <interpolation-rule apply-to="share-weight" delete="1" from-year="2050" to-year="2100">
+                        <interpolation-function name="fixed"/>
+                    </interpolation-rule>
+                    <share-weight year="2025">0.000475623</share-weight>
+                    <share-weight year="2030">0.000951247</share-weight>
+                    <share-weight year="2035">0.00142687</share-weight>
+                    <share-weight year="2040">0.001902493</share-weight>
+                    <share-weight year="2045">0.002378117</share-weight>
+                    <share-weight year="2050">0.00285374</share-weight>
+                </nesting-subsector>
+            </supplysector>
+        </region>
+        <region name="Spain">
+            <supplysector name="peak generation">
+<nesting-subsector name="grid_storage"> 
+                    <interpolation-rule apply-to="share-weight" delete="1" from-year="2050" to-year="2100">
+                        <interpolation-function name="fixed"/>
+                    </interpolation-rule>
+                    <share-weight year="2025">0.166666667</share-weight>
+                    <share-weight year="2030">0.333333333</share-weight>
+                    <share-weight year="2035">0.5</share-weight>
+                    <share-weight year="2040">0.666666667</share-weight>
+                    <share-weight year="2045">0.833333333</share-weight>
+                    <share-weight year="2050">1</share-weight>
+                </nesting-subsector>
+            </supplysector>
+            <supplysector name="subpeak generation">
+<nesting-subsector name="grid_storage"> 
+                    <interpolation-rule apply-to="share-weight" delete="1" from-year="2050" to-year="2100">
+                        <interpolation-function name="fixed"/>
+                    </interpolation-rule>
+                    <share-weight year="2025">0.004360033</share-weight>
+                    <share-weight year="2030">0.008720067</share-weight>
+                    <share-weight year="2035">0.0130801</share-weight>
+                    <share-weight year="2040">0.017440133</share-weight>
+                    <share-weight year="2045">0.021800167</share-weight>
+                    <share-weight year="2050">0.0261602</share-weight>
+                </nesting-subsector>
+            </supplysector>
+        </region>
+        <region name="Sweden">
+            <supplysector name="peak generation">
+<nesting-subsector name="grid_storage"> 
+                    <interpolation-rule apply-to="share-weight" delete="1" from-year="2050" to-year="2100">
+                        <interpolation-function name="fixed"/>
+                    </interpolation-rule>
+                    <share-weight year="2025">3.09748e-05</share-weight>
+                    <share-weight year="2030">6.19497e-05</share-weight>
+                    <share-weight year="2035">9.29245000000001e-05</share-weight>
+                    <share-weight year="2040">0.000123899</share-weight>
+                    <share-weight year="2045">0.000154874</share-weight>
+                    <share-weight year="2050">0.000186</share-weight>
+                </nesting-subsector>
+            </supplysector>
+            <supplysector name="subpeak generation">
+<nesting-subsector name="grid_storage"> 
+                    <interpolation-rule apply-to="share-weight" delete="1" from-year="2050" to-year="2100">
+                        <interpolation-function name="fixed"/>
+                    </interpolation-rule>
+                    <share-weight year="2025">0.000327768</share-weight>
+                    <share-weight year="2030">0.000655537</share-weight>
+                    <share-weight year="2035">0.000983305</share-weight>
+                    <share-weight year="2040">0.001311073</share-weight>
+                    <share-weight year="2045">0.001638842</share-weight>
+                    <share-weight year="2050">0.00196661</share-weight>
+                </nesting-subsector>
+            </supplysector>
+        </region>
+        <region name="Switzerland">
+            <supplysector name="peak generation">
+<nesting-subsector name="grid_storage"> 
+                    <interpolation-rule apply-to="share-weight" delete="1" from-year="2050" to-year="2100">
+                        <interpolation-function name="fixed"/>
+                    </interpolation-rule>
+                    <share-weight year="2025">1.98157e-05</share-weight>
+                    <share-weight year="2030">3.96313e-05</share-weight>
+                    <share-weight year="2035">5.9447e-05</share-weight>
+                    <share-weight year="2040">7.92627000000001e-05</share-weight>
+                    <share-weight year="2045">9.90783000000001e-05</share-weight>
+                    <share-weight year="2050">0.000119</share-weight>
+                </nesting-subsector>
+            </supplysector>
+            <supplysector name="subpeak generation">
+<nesting-subsector name="grid_storage"> 
+                    <interpolation-rule apply-to="share-weight" delete="1" from-year="2050" to-year="2100">
+                        <interpolation-function name="fixed"/>
+                    </interpolation-rule>
+                    <share-weight year="2025">8.90447e-05</share-weight>
+                    <share-weight year="2030">0.000178089</share-weight>
+                    <share-weight year="2035">0.000267134</share-weight>
+                    <share-weight year="2040">0.000356179</share-weight>
+                    <share-weight year="2045">0.000445223</share-weight>
+                    <share-weight year="2050">0.000534</share-weight>
+                </nesting-subsector>
+            </supplysector>
+        </region>
+        <region name="UK">
+            <supplysector name="peak generation">
+<nesting-subsector name="grid_storage"> 
+                    <interpolation-rule apply-to="share-weight" delete="1" from-year="2050" to-year="2100">
+                        <interpolation-function name="fixed"/>
+                    </interpolation-rule>
+                    <share-weight year="2025">0.166666667</share-weight>
+                    <share-weight year="2030">0.333333333</share-weight>
+                    <share-weight year="2035">0.5</share-weight>
+                    <share-weight year="2040">0.666666667</share-weight>
+                    <share-weight year="2045">0.833333333</share-weight>
+                    <share-weight year="2050">1</share-weight>
+                </nesting-subsector>
+            </supplysector>
+            <supplysector name="subpeak generation">
+<nesting-subsector name="grid_storage"> 
+                    <interpolation-rule apply-to="share-weight" delete="1" from-year="2050" to-year="2100">
+                        <interpolation-function name="fixed"/>
+                    </interpolation-rule>
+                    <share-weight year="2025">0.166666667</share-weight>
+                    <share-weight year="2030">0.333333333</share-weight>
+                    <share-weight year="2035">0.5</share-weight>
+                    <share-weight year="2040">0.666666667</share-weight>
+                    <share-weight year="2045">0.833333333</share-weight>
+                    <share-weight year="2050">1</share-weight>
+                </nesting-subsector>
+            </supplysector>
+        </region>
+        <region name="Ukraine">
+            <supplysector name="peak generation">
+<nesting-subsector name="grid_storage"> 
+                    <interpolation-rule apply-to="share-weight" delete="1" from-year="2050" to-year="2100">
+                        <interpolation-function name="fixed"/>
+                    </interpolation-rule>
+                    <share-weight year="2025">0.000216073</share-weight>
+                    <share-weight year="2030">0.000432147</share-weight>
+                    <share-weight year="2035">0.00064822</share-weight>
+                    <share-weight year="2040">0.000864293</share-weight>
+                    <share-weight year="2045">0.001080367</share-weight>
+                    <share-weight year="2050">0.00129644</share-weight>
+                </nesting-subsector>
+            </supplysector>
+            <supplysector name="subpeak generation">
+<nesting-subsector name="grid_storage"> 
+                    <interpolation-rule apply-to="share-weight" delete="1" from-year="2050" to-year="2100">
+                        <interpolation-function name="fixed"/>
+                    </interpolation-rule>
+                    <share-weight year="2025">0.001293958</share-weight>
+                    <share-weight year="2030">0.002587917</share-weight>
+                    <share-weight year="2035">0.003881875</share-weight>
+                    <share-weight year="2040">0.005175833</share-weight>
+                    <share-weight year="2045">0.006469792</share-weight>
+                    <share-weight year="2050">0.00776375</share-weight>
+                </nesting-subsector>
+            </supplysector>
+        </region>
+    </world>
+</scenario>
