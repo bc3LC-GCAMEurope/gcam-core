@@ -147,6 +147,7 @@
         <Value name = "gas_trade">../input/gcamdata/xml/gas_trade_EUR.xml</Value>
 		<Value name = "biogas_manure_adp">../input/policy/biogas_manure_adp.xml</Value>
 		<Value name = "wind_offshore_swadp">../input/policy/wind_offshore_cal_swadjust.xml</Value>
+		<Value name = "gridstorage_sw_edittogas">../input/policy/gridstorage_sw_edittogas.xml</Value>
 
         <Value name = "prune_ag">../input/gcamdata/xml/prune_empty_ag.xml</Value>
         <Value name = "prune_ag">../input/gcamdata/xml/prune_empty_ag_EUR.xml</Value>
