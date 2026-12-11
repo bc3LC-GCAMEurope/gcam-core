@@ -30,4 +30,4 @@ electricity,solar,PV_storage,0,0,0,0,1,1,1,1,1,1,1,1
 electricity,solar,CSP,0,0,0,0,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
 electricity,solar,CSP_storage,0,0,0,0,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5
 electricity,geothermal,geothermal,1,1,1,1,1,1,1,1,1,1,1,1
-elect_td_bld,rooftop_pv,rooftop_pv,0,0,0,0,1,1,1,1,1,1,1,1
+elect_td_bld,rooftop_pv,rooftop_pv,0,0,0,0,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1
