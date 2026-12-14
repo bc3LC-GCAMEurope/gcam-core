@@ -1,8 +1,8 @@
-# File: elecS_globaltech_capital_battery_ATB.csv,,,,,,,,,,,
-# Title: ATB battery cost extended to 2021,,,,,,,,,,,
-# Units: Unitless,,,,,,,,,,,
-# Column types: cccinnnnnnnn,,,,,,,,,,,
-# ----------,,,,,,,,,,,
+# File: elecS_globaltech_capital_battery_ATB.csv
+# Title: ATB battery cost extended to 2021
+# Units: Unitless
+# Column types: cccinnnnnnnn
+# ----------
 supplysector,subsector,technology,period,lifetime,steepness,half.life,fcr,capacity.factor,capital.cost,fixed.om,variable.om
 peak generation,grid_storage,battery_off,1975,-1,-1,-1,0.13,0.16,615,15.37,0
 peak generation,grid_storage,battery_off,1990,-1,-1,-1,0.13,0.16,615,15.37,0

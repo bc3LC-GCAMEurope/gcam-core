@@ -1,10 +1,10 @@
-# File: A_biomassSupplyShare_R.csv,,,
-# Title: Whether a region currently has bioenergy supports,,,
-# Units: NA,,,
-# Comments: These data include preference assumptions to adjust supply side share weights, possibly by region. Regions not included here are set to USA's value. Only the preference column is used.,,
-# Source: NA,,,
-# Column types: iccc,,,
-# ----------,,,
+# File: A_biomassSupplyShare_R.csv
+# Title: Whether a region currently has bioenergy supports
+# Units: NA
+# Comments: These data include preference assumptions to adjust supply side share weights, possibly by region. Regions not included here are set to USA's value. Only the preference column is used.
+# Source: NA
+# Column types: iccc
+# ----------
 GCAM_region_ID,region,preference,preference_alternative
 1,USA,Low,High
 2,Africa_Eastern,Lowest,Low

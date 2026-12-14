@@ -1,9 +1,9 @@
-# File: A22.subsector_shrwt_EUR.csv,,,,
-# Title: Primary energy transformation subsector shareweights,,,,
-# Units: N/A,,,,
+# File: A22.subsector_shrwt_EUR.csv
+# Title: Primary energy transformation subsector shareweights
+# Units: N/A
 # Description: Overrides A22.subsector_shrwt for selected subsectors in EUR regions
-# Column types: ccccn ,,,,
-# ----------,,,,
+# Column types: ccccn 
+# ----------
 supplysector,subsector,year.fillout,year,share.weight
 gas processing,natural gas,start-year,,1
 gas processing,biomass gasification,initial-future-year,,1

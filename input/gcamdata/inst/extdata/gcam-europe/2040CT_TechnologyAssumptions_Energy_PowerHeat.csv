@@ -1,12 +1,12 @@
-# File: 2040CT_TechnologyAssumptions_Energy_PowerHeat.csv,,,,,,,,,,,,,,,,,,,,,
-# Title: technology assumptions costs for Power and Heat sectors,,,,,,,,,,,,,,,,,,,,,
-# Source: https://climate.ec.europa.eu/areas-action/climate-strategies-targets/2040-climate-target_en - 2040CT_TechnologyAssumptions_Energy file - Power&Heat Tab,,,,,,,,,,,,,,,,,,,,,
-# Date: 02/11/2026; however the data was last updated in 2024,,,,,,,,,,,,,,,,,,,,,
-# Columns index: 1) capital = 'Overnight Investment Costs in a greenfield site excluding financial costs during construction time'; 2) OMfixed = 'Fixed Operation and Maintenance costs, annually';,,,,,,,,,,,,,,,,,,,,
-# 3) OMvar = 'Variable non fuel cost'; 4) efficiency = 'Electrical Efficiency (net) in optimal load operation'; 5) consumption = 'Self Consumption of electricity'; 6) lifetime = 'Technical lifetime',,,,,,,,,,,,,,,,,,,,,
-# Units: Various,,,,,,,,,,,,,,,,,,,,,
-# Column types: cccccnnnnnnnnnnnnnnnnn,,,,,,,,,,,,,,,,,,,,,
-# ----------,,,,,,,,,,,,,,,,,,,,,
+# File: 2040CT_TechnologyAssumptions_Energy_PowerHeat.csv
+# Title: technology assumptions costs for Power and Heat sectors
+# Source: https://climate.ec.europa.eu/areas-action/climate-strategies-targets/2040-climate-target_en - 2040CT_TechnologyAssumptions_Energy file - Power&Heat Tab
+# Date: 02/11/2026; however the data was last updated in 2024
+# Columns index: 1) capital = 'Overnight Investment Costs in a greenfield site excluding financial costs during construction time'; 2) OMfixed = 'Fixed Operation and Maintenance costs, annually';
+# 3) OMvar = 'Variable non fuel cost'; 4) efficiency = 'Electrical Efficiency (net) in optimal load operation'; 5) consumption = 'Self Consumption of electricity'; 6) lifetime = 'Technical lifetime'
+# Units: Various
+# Column types: cccccnnnnnnnnnnnnnnnnn
+# ----------
 Technology,capital-EUR/kW_2020,capital-EUR/kW_2030,capital-EUR/kW_2040,capital-EUR/kW_2050,OMfixed-EUR/kW_2020,OMfixed-EUR/kW_2030,OMfixed-EUR/kW_2040,OMfixed-EUR/kW_2050,OMvar-EUR/MWh_2020,OMvar-EUR/MWh_2030,OMvar-EUR/MWh_2040,OMvar-EUR/MWh_2050,efficiency-ratio_2020,efficiency-ratio_2030,efficiency-ratio_2040,efficiency-ratio_2050,consumption-percentage_2020,consumption-percentage_2030,consumption-percentage_2040,consumption-percentage_2050,lifetime-years
 Steam turbine coal conventional,1450,1450,1450,1450,26,26,26,26,2.4,2.4,2.4,2.4,0.38,0.42,0.43,0.43,0.09,0.09,0.09,0.09,40
 Steam turbine lignite conventional,1700,1700,1700,1700,33,33,33,33,3,3,3,3,0.37,0.38,0.38,0.38,0.12,0.12,0.12,0.12,40

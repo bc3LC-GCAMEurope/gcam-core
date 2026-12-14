@@ -1,9 +1,9 @@
-# File: A_Shareweights.csv,,,,,,,,,,,,,,,,,,,,
-# Title: Shareweight Overwrites,,,,,,,,,,,,,,,,,,,,
-# Units: NA,,,,,,,,,,,,,,,,,,,,
-# Comments: Will write the last year forward to 2100,,,,,,,,,,,,,,,,,,,,
-# Column types: cccccnnnnnnnnnnnnnnnn,,,,,,,,,,,,,,,,,,,,
-# ----------,,,,,,,,,,,,,,,,,,,,
+# File: A_Shareweights.csv
+# Title: Shareweight Overwrites
+# Units: NA
+# Comments: Will write the last year forward to 2100
+# Column types: cccccnnnnnnnnnnnnnnnn
+# ----------
 xml,region,supplysector,subsector,stub.technology,2025,2030,2035,2040,2045,2050,2055,2060,2065,2070,2075,2080,2085,2090,2095,2100
 policy_coalPhaseout_can.xml,Canada,electricity,coal,,0,,,,,,,,,,,,,,,
 policy_coalPhaseout_mex.xml,Mexico,electricity,coal,,0,,,,,,,,,,,,,,,

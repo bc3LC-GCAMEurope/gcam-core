@@ -1,9 +1,9 @@
-# File: A23.elecS_tech_mapping_cool.csv,,,,,,,,,
-# Title: Multiple Load Segments to Single Electricity Sector / Cooling Technology Mapping,,,,,,,,,
-# Units: NA,,,,,,,,,
-# Comments: Mapping file between single electricity sector and multiple load segments electricity sector technologies,,,,,,,,,
-# Column types: cccccccccc,,,,,,,,,
-# ----------,,,,,,,,,
+# File: A23.elecS_tech_mapping_cool.csv
+# Title: Multiple Load Segments to Single Electricity Sector / Cooling Technology Mapping
+# Units: NA
+# Comments: Mapping file between single electricity sector and multiple load segments electricity sector technologies
+# Column types: cccccccccc
+# ----------
 Electric.sector,subsector,Electric.sector.technology,supplysector,subsector_1,technology,to.technology,plant_type,cooling_system,water_type
 base load generation,coal,coal_base_conv pul,electricity,coal,coal (conv pul),coal (conv pul) (once through),coal,once through,fresh
 base load generation,coal,coal_base_conv pul,electricity,coal,coal (conv pul),coal (conv pul) (seawater),coal,once through,seawater
