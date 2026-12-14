@@ -1,7 +1,7 @@
 # File: A13.MSW_curves_EUR.csv
 # Title: Country-level supply curves of municipal solid waste (MSW) for the GCAM-Europe Eurostat countries
 # Units: maxSubResource: EJ/yr; mid-price: 1975$/GJ; curve-exponent and gdpSupplyElast: unitless
-# Description: One row per region in gcameurope.EUROSTAT_COUNTRIES (37 regions). Column region_GCAM3 holds the GCAM-Europe region name (GCAM_region_names region), not a GCAM 3.0 region. maxSubResource: maximum amount of MSW production in the base year; mid-price: price at which half of maxSubResource is produced; curve-exponent: shape parameter of the S-curve supply function; gdpSupplyElast: elasticity of maxSubResource to GDP. Curve-shape parameters are the GCAM 3.0 values and are the same in all rows. Belarus and Switzerland are not in this table and keep the core GCAM 3.0 values (energy/A13.MSW_curves downscaled by GDP).
+# Description: One row per region in gcameurope.EUROSTAT_COUNTRIES (37 regions). Column region_GCAM3 holds the GCAM-Europe region name (GCAM_region_names region), not a GCAM 3.0 region. maxSubResource: maximum amount of MSW production in the base year; mid-price: price at which half of maxSubResource is produced; curve-exponent: shape parameter of the S-curve supply function; gdpSupplyElast: elasticity of maxSubResource to GDP. Curve-exponent and gdpSupplyElast are the GCAM 3.0 values and are the same in all rows. mid-price is 0.45 (GCAM 3.0: 0.9), lowered to reduce the cost gap between MSW and dedicated biomass, except Ireland, which keeps 0.9 because 0.45 gives negative profit rates in the calibration of its dedicated biomass crops. Belarus and Switzerland are not in this table and keep the core GCAM 3.0 values (energy/A13.MSW_curves downscaled by GDP).
 # Source: EUROSTAT
 # Column types: cccnnin
 # ----------
@@ -22,7 +22,7 @@ Germany,biomass,generic waste biomass,0.162488467,0.45,15,0.588
 Greece,biomass,generic waste biomass,0.0001,0.45,15,0.588
 Hungary,biomass,generic waste biomass,0.004029539,0.45,15,0.588
 Iceland,biomass,generic waste biomass,0.0001,0.45,15,0.588
-Ireland,biomass,generic waste biomass,0.006738114,0.45,15,0.588
+Ireland,biomass,generic waste biomass,0.006738114,0.9,15,0.588
 Italy,biomass,generic waste biomass,0.048337655,0.45,15,0.588
 Latvia,biomass,generic waste biomass,0.001582427,0.45,15,0.588
 Lithuania,biomass,generic waste biomass,0.002204006,0.45,15,0.588

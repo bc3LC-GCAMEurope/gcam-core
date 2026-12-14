@@ -14,8 +14,8 @@
 #' @details Each row of gcam-europe/A13.MSW_curves_EUR is one GCAM-Europe region (matched by name in
 #' common/GCAM_region_names) and is used directly, with no GDP downscaling. The table covers exactly
 #' \code{gcameurope.EUROSTAT_COUNTRIES}; Belarus, Switzerland and the non-European regions keep the core
-#' curves of zenergy_L113.MSW (written in resources.xml). As in the core chunk, all regions must share the
-#' same curve-shape parameters.
+#' curves of zenergy_L113.MSW (written in resources.xml). All regions must share the same resource, subresource,
+#' curve-exponent and gdpSupplyElast; mid-price may be set by region.
 #' @importFrom assertthat assert_that
 #' @importFrom dplyr arrange select
 #' @author GCAM-Europe 2026
@@ -41,13 +41,17 @@ module_gcameurope_L113.MSW <- function(command, ...) {
     get_data_list(all_data, MODULE_INPUTS)
 
     # Checks on the input table ----------------------------------------------
-    # This method assumes that all regions have the same curve shape parameters (as zenergy_L113.MSW)
+    # resource, subresource, curve-exponent and gdpSupplyElast must be common to all regions.
+    # mid-price is allowed to vary by region (it is carried by region in the output table).
     if(length(unique(A13.MSW_curves_EUR$resource)) > 1 |
        length(unique(A13.MSW_curves_EUR$subresource)) > 1 |
-       length(unique(A13.MSW_curves_EUR$`mid-price`)) > 1 |
        length(unique(A13.MSW_curves_EUR$`curve-exponent`)) > 1 |
        length(unique(A13.MSW_curves_EUR$gdpSupplyElast)) > 1) {
-      stop("The A13.MSW_curves_EUR data have different curve shape parameters!")
+      stop("The A13.MSW_curves_EUR data have different resource, subresource, curve-exponent or gdpSupplyElast values!")
+    }
+
+    if(any(is.na(A13.MSW_curves_EUR$`mid-price`)) | any(A13.MSW_curves_EUR$`mid-price` <= 0)) {
+      stop("A13.MSW_curves_EUR has NA or non-positive mid-price")
     }
 
     # Column region_GCAM3 holds GCAM-Europe region names (GCAM_region_names$region)
