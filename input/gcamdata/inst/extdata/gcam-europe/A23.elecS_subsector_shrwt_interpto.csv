@@ -25,3 +25,7 @@ elect_td_bld,rooftop_pv,share-weight,final-calibration-year,2030,0.25,linear
 elect_td_bld,rooftop_pv,share-weight,2030,end-year,0.25,fixed
 peak generation,geothermal,share-weight,initial-future-year,end-year,0,fixed
 subpeak generation,geothermal,share-weight,initial-future-year,end-year,0,fixed
+peak generation,nuclear,share-weight,final-calibration-year,initial-future-year,0,linear
+peak generation,nuclear,share-weight,initial-future-year,2030,0,fixed
+peak generation,nuclear,share-weight,2030,2040,0.02,linear
+peak generation,nuclear,share-weight,2040,end-year,0.02,fixed
