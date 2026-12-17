@@ -51,7 +51,6 @@ module_gcameurope_L2234.elec_segments <- function(command, ...) {
                      FILE = "gcam-europe/A23.elecS_globalinttech_shrwt",
                      FILE = "gcam-europe/A23.elecS_stubtech_energy_inputs",
                      FILE = "gcam-europe/A23.elecS_naming",
-                     FILE = "gcam-europe/elecS_time_fraction",
                      FILE = "gcam-europe/A23.elecS_globaltech_non_energy_inputs",
                      FILE = "gcam-europe/A23.globalinttech_EUR",
                      "L1239.R_elec_supply",
@@ -294,28 +293,12 @@ module_gcameurope_L2234.elec_segments <- function(command, ...) {
       select(sector.name = supplysector, subsector.name = subsector, technology, year, share.weight)
 
     # 3b. Capacity factors ----------------------------
-    # Read in lower capacity factors for non-baseload technologies. The fractions are based on the
-    # elecS_time_fraction data on the fraction of demand supplied by vertical segment
-    # assumes that columns in elecS_time_fraction are in order from base to peak
-    # and that rows in A23.elecS_naming are in order from base to peak
-    L2234.CF_adj <- elecS_time_fraction %>%
-      tidyr::pivot_longer(-grid_region, names_to = "segment") %>%
-      group_by(segment) %>%
-      summarise(value = mean(value)) %>%
-      ungroup %>%
-      # set factors based on order of columns in csv
-      mutate(segment = factor(segment, levels = names(elecS_time_fraction)[-1])) %>%
-      # arrange from peak to base to take the cumulative sum from top to bottom
-      arrange(desc(segment)) %>%
-      mutate(adj_factor = cumsum(value)) %>%
-      mutate(sector.name = rev(L2234.load_segments)) %>%
-      select(-value, -segment)
-
+    # Horizontal and vertical segments map 1:1 since the Comillas segment data (zgcameurope_L1235),
+    # so the GCAM-USA stacked-layer adjustment (core capacity factor scaled by the cumulative time
+    # fraction from peak to base: 1 / 0.81 / 0.49 / 0.15) no longer applies. Every segment uses the
+    # core capacity factor of each technology.
     L2234.GlobalTechCapFac_elecS_EUR <- filter(L223.GlobalTechCapFac_elec, technology != "hydro") %>%
-      expand_globaldb %>%
-      left_join(L2234.CF_adj, by = "sector.name") %>%
-      mutate(capacity.factor = adj_factor * capacity.factor) %>%
-      select(-adj_factor)
+      expand_globaldb
 
     # 3c. Automatic assignment for global tech db ------------------
     # primary energy keywords, cap costs, O&M costs, efficiencies
@@ -778,8 +761,7 @@ module_gcameurope_L2234.elec_segments <- function(command, ...) {
       add_title("Global Capacity Factors for Electricity Load Segments Technologies") %>%
       add_units("unitless") %>%
       add_comments("Global capacity factors for electricity load segments generation technologies") %>%
-      add_precursors("gcam-europe/elecS_time_fraction",
-                     "gcam-europe/A23.elecS_globaltech_non_energy_inputs",
+      add_precursors("gcam-europe/A23.elecS_globaltech_non_energy_inputs",
                      "L1233.globaltech_capital_JRC_battery_EUR",
                      "L223.GlobalTechCapFac_elec") ->
       L2234.GlobalTechCapFac_elecS_EUR
