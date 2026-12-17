@@ -17,3 +17,4 @@ electricity,geothermal,-3,relative-cost-logit
 electricity,hydro,-3,relative-cost-logit
 elect_td_bld,rooftop_pv,-3,relative-cost-logit
 peak generation,grid_storage,-3,relative-cost-logit
+subpeak generation,grid_storage,-3,relative-cost-logit

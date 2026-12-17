@@ -19,8 +19,7 @@ CSP_storage,Solar - CSP,Solar thermal with 8 hours storage
 gas (CC CCS),Natural Gas_FE,Gas combined cycle CCS post combustion
 gas (CC),Natural Gas_FE,Gas turbine combined cycle gas conventional
 gas (steam/CT),Natural Gas_FE,Gas turbine with heat recovery
-Gen_II_LWR,Nuclear,Nuclear III gen. (incl. economies of scale)
-Gen_II_LWR,Nuclear,Nuclear III gen. (no economies of scale)
+Gen_II_LWR,Nuclear,Refurbishment of existing nuclear reactors
 large reactor,Nuclear,Nuclear III gen. (incl. economies of scale)
 large reactor,Nuclear,Nuclear III gen. (no economies of scale)
 SMR,Nuclear,Small scale nuclear with co-generation

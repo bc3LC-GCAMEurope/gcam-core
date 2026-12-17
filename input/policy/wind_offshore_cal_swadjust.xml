@@ -1,0 +1,362 @@
+<?xml version="1.0" encoding="UTF-8"?><scenario>
+    <world>
+        <region name="UK">
+            <supplysector name="base load generation">
+<nesting-subsector name="wind"> <subsector name="wind_base">
+                    <interpolation-rule apply-to="share-weight" from-year="2050" to-year="2100">
+                        <interpolation-function name="fixed"/>
+                    </interpolation-rule>
+                    <share-weight year="2025">0.0985074</share-weight>
+                    <share-weight year="2030">0.0985074</share-weight>
+                    <share-weight year="2035">0.0985074</share-weight>
+                    <share-weight year="2040">0.0985074</share-weight>
+                    <share-weight year="2045">0.0985074</share-weight>
+                    <share-weight year="2050">0.0985074</share-weight>
+</subsector></nesting-subsector>
+<nesting-subsector name="wind"> <subsector name="wind_storage_base">
+                    <interpolation-rule apply-to="share-weight" from-year="2050" to-year="2100">
+                        <interpolation-function name="fixed"/>
+                    </interpolation-rule>
+                    <share-weight year="2025">0.0985074</share-weight>
+                    <share-weight year="2030">0.0985074</share-weight>
+                    <share-weight year="2035">0.0985074</share-weight>
+                    <share-weight year="2040">0.0985074</share-weight>
+                    <share-weight year="2045">0.0985074</share-weight>
+                    <share-weight year="2050">0.0985074</share-weight>
+</subsector></nesting-subsector>
+            </supplysector>
+            <supplysector name="intermediate generation">
+<nesting-subsector name="wind"> <subsector name="wind_int">
+                    <interpolation-rule apply-to="share-weight" from-year="2050" to-year="2100">
+                        <interpolation-function name="fixed"/>
+                    </interpolation-rule>
+                    <share-weight year="2025">0.0985074</share-weight>
+                    <share-weight year="2030">0.0985074</share-weight>
+                    <share-weight year="2035">0.0985074</share-weight>
+                    <share-weight year="2040">0.0985074</share-weight>
+                    <share-weight year="2045">0.0985074</share-weight>
+                    <share-weight year="2050">0.0985074</share-weight>
+</subsector></nesting-subsector>
+<nesting-subsector name="wind"> <subsector name="wind_storage_int">
+                    <interpolation-rule apply-to="share-weight" from-year="2050" to-year="2100">
+                        <interpolation-function name="fixed"/>
+                    </interpolation-rule>
+                    <share-weight year="2025">0.0985074</share-weight>
+                    <share-weight year="2030">0.0985074</share-weight>
+                    <share-weight year="2035">0.0985074</share-weight>
+                    <share-weight year="2040">0.0985074</share-weight>
+                    <share-weight year="2045">0.0985074</share-weight>
+                    <share-weight year="2050">0.0985074</share-weight>
+</subsector></nesting-subsector>
+            </supplysector>
+            <supplysector name="subpeak generation">
+<nesting-subsector name="wind"> <subsector name="wind_subpeak">
+                    <interpolation-rule apply-to="share-weight" from-year="2050" to-year="2100">
+                        <interpolation-function name="fixed"/>
+                    </interpolation-rule>
+                    <share-weight year="2025">0.0985074</share-weight>
+                    <share-weight year="2030">0.0985074</share-weight>
+                    <share-weight year="2035">0.0985074</share-weight>
+                    <share-weight year="2040">0.0985074</share-weight>
+                    <share-weight year="2045">0.0985074</share-weight>
+                    <share-weight year="2050">0.0985074</share-weight>
+</subsector></nesting-subsector>
+<nesting-subsector name="wind"> <subsector name="wind_storage_subpeak">
+                    <interpolation-rule apply-to="share-weight" from-year="2050" to-year="2100">
+                        <interpolation-function name="fixed"/>
+                    </interpolation-rule>
+                    <share-weight year="2025">0.0985074</share-weight>
+                    <share-weight year="2030">0.0985074</share-weight>
+                    <share-weight year="2035">0.0985074</share-weight>
+                    <share-weight year="2040">0.0985074</share-weight>
+                    <share-weight year="2045">0.0985074</share-weight>
+                    <share-weight year="2050">0.0985074</share-weight>
+</subsector></nesting-subsector>
+            </supplysector>
+            <supplysector name="peak generation">
+<nesting-subsector name="wind"> <subsector name="wind_peak">
+                    <interpolation-rule apply-to="share-weight" from-year="2050" to-year="2100">
+                        <interpolation-function name="fixed"/>
+                    </interpolation-rule>
+                    <share-weight year="2025">0.0985074</share-weight>
+                    <share-weight year="2030">0.0985074</share-weight>
+                    <share-weight year="2035">0.0985074</share-weight>
+                    <share-weight year="2040">0.0985074</share-weight>
+                    <share-weight year="2045">0.0985074</share-weight>
+                    <share-weight year="2050">0.0985074</share-weight>
+</subsector></nesting-subsector>
+<nesting-subsector name="wind"> <subsector name="wind_storage_peak">
+                    <interpolation-rule apply-to="share-weight" from-year="2050" to-year="2100">
+                        <interpolation-function name="fixed"/>
+                    </interpolation-rule>
+                    <share-weight year="2025">0.0985074</share-weight>
+                    <share-weight year="2030">0.0985074</share-weight>
+                    <share-weight year="2035">0.0985074</share-weight>
+                    <share-weight year="2040">0.0985074</share-weight>
+                    <share-weight year="2045">0.0985074</share-weight>
+                    <share-weight year="2050">0.0985074</share-weight>
+</subsector></nesting-subsector>
+            </supplysector>
+        </region>
+        <region name="Belgium">
+            <supplysector name="base load generation">
+<nesting-subsector name="wind"> <subsector name="wind_base">
+                    <interpolation-rule apply-to="share-weight" from-year="2050" to-year="2100">
+                        <interpolation-function name="fixed"/>
+                    </interpolation-rule>
+                    <share-weight year="2025">0.23513</share-weight>
+                    <share-weight year="2030">0.23513</share-weight>
+                    <share-weight year="2035">0.23513</share-weight>
+                    <share-weight year="2040">0.23513</share-weight>
+                    <share-weight year="2045">0.23513</share-weight>
+                    <share-weight year="2050">0.23513</share-weight>
+</subsector></nesting-subsector>
+<nesting-subsector name="wind"> <subsector name="wind_storage_base">
+                    <interpolation-rule apply-to="share-weight" from-year="2050" to-year="2100">
+                        <interpolation-function name="fixed"/>
+                    </interpolation-rule>
+                    <share-weight year="2025">0.23513</share-weight>
+                    <share-weight year="2030">0.23513</share-weight>
+                    <share-weight year="2035">0.23513</share-weight>
+                    <share-weight year="2040">0.23513</share-weight>
+                    <share-weight year="2045">0.23513</share-weight>
+                    <share-weight year="2050">0.23513</share-weight>
+</subsector></nesting-subsector>
+            </supplysector>
+            <supplysector name="intermediate generation">
+<nesting-subsector name="wind"> <subsector name="wind_int">
+                    <interpolation-rule apply-to="share-weight" from-year="2050" to-year="2100">
+                        <interpolation-function name="fixed"/>
+                    </interpolation-rule>
+                    <share-weight year="2025">0.23513</share-weight>
+                    <share-weight year="2030">0.23513</share-weight>
+                    <share-weight year="2035">0.23513</share-weight>
+                    <share-weight year="2040">0.23513</share-weight>
+                    <share-weight year="2045">0.23513</share-weight>
+                    <share-weight year="2050">0.23513</share-weight>
+</subsector></nesting-subsector>
+<nesting-subsector name="wind"> <subsector name="wind_storage_int">
+                    <interpolation-rule apply-to="share-weight" from-year="2050" to-year="2100">
+                        <interpolation-function name="fixed"/>
+                    </interpolation-rule>
+                    <share-weight year="2025">0.23513</share-weight>
+                    <share-weight year="2030">0.23513</share-weight>
+                    <share-weight year="2035">0.23513</share-weight>
+                    <share-weight year="2040">0.23513</share-weight>
+                    <share-weight year="2045">0.23513</share-weight>
+                    <share-weight year="2050">0.23513</share-weight>
+</subsector></nesting-subsector>
+            </supplysector>
+            <supplysector name="subpeak generation">
+<nesting-subsector name="wind"> <subsector name="wind_subpeak">
+                    <interpolation-rule apply-to="share-weight" from-year="2050" to-year="2100">
+                        <interpolation-function name="fixed"/>
+                    </interpolation-rule>
+                    <share-weight year="2025">0.23513</share-weight>
+                    <share-weight year="2030">0.23513</share-weight>
+                    <share-weight year="2035">0.23513</share-weight>
+                    <share-weight year="2040">0.23513</share-weight>
+                    <share-weight year="2045">0.23513</share-weight>
+                    <share-weight year="2050">0.23513</share-weight>
+</subsector></nesting-subsector>
+<nesting-subsector name="wind"> <subsector name="wind_storage_subpeak">
+                    <interpolation-rule apply-to="share-weight" from-year="2050" to-year="2100">
+                        <interpolation-function name="fixed"/>
+                    </interpolation-rule>
+                    <share-weight year="2025">0.23513</share-weight>
+                    <share-weight year="2030">0.23513</share-weight>
+                    <share-weight year="2035">0.23513</share-weight>
+                    <share-weight year="2040">0.23513</share-weight>
+                    <share-weight year="2045">0.23513</share-weight>
+                    <share-weight year="2050">0.23513</share-weight>
+</subsector></nesting-subsector>
+            </supplysector>
+            <supplysector name="peak generation">
+<nesting-subsector name="wind"> <subsector name="wind_peak">
+                    <interpolation-rule apply-to="share-weight" from-year="2050" to-year="2100">
+                        <interpolation-function name="fixed"/>
+                    </interpolation-rule>
+                    <share-weight year="2025">0.23513</share-weight>
+                    <share-weight year="2030">0.23513</share-weight>
+                    <share-weight year="2035">0.23513</share-weight>
+                    <share-weight year="2040">0.23513</share-weight>
+                    <share-weight year="2045">0.23513</share-weight>
+                    <share-weight year="2050">0.23513</share-weight>
+</subsector></nesting-subsector>
+<nesting-subsector name="wind"> <subsector name="wind_storage_peak">
+                    <interpolation-rule apply-to="share-weight" from-year="2050" to-year="2100">
+                        <interpolation-function name="fixed"/>
+                    </interpolation-rule>
+                    <share-weight year="2025">0.23513</share-weight>
+                    <share-weight year="2030">0.23513</share-weight>
+                    <share-weight year="2035">0.23513</share-weight>
+                    <share-weight year="2040">0.23513</share-weight>
+                    <share-weight year="2045">0.23513</share-weight>
+                    <share-weight year="2050">0.23513</share-weight>
+</subsector></nesting-subsector>
+            </supplysector>
+        </region>
+        <region name="Denmark">
+            <supplysector name="base load generation">
+<nesting-subsector name="wind"> <subsector name="wind_offshore_fixed_base">
+                    <interpolation-rule apply-to="share-weight" from-year="2050" to-year="2100">
+                        <interpolation-function name="fixed"/>
+                    </interpolation-rule>
+                    <share-weight year="2025">4.24734</share-weight>
+                    <share-weight year="2030">4.24734</share-weight>
+                    <share-weight year="2035">4.24734</share-weight>
+                    <share-weight year="2040">4.24734</share-weight>
+                    <share-weight year="2045">4.24734</share-weight>
+                    <share-weight year="2050">4.24734</share-weight>
+</subsector></nesting-subsector>
+            </supplysector>
+            <supplysector name="intermediate generation">
+<nesting-subsector name="wind"> <subsector name="wind_offshore_fixed_int">
+                    <interpolation-rule apply-to="share-weight" from-year="2050" to-year="2100">
+                        <interpolation-function name="fixed"/>
+                    </interpolation-rule>
+                    <share-weight year="2025">4.24734</share-weight>
+                    <share-weight year="2030">4.24734</share-weight>
+                    <share-weight year="2035">4.24734</share-weight>
+                    <share-weight year="2040">4.24734</share-weight>
+                    <share-weight year="2045">4.24734</share-weight>
+                    <share-weight year="2050">4.24734</share-weight>
+</subsector></nesting-subsector>
+            </supplysector>
+            <supplysector name="peak generation">
+<nesting-subsector name="wind"> <subsector name="wind_offshore_fixed_peak">
+                    <interpolation-rule apply-to="share-weight" from-year="2050" to-year="2100">
+                        <interpolation-function name="fixed"/>
+                    </interpolation-rule>
+                    <share-weight year="2025">4.24734</share-weight>
+                    <share-weight year="2030">4.24734</share-weight>
+                    <share-weight year="2035">4.24734</share-weight>
+                    <share-weight year="2040">4.24734</share-weight>
+                    <share-weight year="2045">4.24734</share-weight>
+                    <share-weight year="2050">4.24734</share-weight>
+</subsector></nesting-subsector>
+            </supplysector>
+            <supplysector name="subpeak generation">
+<nesting-subsector name="wind"> <subsector name="wind_offshore_fixed_subpeak">
+                    <interpolation-rule apply-to="share-weight" from-year="2050" to-year="2100">
+                        <interpolation-function name="fixed"/>
+                    </interpolation-rule>
+                    <share-weight year="2025">4.24734</share-weight>
+                    <share-weight year="2030">4.24734</share-weight>
+                    <share-weight year="2035">4.24734</share-weight>
+                    <share-weight year="2040">4.24734</share-weight>
+                    <share-weight year="2045">4.24734</share-weight>
+                    <share-weight year="2050">4.24734</share-weight>
+</subsector></nesting-subsector>
+            </supplysector>
+        </region>
+        <region name="Germany">
+            <supplysector name="base load generation">
+<nesting-subsector name="wind"> <subsector name="wind_offshore_fixed_base">
+                    <interpolation-rule apply-to="share-weight" from-year="2050" to-year="2100">
+                        <interpolation-function name="fixed"/>
+                    </interpolation-rule>
+                    <share-weight year="2025">1.01532</share-weight>
+                    <share-weight year="2030">1.01532</share-weight>
+                    <share-weight year="2035">1.01532</share-weight>
+                    <share-weight year="2040">1.01532</share-weight>
+                    <share-weight year="2045">1.01532</share-weight>
+                    <share-weight year="2050">1.01532</share-weight>
+</subsector></nesting-subsector>
+            </supplysector>
+            <supplysector name="intermediate generation">
+<nesting-subsector name="wind"> <subsector name="wind_offshore_fixed_int">
+                    <interpolation-rule apply-to="share-weight" from-year="2050" to-year="2100">
+                        <interpolation-function name="fixed"/>
+                    </interpolation-rule>
+                    <share-weight year="2025">1.01532</share-weight>
+                    <share-weight year="2030">1.01532</share-weight>
+                    <share-weight year="2035">1.01532</share-weight>
+                    <share-weight year="2040">1.01532</share-weight>
+                    <share-weight year="2045">1.01532</share-weight>
+                    <share-weight year="2050">1.01532</share-weight>
+</subsector></nesting-subsector>
+            </supplysector>
+            <supplysector name="peak generation">
+<nesting-subsector name="wind"> <subsector name="wind_offshore_fixed_peak">
+                    <interpolation-rule apply-to="share-weight" from-year="2050" to-year="2100">
+                        <interpolation-function name="fixed"/>
+                    </interpolation-rule>
+                    <share-weight year="2025">1.01532</share-weight>
+                    <share-weight year="2030">1.01532</share-weight>
+                    <share-weight year="2035">1.01532</share-weight>
+                    <share-weight year="2040">1.01532</share-weight>
+                    <share-weight year="2045">1.01532</share-weight>
+                    <share-weight year="2050">1.01532</share-weight>
+</subsector></nesting-subsector>
+            </supplysector>
+            <supplysector name="subpeak generation">
+<nesting-subsector name="wind"> <subsector name="wind_offshore_fixed_subpeak">
+                    <interpolation-rule apply-to="share-weight" from-year="2050" to-year="2100">
+                        <interpolation-function name="fixed"/>
+                    </interpolation-rule>
+                    <share-weight year="2025">1.01532</share-weight>
+                    <share-weight year="2030">1.01532</share-weight>
+                    <share-weight year="2035">1.01532</share-weight>
+                    <share-weight year="2040">1.01532</share-weight>
+                    <share-weight year="2045">1.01532</share-weight>
+                    <share-weight year="2050">1.01532</share-weight>
+</subsector></nesting-subsector>
+            </supplysector>
+        </region>
+        <region name="Netherlands">
+            <supplysector name="base load generation">
+<nesting-subsector name="wind"> <subsector name="wind_offshore_fixed_base">
+                    <interpolation-rule apply-to="share-weight" from-year="2050" to-year="2100">
+                        <interpolation-function name="fixed"/>
+                    </interpolation-rule>
+                    <share-weight year="2025">5.74836</share-weight>
+                    <share-weight year="2030">5.74836</share-weight>
+                    <share-weight year="2035">5.74836</share-weight>
+                    <share-weight year="2040">5.74836</share-weight>
+                    <share-weight year="2045">5.74836</share-weight>
+                    <share-weight year="2050">5.74836</share-weight>
+</subsector></nesting-subsector>
+            </supplysector>
+            <supplysector name="intermediate generation">
+<nesting-subsector name="wind"> <subsector name="wind_offshore_fixed_int">
+                    <interpolation-rule apply-to="share-weight" from-year="2050" to-year="2100">
+                        <interpolation-function name="fixed"/>
+                    </interpolation-rule>
+                    <share-weight year="2025">5.74836</share-weight>
+                    <share-weight year="2030">5.74836</share-weight>
+                    <share-weight year="2035">5.74836</share-weight>
+                    <share-weight year="2040">5.74836</share-weight>
+                    <share-weight year="2045">5.74836</share-weight>
+                    <share-weight year="2050">5.74836</share-weight>
+</subsector></nesting-subsector>
+            </supplysector>
+            <supplysector name="peak generation">
+<nesting-subsector name="wind"> <subsector name="wind_offshore_fixed_peak">
+                    <interpolation-rule apply-to="share-weight" from-year="2050" to-year="2100">
+                        <interpolation-function name="fixed"/>
+                    </interpolation-rule>
+                    <share-weight year="2025">5.74836</share-weight>
+                    <share-weight year="2030">5.74836</share-weight>
+                    <share-weight year="2035">5.74836</share-weight>
+                    <share-weight year="2040">5.74836</share-weight>
+                    <share-weight year="2045">5.74836</share-weight>
+                    <share-weight year="2050">5.74836</share-weight>
+</subsector></nesting-subsector>
+            </supplysector>
+            <supplysector name="subpeak generation">
+<nesting-subsector name="wind"> <subsector name="wind_offshore_fixed_subpeak">
+                    <interpolation-rule apply-to="share-weight" from-year="2050" to-year="2100">
+                        <interpolation-function name="fixed"/>
+                    </interpolation-rule>
+                    <share-weight year="2025">5.74836</share-weight>
+                    <share-weight year="2030">5.74836</share-weight>
+                    <share-weight year="2035">5.74836</share-weight>
+                    <share-weight year="2040">5.74836</share-weight>
+                    <share-weight year="2045">5.74836</share-weight>
+                    <share-weight year="2050">5.74836</share-weight>
+</subsector></nesting-subsector>
+            </supplysector>
+        </region>
+    </world>
+</scenario>
