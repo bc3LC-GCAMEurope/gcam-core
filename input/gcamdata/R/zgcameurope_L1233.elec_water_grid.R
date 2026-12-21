@@ -20,6 +20,7 @@ module_gcameurope_L1233.elec_water_grid <- function(command, ...) {
                      FILE = "common/GCAM_region_names",
                      "L223.elec_tech_water_map_EUR",
                      "L223.OffshoreWindCalShare_EUR",
+                     "L223.StubTechCost_offshore_wind_EUR",
                      FILE = "gcam-europe/A23.elecS_naming",
                      "L1233.out_EJ_R_elec_F_tech_Yh_cool_EUR",
                      "L1233.out_EJ_R_elec_F_tech_Yh_cool",
@@ -57,6 +58,31 @@ module_gcameurope_L1233.elec_water_grid <- function(command, ...) {
     # to ensure switzerland, etc added to grids
     L1233.out_EJ_R_elec_F_tech_Yh_cool_EUR <- replace_with_eurostat(L1233.out_EJ_R_elec_F_tech_Yh_cool, L1233.out_EJ_R_elec_F_tech_Yh_cool_EUR) %>%
       filter_regions_europe(regions_to_keep_name = grid_regions$region, region_ID_mapping = GCAM_region_names)
+
+    # Landlocked countries have no seawater cooling. The Eurostat countries are already corrected in
+    # zgcameurope_L1233.Elec_water, but the core data (Switzerland) use the cooling shares of Western Europe.
+    # Seawater is removed and its output is moved to the other cooling systems of the same technology, so the
+    # output by technology does not change. As in zgcameurope_L1233.Elec_water, the countries with access to the
+    # sea are the ones with offshore wind.
+    seawater_IDs <- GCAM_region_names %>%
+      filter(region %in% unique(L223.StubTechCost_offshore_wind_EUR$region)) %>%
+      pull(GCAM_region_ID)
+
+    L1233.out_EJ_R_elec_F_tech_Yh_cool_EUR <- L1233.out_EJ_R_elec_F_tech_Yh_cool_EUR %>%
+      mutate(no_access = water_type == "seawater" & !GCAM_region_ID %in% seawater_IDs) %>%
+      group_by(GCAM_region_ID, sector, fuel, technology, year) %>%
+      mutate(total = sum(value, na.rm = TRUE),
+             remaining = sum(value[!no_access], na.rm = TRUE),
+             has_no_access = any(no_access)) %>%
+      ungroup()
+
+    assert_that(!any(L1233.out_EJ_R_elec_F_tech_Yh_cool_EUR$remaining == 0 & L1233.out_EJ_R_elec_F_tech_Yh_cool_EUR$total > 0),
+                msg = "L1233.elec_water_grid: technology with seawater cooling only in a landlocked country")
+
+    L1233.out_EJ_R_elec_F_tech_Yh_cool_EUR <- L1233.out_EJ_R_elec_F_tech_Yh_cool_EUR %>%
+      filter(!no_access) %>%
+      mutate(value = if_else(has_no_access & remaining > 0, value * total / remaining, value)) %>%
+      select(-no_access, -total, -remaining, -has_no_access)
 
     # split the wind output of the base years between onshore and offshore wind (Eurostat shares), the same way as
     # in the calibrated outputs of zgcameurope_L223.electricity (the offshore wind has no cooling system)
