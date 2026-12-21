@@ -51,9 +51,11 @@
 #include "functions/include/iinput.h"
 #include "functions/include/building_node_input.h"
 #include "functions/include/building_service_input.h"
+#include "functions/include/thermal_building_service_input.h"
 #include "functions/include/satiation_demand_function.h"
 #include "functions/include/function_utils.h"
 #include "sectors/include/sector_utils.h"
+#include "util/logger/include/ilogger.h"
 
 using namespace std;
 
@@ -81,12 +83,14 @@ double BuildingServiceFunction::calcDemand( InputSet& input, double consumption,
     double totalDemand = 0;
 
     for( InputSet::iterator inputIter = input.begin(); inputIter != input.end(); ++inputIter ) {
-        double demand;
+        double demand = 0;
         // Guard against zero floorspace which happens for 1975 since no data was read in for
         // that period.
         if( floorSpace != 0 ) {
             // calculations for energy service
-            BuildingServiceInput* buildingServiceInput = static_cast<BuildingServiceInput*>( *inputIter );
+            // BuildingServiceInput and ThermalBuildingServiceInput are independent classes (both derive from
+            // INestedInput), so the calculation is generic and it is called below with the actual type of the input.
+            auto calcInputDemand = [&]( auto* buildingServiceInput ) {
 
             double thermalLoad = buildingServiceInput->calcThermalLoad( buildingParentInput, internalGainsPerSqMeter, period );
             double basePrice = buildingServiceInput->getServPriceBase();
@@ -139,12 +143,26 @@ double BuildingServiceFunction::calcDemand( InputSet& input, double consumption,
                     buildingServiceInput->setServiceDensity(adjustedServiceDensity, period);
 
 
-                    demand = floorSpace * adjustedServiceDensity;            
+                    demand = floorSpace * adjustedServiceDensity;
 
 
 
             }
+            };
 
+            if( ThermalBuildingServiceInput* thermalInput = dynamic_cast<ThermalBuildingServiceInput*>( *inputIter ) ) {
+                calcInputDemand( thermalInput );
+            }
+            else if( BuildingServiceInput* serviceInput = dynamic_cast<BuildingServiceInput*>( *inputIter ) ) {
+                calcInputDemand( serviceInput );
+            }
+            else {
+                ILogger& mainLog = ILogger::getLogger( "main_log" );
+                mainLog.setLevel( ILogger::SEVERE );
+                mainLog << "Unexpected input type " << (*inputIter)->getXMLReportingName()
+                        << " in BuildingServiceFunction for " << sectorName << " in " << aRegionName << endl;
+                abort();
+            }
 
         }
 
@@ -177,7 +195,8 @@ double BuildingServiceFunction::calcLevelizedCost( const InputSet& aInputs, cons
  * \param aPeriod The model period.
  * \return Service density.
  */
-double BuildingServiceFunction::calcServiceDensity( BuildingServiceInput* aBuildingServiceInput,
+template<class ServiceInputType>
+double BuildingServiceFunction::calcServiceDensity( ServiceInputType* aBuildingServiceInput,
                                                     const double aIncome,
                                                     const double aBasePrice,
                                                     const gcamstr& aRegionName,
@@ -201,7 +220,8 @@ double BuildingServiceFunction::calcServiceDensity( BuildingServiceInput* aBuild
 
 }
 
-double BuildingServiceFunction::calcServiceDensCoal(BuildingServiceInput* aBuildingServiceInput,
+template<class ServiceInputType>
+double BuildingServiceFunction::calcServiceDensCoal(ServiceInputType* aBuildingServiceInput,
                                                         const double aIncome,
                                                         const double aBasePrice,
                                                         const gcamstr& aRegionName,
@@ -244,7 +264,8 @@ double BuildingServiceFunction::calcServiceDensCoal(BuildingServiceInput* aBuild
 
 }
 
-double BuildingServiceFunction::calcServiceDensTradBio(BuildingServiceInput* aBuildingServiceInput,
+template<class ServiceInputType>
+double BuildingServiceFunction::calcServiceDensTradBio(ServiceInputType* aBuildingServiceInput,
                                                           const double aIncome,
                                                           const double aBasePrice,
                                                           const gcamstr& aRegionName,
