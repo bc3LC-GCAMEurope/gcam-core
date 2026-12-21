@@ -842,6 +842,7 @@ water.DEFAULT_BASEYEAR_WATER_PRICE        <- 0.001
 water.GRADE_HIST_UPPER_BOUND              <- 0.0062  # This value is derived from the Superwell cost bins, and indicates the upper bound production cost of nonrenewable groundwater during the historical period
 water.IRR_PRICE_SUBSIDY_MULT              <- 0.05  # Multiplier for irrigation water price (OECD 2009 Managing Water for All; aiming for 1% of muni water price)
 water.DRY_COOLING_EFF_ADJ 				        <- 0.95  # Dry cooling efficiency adjustment (Unitless)
+water.ISO_NO_SEAWATER_COOLING             <- "che" # Landlocked countries that use the core cooling shares of a GCAM 3.0 region with seawater cooling
 water.IRRIGATION                          <- "Irrigation"
 water.MANUFACTURING                       <- "Manufacturing"
 water.MUNICIPAL                           <- "Municipal"
