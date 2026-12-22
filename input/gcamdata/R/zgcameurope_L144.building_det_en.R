@@ -860,6 +860,21 @@ module_gcameurope_L144.building_det_en <- function(command, ...) {
       # UNITS: from GWH to TJ (GWh = TJ × 0.27778; TJ = GWh * 3.6)
       mutate(tech_ambient_heat = tech_ambient_heat * 3.6)
 
+    # Carry the last observed value forward to MODEL_FINAL_BASE_YEAR where a series stops earlier (UK: the technology
+    # data end in 2019, Turkey in 2018), as done for the service data below. Without it the extrapolation below projects
+    # the missing years from the FIRST observation (UK 2004 = 0), so UK 2021 had no technology data and took the mean
+    # technology mix of its climate group instead of its own
+    L144.ambient_heat_tech_carry <- L144.ambient_heat_tech %>%
+      filter(!is.na(tech_ambient_heat)) %>%
+      group_by(GCAM_region_ID, subsector, technology, climate_group) %>%
+      filter(year == max(year), year < MODEL_FINAL_BASE_YEAR) %>%
+      ungroup() %>%
+      mutate(n_add = MODEL_FINAL_BASE_YEAR - year) %>%
+      tidyr::uncount(n_add, .id = "k") %>%
+      mutate(year = year + k) %>%
+      select(-k)
+
+    L144.ambient_heat_tech <- bind_rows(L144.ambient_heat_tech, L144.ambient_heat_tech_carry)
 
     L144.ambient_heat_tech_extr <- L144.ambient_heat_tech %>%
       # extrapolate backwards at the mean annual growth rate (some regions start reporting ambient heat in > MODEL_BASE_YEARS)
@@ -965,7 +980,7 @@ module_gcameurope_L144.building_det_en <- function(command, ...) {
       filter(service %in% c("comm heating EUR", "resid heating modern EUR", "resid hot water modern EUR"))
 
     # Carry the last observed value forward to MODEL_FINAL_BASE_YEAR where a series stops earlier
-    # (UK: Eurostat ends in 2019), as done for the technology data above.
+    # (UK: Eurostat ends in 2019), as done for the technology data above (L144.ambient_heat_tech_carry).
     # This must run BEFORE the extrapolation below, which projects missing years forward from the FIRST observation.
     EUR_hhAmbientHeat_R_Y_S_carry <- EUR_hhAmbientHeat_R_Y_S %>%
       filter(!is.na(service_ambient_heat)) %>%
