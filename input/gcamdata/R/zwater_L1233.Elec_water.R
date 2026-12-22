@@ -12,7 +12,7 @@
 #' original data system was \code{L1233.Elec_water.R} (water level1).
 #' @details Categorizes electricity generating technologies by cooling water type, and computes water withdrawals and consumption.
 #' @importFrom assertthat assert_that
-#' @importFrom dplyr arrange bind_rows filter if_else group_by left_join mutate right_join select semi_join summarise last
+#' @importFrom dplyr arrange filter if_else group_by left_join mutate right_join select semi_join summarise last
 #' @importFrom tidyr complete fill nesting replace_na
 #' @author SWDT May 2017
 module_water_L1233.Elec_water <- function(command, ...) {
@@ -200,29 +200,6 @@ module_water_L1233.Elec_water <- function(command, ...) {
       fill(share, .direction = "up") %>% ungroup() %>%
       replace_na(list(share = -1)) ->
       L1233.shares_R_elec_F_tech_Yh_cool
-
-    # Landlocked countries have no seawater cooling, but the shares of their GCAM 3.0 region may include it (Switzerland
-    # uses the shares of Western Europe). Remove seawater and rescale the other cooling systems of the same technology.
-    # It is done in the shares so that generation, fuel inputs, water withdrawals and water consumption are consistent.
-    # The other European countries are corrected in zgcameurope_L1233.Elec_water.
-    no_seawater_IDs <- unique(iso_GCAM_regID$GCAM_region_ID[iso_GCAM_regID$iso %in% water.ISO_NO_SEAWATER_COOLING])
-
-    L1233.shares_no_seawater <- L1233.shares_R_elec_F_tech_Yh_cool %>%
-      filter(GCAM_region_ID %in% no_seawater_IDs) %>%
-      group_by(GCAM_region_ID, sector, fuel, technology, year) %>%
-      # shares of -1 are technologies without output
-      mutate(seawater_share = sum(share[water_type == "seawater" & share > 0])) %>%
-      ungroup() %>%
-      filter(water_type != "seawater")
-
-    assert_that(all(L1233.shares_no_seawater$seawater_share < 1),
-                msg = "L1233.Elec_water: technology with seawater cooling only in a landlocked country")
-
-    L1233.shares_R_elec_F_tech_Yh_cool <- L1233.shares_R_elec_F_tech_Yh_cool %>%
-      filter(!GCAM_region_ID %in% no_seawater_IDs) %>%
-      bind_rows(L1233.shares_no_seawater %>%
-                  mutate(share = if_else(share > 0, share / (1 - seawater_share), share)) %>%
-                  select(-seawater_share))
 
     ## STEP 5: MULTIPLY SHARES BY TECHNOLOGY-LEVEL OUTPUT TO COMPUTE NEW CALIBRATION DATASET
     L1233.shares_R_elec_F_tech_Yh_cool %>%
