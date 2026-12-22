@@ -862,10 +862,12 @@ module_gcameurope_L144.building_det_en <- function(command, ...) {
 
 
     L144.ambient_heat_tech_extr <- L144.ambient_heat_tech %>%
-      # linearly extrapolate backwards (some regions start reporting ambient heat in > MODEL_BASE_YEARS)
-      # 1. compute ambient heat growth rate
+      # extrapolate backwards at the mean annual growth rate (some regions start reporting ambient heat in > MODEL_BASE_YEARS)
+      # 1. compute ambient heat growth rate x_t / x_{t-1} - 1; NA where it cannot be computed (first year, zeros)
       group_by(GCAM_region_ID, subsector, technology, climate_group) %>%
-      mutate(rate = if_else(tech_ambient_heat == 0 | is.na(lag(tech_ambient_heat)), 0, (tech_ambient_heat - lag(tech_ambient_heat)) / tech_ambient_heat)) %>%
+      arrange(year, .by_group = TRUE) %>%
+      mutate(rate = if_else(is.na(lag(tech_ambient_heat)) | lag(tech_ambient_heat) == 0 | tech_ambient_heat == 0,
+                            NA_real_, tech_ambient_heat / lag(tech_ambient_heat) - 1)) %>%
       mutate(growth_rate = mean(rate, na.rm = T)) %>%
       mutate(growth_rate = if_else(is.na(growth_rate), 0, growth_rate)) %>%
       ungroup() %>%
@@ -897,12 +899,22 @@ module_gcameurope_L144.building_det_en <- function(command, ...) {
 
 
     # Compute ctry specific ambient heat given by Eurostat - not considering 'solar thermal'
+    # Last year of the UK commercial ambient heat series before the 2015 reporting break (see below)
+    UK_COMM_AMBIENT_HEAT_LAST_YEAR <- 2014
     EUR_hhAmbientHeat_R_Y_S <- bind_rows(
       # commercial (total) (and total residential, not accounted)
       nrg_bal_c %>%
         # reshape
         tidyr::pivot_longer(cols = matches("^[0-9]+$"), names_to = 'year', values_to = 'value_eurostat') %>%
-        mutate(year = as.double(year)),
+        mutate(year = as.double(year)) %>%
+        # UK commercial ambient heat jumps from 2.7 PJ in 2014 to 39 PJ in 2015 with no documented cause, and the UK is
+        # not in JRC-IDEES. With 39 PJ the heat pump electricity is about ten times the electricity assigned to commercial
+        # heating. Treated as a reporting break: the 2014 value is kept from 2015 on.
+        group_by(nrg_bal, siec, geo) %>%
+        mutate(value_eurostat = if_else(geo == "UK" & nrg_bal == "FC_OTH_CP_E" & siec == "RA600" &
+                                          year > UK_COMM_AMBIENT_HEAT_LAST_YEAR & !is.na(value_eurostat),
+                                        value_eurostat[year == UK_COMM_AMBIENT_HEAT_LAST_YEAR][1], value_eurostat)) %>%
+        ungroup(),
       # residential by supplysector
       estat_nrg_d_hhq_filtered_en %>%
         filter(freq == 'A') %>% # Annual frequency
@@ -972,15 +984,17 @@ module_gcameurope_L144.building_det_en <- function(command, ...) {
 
     EUR_hhAmbientHeat_R_Y_S <- bind_rows(EUR_hhAmbientHeat_R_Y_S, EUR_hhAmbientHeat_R_Y_S_carry)
 
-    # linearly extrapolate backwards (some regions start reporting ambient heat in > MODEL_BASE_YEARS)
+    # extrapolate backwards at the mean annual growth rate (some regions start reporting ambient heat in > MODEL_BASE_YEARS)
     EUR_hhAmbientHeat_R_Y_S_extr <- EUR_hhAmbientHeat_R_Y_S %>%
       # add climate_group
       left_join_strict(iso_to_climate_group, by = 'GCAM_region_ID')  %>%
       # remove the "middle" regions
       mutate(across(where(is.character), ~ stringr::str_remove_all(., "middle "))) %>%
-      # 1. compute ambient heat growth rate
+      # 1. compute ambient heat growth rate x_t / x_{t-1} - 1; NA where it cannot be computed (first year, zeros)
       group_by(GCAM_region_ID, service) %>%
-      mutate(rate = if_else(service_ambient_heat == 0, 0, (service_ambient_heat - lag(service_ambient_heat)) / service_ambient_heat)) %>%
+      arrange(year, .by_group = TRUE) %>%
+      mutate(rate = if_else(is.na(lag(service_ambient_heat)) | lag(service_ambient_heat) == 0 | service_ambient_heat == 0,
+                            NA_real_, service_ambient_heat / lag(service_ambient_heat) - 1)) %>%
       mutate(growth_rate = mean(rate, na.rm = T)) %>%
       mutate(growth_rate = if_else(is.na(growth_rate), 0, growth_rate)) %>%
       # 2. complete dataset
@@ -1012,6 +1026,45 @@ module_gcameurope_L144.building_det_en <- function(command, ...) {
       filter(year <= MODEL_FINAL_BASE_YEAR) %>%
       # clean
       select(GCAM_region_ID, unit, service, fuel, year, service_ambient_heat, climate_group, geo)
+
+    # Some countries start to report a service after MODEL_FINAL_BASE_YEAR (e.g. Estonia in 2024). With one observation
+    # there is no growth rate, so the extrapolation above gives the value of that later year to all the base years.
+    # Where the technology dataset has data for the final base year, its total is used as the trend instead. The years
+    # before the technology dataset starts keep the extrapolated trend, with the correction of the first year available.
+    ambient_heat_tech_total <- L144.ambient_heat_tech %>%
+      group_by(GCAM_region_ID, year) %>%
+      summarise(total_tech = sum(tech_ambient_heat)) %>%
+      ungroup()
+
+    ambient_heat_late_services <- EUR_hhAmbientHeat_R_Y_S %>%
+      filter(!is.na(service_ambient_heat)) %>%
+      group_by(GCAM_region_ID, service) %>%
+      filter(year == min(year), year > MODEL_FINAL_BASE_YEAR) %>%
+      ungroup() %>%
+      select(GCAM_region_ID, service, first_year = year, first_value = service_ambient_heat) %>%
+      # inner_join: only the countries with technology data in the first year reported and in the final base year
+      inner_join(ambient_heat_tech_total %>% filter(total_tech > 0) %>% rename(total_tech_first = total_tech),
+                 by = c('GCAM_region_ID', 'first_year' = 'year')) %>%
+      semi_join(ambient_heat_tech_total %>% filter(year == MODEL_FINAL_BASE_YEAR, total_tech > 0),
+                by = 'GCAM_region_ID')
+
+    EUR_hhAmbientHeat_R_Y_S_late <- EUR_hhAmbientHeat_R_Y_S_extr %>%
+      inner_join(ambient_heat_late_services, by = c('GCAM_region_ID', 'service')) %>%
+      # NAs in the years without technology data, filled below
+      left_join(ambient_heat_tech_total, by = c('GCAM_region_ID', 'year')) %>%
+      mutate(correction = first_value * total_tech / total_tech_first / service_ambient_heat) %>%
+      group_by(GCAM_region_ID, service) %>%
+      arrange(year, .by_group = TRUE) %>%
+      tidyr::fill(correction, .direction = "up") %>%
+      ungroup() %>%
+      mutate(service_ambient_heat = service_ambient_heat * correction) %>%
+      select(GCAM_region_ID, unit, service, fuel, year, service_ambient_heat, climate_group, geo)
+
+    stopifnot(!any(is.na(EUR_hhAmbientHeat_R_Y_S_late$service_ambient_heat)))
+
+    EUR_hhAmbientHeat_R_Y_S_extr <- EUR_hhAmbientHeat_R_Y_S_extr %>%
+      anti_join(EUR_hhAmbientHeat_R_Y_S_late, by = c('GCAM_region_ID', 'service', 'year')) %>%
+      bind_rows(EUR_hhAmbientHeat_R_Y_S_late)
 
     # manually add missing regions (data present in the tech csv but not in the service csv)
     # consider the mean by climate_group
@@ -1215,7 +1268,7 @@ module_gcameurope_L144.building_det_en <- function(command, ...) {
       mutate(air_air_geo_water_sum = if_else(grepl('air-air|geo-water', technology),
                                              sum(tech_ambient_heat[grepl('air-air|geo-water', technology)]),
                                              NA_real_)) %>%
-      mutate(air_air_geo_water_share = tech_ambient_heat / air_air_geo_water_sum, na.rm = T) %>%
+      mutate(air_air_geo_water_share = tech_ambient_heat / air_air_geo_water_sum) %>%
       # compute 10% more of air-water technology (to avoid share = 0)
       mutate(adj_value2 = if_else(grepl('air-water', technology), adj_value + 0.1 * adj_value, adj_value)) %>%
       # adjust the air-air & geo-water tech values
@@ -1229,8 +1282,10 @@ module_gcameurope_L144.building_det_en <- function(command, ...) {
       ungroup() %>%
       select(GCAM_region_ID, year, subsector, technology, climate_group, tech_ambient_heat = adj_value,
              adj_value = adj_value3, service, service_ambient_heat, needs_adj) %>%
+      # air-water keeps 10% of the deficit (positive by construction). Air-air and geo-water go negative when they are
+      # smaller than 1.1 times the deficit: they are floored at 0 (abs() would turn the excess into a positive value)
       mutate(tech_ambient_heat = abs(tech_ambient_heat),
-             adj_value = abs(adj_value)) %>%
+             adj_value = pmax(adj_value, 0)) %>%
       as_tibble()
 
     # Unify datasets
@@ -1271,11 +1326,32 @@ module_gcameurope_L144.building_det_en <- function(command, ...) {
                                  distinct(), by = 'GCAM_region_ID') %>%
       # apply shares
       mutate(service_ambient_heat = service_ambient_heat * share) %>%
-      # compute efficiency: en_used = service_ambient_heat / efficiency  and  convert from TJ to EJ/yr
+      # The Eurostat ambient heat is the heat captured by the heat pump, not the heat delivered (Decision 2013/114/EU).
+      # With electricity E and heat delivered E * COP, the heat captured is E * (COP - 1). The electricity used is
+      # therefore the ambient heat divided by (COP - 1). Convert from TJ to EJ/yr
       left_join_strict(A44.cost_efficiency_EUR, by = c('service' = 'supplysector', 'subsector', 'technology'), relationship = "many-to-many") %>%
-      mutate(en = (service_ambient_heat / efficiency) * 1e-6) %>%
+      # use the COP written to the model (L144.end_use_eff_EUR): base COP multiplied by the index by region and year
+      left_join_error_no_match(L144.end_use_eff_EUR_Index %>%
+                                 select(GCAM_region_ID, supplysector, subsector, technology, year, eff_index = value),
+                               by = c('GCAM_region_ID', 'service' = 'supplysector', 'subsector', 'technology', 'year')) %>%
+      mutate(efficiency = efficiency * eff_index) %>%
+      { stopifnot(all(.$efficiency > 1)); . } %>%
+      mutate(en = (service_ambient_heat / (efficiency - 1)) * 1e-6) %>%
       select(service, subsector, technology, value = en, GCAM_region_ID, year) %>%
       distinct()
+
+    # No heat pumps where the sector has no electricity in that year (e.g. Malta 1975, where the ambient heat is
+    # back-extrapolated but the energy balance has no residential electricity): there is nothing to take them from
+    sector_elec <- L144.in_EJ_R_bld_serv_F_Yh_EUR_pre %>%
+      filter(fuel == 'electricity') %>%
+      group_by(GCAM_region_ID, sector, year) %>%
+      summarise(sector_elec = sum(value)) %>%
+      ungroup()
+    L144.en_used <- L144.en_used %>%
+      mutate(sector = if_else(grepl('resid', service), 'bld_resid', 'bld_comm')) %>%
+      left_join(sector_elec, by = c('GCAM_region_ID', 'sector', 'year')) %>%
+      mutate(value = if_else(is.na(sector_elec) | sector_elec <= 0, 0, value)) %>%
+      select(-sector, -sector_elec)
 
 
     #### L144.in_EJ_R_bld_serv_F_Yh_EUR
@@ -1290,7 +1366,8 @@ module_gcameurope_L144.building_det_en <- function(command, ...) {
                 by = c('GCAM_region_ID','year','service')) %>%
       mutate(value.y = if_else(is.na(value.y), 0, value.y)) %>%
       mutate(value = value.x - value.y) %>%
-      # if heat pumps energy is > than consumed heat, we reduce the remaining energy from cooking/other
+      # if heat pumps energy is > than consumed heat, we reduce the remaining energy from other uses: cooking first, as JRC-IDEES does,
+      # then appliances and others. In commercial: others, then cooling
       mutate(adj_value = if_else(value < 0 & value.y != 0, value, 0),
              value = if_else(value < 0 & value.x >= 0, 0, value)) %>%
       # adjust the adj_value value to all services by group
@@ -1335,12 +1412,25 @@ module_gcameurope_L144.building_det_en <- function(command, ...) {
       mutate(adj_value = min(adj_value)) %>%
       ungroup() %>%
       mutate(value = if_else(service == 'resid others modern EUR', value + adj_value, value)) %>%
+      # residential: floor others and take what remains from residential heating (heat pumps), as the technology table below does
+      mutate(adj_value = if_else(service == 'resid others modern EUR' & value < 0, value - 1e-4,
+                                 if_else(sector == 'bld_comm', adj_value, 0))) %>%
+      mutate(value = if_else(service == 'resid others modern EUR' & value < 0, 1e-4, value)) %>%
+      group_by(GCAM_region_ID, sector, fuel, year) %>%
+      mutate(adj_value = min(adj_value)) %>%
+      ungroup() %>%
+      # commercial: floor cooling and take what remains from commercial heating, as the technology table below does
+      mutate(value = if_else(service == 'comm cooling EUR' & value < 0, 1e-4, value)) %>%
       # aggregate if necessary
       group_by(GCAM_region_ID, sector, fuel, service, year) %>%
-      summarise(value = sum(value)) %>%
+      summarise(value = sum(value), adj_value = min(adj_value)) %>%
       ungroup() %>%
+      mutate(value = if_else(service %in% c('comm heating EUR', 'resid heating modern EUR'), value + adj_value, value)) %>%
+      select(-adj_value) %>%
       # select historical years
       filter(year <= MODEL_FINAL_BASE_YEAR) # This is a final output table.
+
+    stopifnot(all(L144.in_EJ_R_bld_serv_F_Yh_EUR$value >= 0))
 
     # confirm that energy totals are the same as L142.in_EJ_R_bld_F_Yh_EUR
     L144.in_EJ_check <- L144.in_EJ_R_bld_serv_F_Yh_EUR %>%
@@ -1372,7 +1462,8 @@ module_gcameurope_L144.building_det_en <- function(command, ...) {
                 by = c('GCAM_region_ID','year','service')) %>%
       mutate(value.y = if_else(is.na(value.y), 0, value.y)) %>%
       mutate(value = value.x - value.y) %>%
-      # if heat pumps energy is > than consumed heat, we reduce the remaining energy from cooking/other
+      # if heat pumps energy is > than consumed heat, we reduce the remaining energy from other uses: cooking first, as JRC-IDEES does,
+      # then appliances and others. In commercial: others, then cooling
       mutate(adj_value = if_else(value < 0 & value.y != 0, value, 0),
              value = if_else(value < 0 & value.x >= 0, 0, value)) %>%
       # adjust the adj_value value to all services by group
@@ -1422,8 +1513,10 @@ module_gcameurope_L144.building_det_en <- function(command, ...) {
       mutate(adj_value = min(adj_value)) %>%
       ungroup() %>%
       mutate(value = if_else(service == 'resid others modern EUR', value + adj_value, value)) %>%
-
-
+      # residential: floor others; what remains is taken from the residential heating heat pumps below
+      mutate(adj_value = if_else(service == 'resid others modern EUR' & value < 0, value - 1e-4,
+                                 if_else(sector == 'bld_comm', adj_value, 0))) %>%
+      mutate(value = if_else(service == 'resid others modern EUR' & value < 0, 1e-4, value)) %>%
       mutate(value = if_else(service == 'comm cooling EUR' & value < 0, 1e-4, value)) %>%
       group_by(GCAM_region_ID, sector, fuel, year) %>%
       mutate(adj_value = min(adj_value)) %>%
@@ -1431,14 +1524,17 @@ module_gcameurope_L144.building_det_en <- function(command, ...) {
       # join with shares, only for heatpump technologies, so "normal" left join
       left_join(L144.ambient_heat_tech_shares_adj,
                 by = c('GCAM_region_ID','year','subsector','technology')) %>%
-      mutate(adj_value = adj_value * share, na.rm = T) %>%
-      mutate(value = if_else(service == 'comm heating EUR' & !is.na(adj_value), value + adj_value, value)) %>%
+      mutate(adj_value = adj_value * share) %>%
+      # the heating heat pump shares sum to 1 (the hot water heat pump has its own share of 1, so it is excluded)
+      mutate(value = if_else(service %in% c('comm heating EUR', 'resid heating modern EUR') & !is.na(adj_value), value + adj_value, value)) %>%
       # aggregate if necessary
       group_by(GCAM_region_ID, sector, fuel, service, subsector, technology, year) %>%
       summarise(value = sum(value)) %>%
       ungroup() %>%
       # select historical years
       filter(year <= MODEL_FINAL_BASE_YEAR) # This is a final output table.
+
+    stopifnot(all(L144.in_EJ_R_bld_serv_tech_F_Yh_EUR$value >= 0))
 
 
     # confirm that energy totals are the same as L142.in_EJ_R_bld_F_Yh_EUR

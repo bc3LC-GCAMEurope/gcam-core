@@ -39,6 +39,7 @@ Slovenia,comm heating EUR,water heat pump,share-weight,final-calibration-year,20
 Spain,comm heating EUR,water heat pump,share-weight,final-calibration-year,2030,,linear
 Sweden,comm heating EUR,water heat pump,share-weight,final-calibration-year,2030,0.01475165,linear
 Turkey,comm heating EUR,water heat pump,share-weight,final-calibration-year,2030,0.5,linear
+Ukraine,comm heating EUR,water heat pump,share-weight,final-calibration-year,2030,0.5,linear
 Albania,resid heating modern EUR,water heat pump,share-weight,final-calibration-year,2030,,linear
 Austria,resid heating modern EUR,water heat pump,share-weight,final-calibration-year,2030,,linear
 Belgium,resid heating modern EUR,water heat pump,share-weight,final-calibration-year,2030,,linear
@@ -74,6 +75,7 @@ Slovenia,resid heating modern EUR,water heat pump,share-weight,final-calibration
 Spain,resid heating modern EUR,water heat pump,share-weight,final-calibration-year,2030,,linear
 Sweden,resid heating modern EUR,water heat pump,share-weight,final-calibration-year,2030,,linear
 Turkey,resid heating modern EUR,water heat pump,share-weight,final-calibration-year,2030,,linear
+Ukraine,resid heating modern EUR,water heat pump,share-weight,final-calibration-year,2030,0.0750095,linear
 Albania,resid hot water modern EUR,water heat pump,share-weight,final-calibration-year,2030,,linear
 Austria,resid hot water modern EUR,water heat pump,share-weight,final-calibration-year,2030,,linear
 Belgium,resid hot water modern EUR,water heat pump,share-weight,final-calibration-year,2030,,linear
@@ -109,3 +111,4 @@ Slovenia,resid hot water modern EUR,water heat pump,share-weight,final-calibrati
 Spain,resid hot water modern EUR,water heat pump,share-weight,final-calibration-year,2030,,linear
 Sweden,resid hot water modern EUR,water heat pump,share-weight,final-calibration-year,2030,,linear
 Turkey,resid hot water modern EUR,water heat pump,share-weight,final-calibration-year,2030,0.5,linear
+Ukraine,resid hot water modern EUR,water heat pump,share-weight,final-calibration-year,2030,0.5,linear

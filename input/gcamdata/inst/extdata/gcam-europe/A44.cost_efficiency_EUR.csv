@@ -1,7 +1,7 @@
 # File: A44.cost_efficiency_EUR.csv
 # Title: Base costs and efficiencies of building technologies
-# Units: lifetime in years; costs in 2020euro; unitless for efficiency and rate
-# Comments: UEC = unit energy consumption. Before efficiency correction e.g. 60 units useful energy for heating devices
+# Units: lifetime in years; costs in 2005$ (L144 deflates them as 2005 USD); unitless for efficiency and rate
+# Comments: UEC = unit energy consumption. Before efficiency correction e.g. 60 units useful energy for heating devices. Rows shared with the core energy/A44.cost_efficiency.csv keep its 2005$ values. The heat pump rows added in 2025 are the core gas cost (2005$) times the JRC cost ratio of each technology to gas, so they are also 2005$ (check: a typical air-to-water heat pump for an existing house costs about 11,000 EUR2020, Danish Energy Agency, Technology Data for Heating Installations, 2020 edition)
 # Column types: cccniinnnn 
 # ----------
 supplysector,subsector,technology,installed cost,lifetime,O&M cost,efficiency,UEC,median.shutdown.point,profit.shutdown.steepness
