@@ -1693,6 +1693,14 @@ module_gcameurope_L154.transportation_UCD <- function(command, ...) {
       left_join(JRC_subset, by = key_columns) %>%
       # Ships and aviation keep the UCD intensities: the JRC values differ by orders of magnitude between countries
       mutate(intensity_JRC = if_else(grepl('^(Ship|Air)', mode), NA_real_, intensity_JRC)) %>%
+      # Luxembourg trucks also keep them: JRC divides all the fuel sold, mostly to transit traffic, by the domestic tkm
+      mutate(intensity_JRC = if_else(UCD_region == 'Luxembourg' & size.class %in% trucks_otaq, NA_real_, intensity_JRC)) %>%
+      # Freight rail: JRC load factors jump after the final base year in some countries (Belgium, Romania), so hold them
+      group_by(UCD_region, UCD_sector, mode, size.class, UCD_technology, UCD_fuel, sce) %>%
+      mutate(load_factor_JRC = if_else(UCD_sector == 'Freight' & mode == 'Rail' & year > MODEL_FINAL_BASE_YEAR,
+                                       dplyr::coalesce(load_factor_JRC[year == MODEL_FINAL_BASE_YEAR][1], load_factor_JRC),
+                                       load_factor_JRC)) %>%
+      ungroup() %>%
       group_by(UCD_region, UCD_sector, mode, size.class, year, sce) %>%
       # Technologies without JRC data keep their UCD ratio to Liquids, so that all technologies of a mode are consistent
       mutate(liq_ratio = (intensity_JRC / intensity)[UCD_technology == 'Liquids' & UCD_fuel == 'Liquids'][1],
