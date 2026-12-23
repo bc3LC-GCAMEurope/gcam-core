@@ -1732,7 +1732,7 @@ local:generate-sector-input-coefs(remove($outputNameQueue, 1), $currTree, $coefs
                 <supplyDemandQuery title="refined liquids prices by sector">
                     <axis1 name="fuel">sector</axis1>
                     <axis2 name="Year">cost</axis2>
-                    <xPath buildList="true" dataName="price" group="false" sumAll="false">*[@type='sector' and (@name='refining' or @name='refined liquids enduse' or
+                    <xPath buildList="true" dataName="price" group="false" sumAll="false">*[@type='sector' and (@name='refining' or @name='refined liquids enduse' or @name='refined liquids transport' or @name='refined liquids bunkers' or @name='refined liquids bunkers av' or @name='refined liquids feedstocks' or
                @name='refined liquids industrial')]/cost/text()</xPath>
                     <comments/>
                 </supplyDemandQuery>
@@ -1944,7 +1944,7 @@ local:generate-sector-input-coefs(remove($outputNameQueue, 1), $currTree, $coefs
                     <axis1 name="fuel">sector</axis1>
                     <axis2 name="Year">cost</axis2>
                     <xPath buildList="true" dataName="cost" group="false" sumAll="false">*[@type='sector' and (@name='gas processing' or @name='gas pipeline' or
-               @name='wholesale gas' or @name='delivered gas')]/cost/text()</xPath>
+               @name='wholesale gas' or @name='delivered gas' or @name='delivered gas transport' or @name='delivered gas h2' or @name='wholesale gas feedstocks')]/cost/text()</xPath>
                     <comments/>
                 </supplyDemandQuery>
                 <supplyDemandQuery title="gas costs by tech">
@@ -1957,7 +1957,7 @@ local:generate-sector-input-coefs(remove($outputNameQueue, 1), $currTree, $coefs
                 <supplyDemandQuery title="gas consumption by sector">
                     <axis1 name="input">input</axis1>
                     <axis2 name="Year">demand-physical[@vintage]</axis2>
-                    <xPath buildList="true" dataName="input" group="false" sumAll="false">*[@type='sector' ]//*[@type='input' and (@name='delivered gas' or
+                    <xPath buildList="true" dataName="input" group="false" sumAll="false">*[@type='sector' ]//*[@type='input' and (@name='delivered gas' or @name='delivered gas transport' or @name='delivered gas h2' or @name='wholesale gas feedstocks' or
                @name='wholesale gas')]/demand-physical/node()</xPath>
                     <comments/>
                 </supplyDemandQuery>
@@ -2159,10 +2159,17 @@ element input {
                             <rewrite from="regional coal" to="coal"/>
                             <rewrite from="H2 industrial" to="hydrogen"/>
                             <rewrite from="refined liquids enduse" to="refined liquids"/>
+                            <rewrite from="refined liquids transport" to="refined liquids"/>
+                            <rewrite from="refined liquids bunkers" to="refined liquids"/>
+                            <rewrite from="refined liquids bunkers av" to="refined liquids"/>
                             <rewrite from="elect_td_trn" to="electricity"/>
                             <rewrite from="delivered coal" to="coal"/>
+                            <rewrite from="delivered coal industry" to="coal"/>
+                            <rewrite from="delivered coal feedstocks" to="coal"/>
                             <rewrite from="delivered gas" to="gas"/>
+                            <rewrite from="delivered gas transport" to="gas"/>
                             <rewrite from="wholesale gas" to="gas"/>
+                            <rewrite from="wholesale gas feedstocks" to="gas"/>
                             <rewrite from="H2 LDV" to="hydrogen"/>
 							<rewrite from="H2 MHDV" to="hydrogen"/>
 							<rewrite from="LH2" to="hydrogen"/>
@@ -2170,7 +2177,9 @@ element input {
                             <rewrite from="H2 retail delivery" to="hydrogen"/>
                             <rewrite from="elect_td_ind" to="electricity"/>
                             <rewrite from="delivered biomass" to="biomass"/>
+                            <rewrite from="delivered biomass industry" to="biomass"/>
                             <rewrite from="refined liquids industrial" to="refined liquids"/>
+                            <rewrite from="refined liquids feedstocks" to="refined liquids"/>
                             <rewrite from="global solar resource" to="solar"/>
                             <rewrite from="H2 wholesale delivery" to="hydrogen"/>
                             <rewrite from="regional woodpulp for energy" to="biomass"/>
@@ -2192,10 +2201,17 @@ element input {
                             <rewrite from="regional coal" to="coal"/>
                             <rewrite from="H2 industrial" to="hydrogen"/>
                             <rewrite from="refined liquids enduse" to="refined liquids"/>
+                            <rewrite from="refined liquids transport" to="refined liquids"/>
+                            <rewrite from="refined liquids bunkers" to="refined liquids"/>
+                            <rewrite from="refined liquids bunkers av" to="refined liquids"/>
                             <rewrite from="elect_td_trn" to="electricity"/>
                             <rewrite from="delivered coal" to="coal"/>
+                            <rewrite from="delivered coal industry" to="coal"/>
+                            <rewrite from="delivered coal feedstocks" to="coal"/>
                             <rewrite from="delivered gas" to="gas"/>
+                            <rewrite from="delivered gas transport" to="gas"/>
                             <rewrite from="wholesale gas" to="gas"/>
+                            <rewrite from="wholesale gas feedstocks" to="gas"/>
                             <rewrite from="H2 LDV" to="hydrogen"/>
                             <rewrite from="H2 MHDV" to="hydrogen"/>
 							<rewrite from="LH2" to="hydrogen"/>
@@ -2203,7 +2219,9 @@ element input {
                             <rewrite from="H2 retail delivery" to="hydrogen"/>
                             <rewrite from="elect_td_ind" to="electricity"/>
                             <rewrite from="delivered biomass" to="biomass"/>
+                            <rewrite from="delivered biomass industry" to="biomass"/>
                             <rewrite from="refined liquids industrial" to="refined liquids"/>
+                            <rewrite from="refined liquids feedstocks" to="refined liquids"/>
                             <rewrite from="global solar resource" to="solar"/>
                             <rewrite from="H2 wholesale delivery" to="hydrogen"/>
                             <rewrite from="regional woodpulp for energy" to="biomass"/>
@@ -2213,11 +2231,11 @@ element input {
                 <supplyDemandQuery title="final energy prices">
                     <axis1 name="fuel">sector</axis1>
                     <axis2 name="Year">cost</axis2>
-                    <xPath buildList="true" dataName="cost" group="false" sumAll="false">*[@type='sector' and (@name='wholesale gas' or @name='delivered gas' or
-            @name='delivered coal' or @name='delivered biomass' or @name='traditional biomass' or
+                    <xPath buildList="true" dataName="cost" group="false" sumAll="false">*[@type='sector' and (@name='wholesale gas' or @name='delivered gas' or @name='delivered gas transport' or
+            @name='delivered coal' or @name='delivered coal industry' or @name='delivered biomass' or @name='delivered biomass industry' or @name='traditional biomass' or
             @name='elect_td_ind' or @name='elect_td_bld' or @name='elect_td_trn' or
             @name='H2 LDV' or @name='H2 MHDV' or @name='LH2' or @name='H2 industrial' or @name='H2 wholesale delivery' or @name='H2 retail delivery' or
-            @name='refined liquids industrial' or @name='refined liquids enduse' or @name='waste biomass for paper')]/
+            @name='refined liquids industrial' or @name='refined liquids enduse' or @name='refined liquids transport' or @name='refined liquids bunkers' or @name='refined liquids bunkers av' or @name='waste biomass for paper')]/
             cost/text()</xPath>
                     <comments/>
                 </supplyDemandQuery>
@@ -2481,7 +2499,7 @@ element input {
                         <axis1 name="region">region</axis1>
                         <axis2 name="Year">demand-physical[@vintage]</axis2>
                         <xPath buildList="true" dataName="input" group="false" sumAll="false">*[@type='sector' (:collapse:) and (@name='industry' or (exists(child::keyword[@final-energy='industry'])))]//
-               *[@type='input' (:collapse:) and (@name='delivered biomass' or @name='delivered coal' or @name='district heat' or
+               *[@type='input' (:collapse:) and (@name='delivered biomass' or @name='delivered biomass industry' or @name='delivered coal' or @name='delivered coal industry' or @name='district heat' or
                @name='H2 wholesale delivery' or @name='H2 LDV' or @name='H2 MHDV' or @name='LH2' or @name='H2 industrial' or @name='regional woodpulp for energy' or
                @name='elect_td_ind' or @name='wholesale gas' or @name='refined liquids industrial' or @name='global solar resource')]/demand-physical/node()</xPath>
                         <comments/>
@@ -2490,7 +2508,7 @@ element input {
                         <axis1 name="sector">sector</axis1>
                         <axis2 name="Year">demand-physical[@vintage]</axis2>
                         <xPath buildList="true" dataName="input" group="false" sumAll="false">*[@type='sector' and (@name='industry' or (exists(child::keyword[@final-energy='industry'])))]//
-               *[@type='input' (:collapse:) and (@name='delivered biomass' or @name='delivered coal' or @name='district heat' or
+               *[@type='input' (:collapse:) and (@name='delivered biomass' or @name='delivered biomass industry' or @name='delivered coal' or @name='delivered coal industry' or @name='district heat' or
                @name='H2 wholesale delivery' or @name='H2 LDV' or @name='H2 MHDV' or @name='LH2' or @name='H2 industrial' or
                @name='elect_td_ind' or @name='wholesale gas' or @name='regional woodpulp for energy' or
                @name='refined liquids industrial' or @name='global solar resource')]/demand-physical/node()</xPath>
@@ -2508,7 +2526,7 @@ element input {
                         <axis1 name="input">input</axis1>
                         <axis2 name="Year">demand-physical[@vintage]</axis2>
                         <xPath buildList="true" dataName="input" group="false" sumAll="false">*[@type='sector' (:collapse:) and (@name='industry' or (exists(child::keyword[@final-energy='industry'])))]//
-               *[@type='input' and (@name='delivered biomass' or @name='delivered coal' or @name='district heat' or
+               *[@type='input' and (@name='delivered biomass' or @name='delivered biomass industry' or @name='delivered coal' or @name='delivered coal industry' or @name='district heat' or
                @name='H2 wholesale delivery' or @name='H2 LDV' or @name='H2 MHDV' or @name='LH2' or @name='H2 industrial' or
                @name='elect_td_ind' or @name='wholesale gas' or @name='regional woodpulp for energy' or
                @name='refined liquids industrial' or @name='global solar resource')]/demand-physical/node()</xPath>
@@ -2518,7 +2536,7 @@ element input {
                         <axis1 name="input">input</axis1>
                         <axis2 name="Year">demand-physical[@vintage]</axis2>
                         <xPath buildList="true" dataName="input" group="false" sumAll="false">*[@type='sector' and (@name='industry' or (exists(child::keyword[@final-energy='industry'])))]//
-               *[@type='input' and (@name='delivered biomass' or @name='delivered coal' or @name='district heat' or
+               *[@type='input' and (@name='delivered biomass' or @name='delivered biomass industry' or @name='delivered coal' or @name='delivered coal industry' or @name='district heat' or
                @name='H2 wholesale delivery' or @name='H2 LDV' or @name='H2 MHDV' or @name='LH2' or @name='H2 industrial' or
                @name='elect_td_ind' or @name='wholesale gas' or @name='regional woodpulp for energy' or
                @name='refined liquids industrial' or @name='global solar resource')]/demand-physical/node()</xPath>
@@ -2537,7 +2555,7 @@ element input {
                         <axis2 name="Year">demand-physical[@vintage]</axis2>
                         <xPath buildList="true" dataName="input" group="false" sumAll="false">*[@type='sector' and (@name='industry' or (exists(child::keyword[@final-energy='industry'])))]/
                *[@type='subsector']/*[@type='technology']/
-               *[@type='input' and (@name='delivered biomass' or @name='delivered coal' or @name='district heat' or
+               *[@type='input' and (@name='delivered biomass' or @name='delivered biomass industry' or @name='delivered coal' or @name='delivered coal industry' or @name='district heat' or
                @name='H2 wholesale delivery' or @name='H2 LDV' or @name='H2 MHDV' or @name='LH2' or @name='H2 industrial' or
                @name='elect_td_ind' or @name='wholesale gas' or @name='regional woodpulp for energy' or
                @name='refined liquids industrial' or @name='global solar resource')]/demand-physical/node()</xPath>
@@ -2572,8 +2590,8 @@ element input {
                     <supplyDemandQuery title="fuel prices to industry">
                         <axis1 name="fuel">sector</axis1>
                         <axis2 name="Year">cost</axis2>
-                        <xPath buildList="true" dataName="cost" group="false" sumAll="false">*[@type='sector' and (@name='wholesale gas' or @name='delivered coal' or
-               @name='delivered biomass' or @name='H2 industrial' or @name='elect_td_ind' or
+                        <xPath buildList="true" dataName="cost" group="false" sumAll="false">*[@type='sector' and (@name='wholesale gas' or @name='delivered coal' or @name='delivered coal industry' or
+               @name='delivered biomass' or @name='delivered biomass industry' or @name='H2 industrial' or @name='elect_td_ind' or
                @name='refined liquids industrial' or @name='global solar resource')]/cost/text()</xPath>
                         <comments/>
                     </supplyDemandQuery>
@@ -3076,8 +3094,8 @@ element input {
                 <supplyDemandQuery title="fuel prices to transport">
                     <axis1 name="fuel">sector</axis1>
                     <axis2 name="Year">cost</axis2>
-                    <xPath buildList="true" dataName="cost" group="false" sumAll="false">*[@type='sector' and (@name='delivered gas' or @name='delivered coal' or @name='elect_td_trn'
-               or @name='refined liquids enduse' or @name='H2 LDV' or @name='H2 MHDV' or @name='LH2')]/cost/text()</xPath>
+                    <xPath buildList="true" dataName="cost" group="false" sumAll="false">*[@type='sector' and (@name='delivered gas' or @name='delivered gas transport' or @name='delivered coal' or @name='elect_td_trn'
+               or @name='refined liquids enduse' or @name='refined liquids transport' or @name='refined liquids bunkers' or @name='refined liquids bunkers av' or @name='H2 LDV' or @name='H2 MHDV' or @name='LH2')]/cost/text()</xPath>
                     <comments/>
                 </supplyDemandQuery>
                 <supplyDemandQuery title="costs of transport services">
