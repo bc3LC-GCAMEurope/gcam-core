@@ -307,6 +307,20 @@ module_gcameurope_L251.en_ssp_nonco2 <- function(command, ...) {
                 by = c("region", "supplysector", "subsector", "stub.technology", "Non.CO2")) ->
       L251.ctrl.delete_EUR
 
+    # Hybrid ships have no emissions in the base years, so CEDS gives them no emission factors.
+    # They burn the same fuel as the Liquids ships: use the same factors.
+    add_hybrid_ship_ef <- function(ef) {
+      ef %>%
+        filter(subsector %in% c("International Ship", "Domestic Ship"), stub.technology == "Liquids") %>%
+        mutate(stub.technology = "Hybrid Liquids") %>%
+        select(-input.name) %>%
+        left_join_error_no_match(EnTechInputNameMap, by = c("supplysector", "subsector", "stub.technology")) %>%
+        bind_rows(ef, .)
+    }
+    L251.ssp15_ef_EUR <- add_hybrid_ship_ef(L251.ssp15_ef_EUR)
+    L251.ssp2_ef_EUR <- add_hybrid_ship_ef(L251.ssp2_ef_EUR)
+    L251.ssp34_ef_EUR <- add_hybrid_ship_ef(L251.ssp34_ef_EUR)
+
     # Write SSP2 EFs for TradBio
     L251.ssp2_ef_residTradBio_EUR <- L251.ssp2_ef_EUR %>%
       filter(grepl("TradBio", supplysector))
