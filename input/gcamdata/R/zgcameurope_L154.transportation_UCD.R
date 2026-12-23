@@ -529,7 +529,8 @@ module_gcameurope_L154.transportation_UCD <- function(command, ...) {
     for (var in c('energy', 'intensity')){
 
       shares <- UCD_trn_data_europe %>%
-        filter(mode == 'LDV_2W',variable == var, year <= max(JRC_trn_data_gather$year)) %>%
+        filter(mode == 'LDV_2W',variable == var, year <= max(JRC_trn_data_gather$year),
+               var == 'energy' | (UCD_technology == 'Liquids' & sce == 'CORE')) %>%
         select (-UCD_technology, -UCD_fuel, -sce, -UCD_sector, -unit, -mode) %>% ## If we didn't do this, then fractions of types of car of BEv would be always 0
         group_by(UCD_region,variable, year, size.class) %>%
         summarize(value = sum(value)) %>%
@@ -560,6 +561,19 @@ module_gcameurope_L154.transportation_UCD <- function(command, ...) {
       ## 3 USe OTAQ to calculate the proportion of types of cars to transform JRC
       join_cols <- c("UCD_region","variable","year"
       )
+
+      # Intensity is per vkm: scale by class so that total energy / total vkm still gives the JRC intensity
+      if (var == 'energy') {
+        energy_shares <- shares %>% select(UCD_region, year, size.class, pct_energy = pct_size_class)
+      } else {
+        shares <- shares %>%
+          filter(pct_size_class > 0) %>%
+          left_join(energy_shares, by = c('UCD_region', 'year', 'size.class')) %>%
+          group_by(UCD_region, year) %>%
+          mutate(pct_size_class = pct_size_class * sum(pct_energy / pct_size_class)) %>%
+          ungroup() %>%
+          select(-pct_energy)
+      }
 
       JRC_LDV_2W_var <- JRC_trn_data_gather %>%
         filter(mode == "LDV_2W", variable == var) %>%
@@ -617,7 +631,8 @@ module_gcameurope_L154.transportation_UCD <- function(command, ...) {
 
       ## 1 Transform OTAQ tables of Europe to get the liquids division:
       shares <- UCD_trn_data_europe %>%
-        filter(mode == 'LDV_4W',variable == var, year <= max(JRC_trn_data_gather$year)) %>%
+        filter(mode == 'LDV_4W',variable == var, year <= max(JRC_trn_data_gather$year),
+               var == 'energy' | (UCD_technology == 'Liquids' & sce == 'CORE')) %>%
         select (-UCD_technology, -UCD_fuel, -sce, -UCD_sector, -unit, -mode) %>% ## If we didn't do this, then fractions of types of car of BEv would be always 0
         group_by(UCD_region,variable, year, size.class) %>%
         summarize(value = sum(value)) %>%
@@ -648,6 +663,19 @@ module_gcameurope_L154.transportation_UCD <- function(command, ...) {
       ## 3 USe OTAQ to calculate the proportion of types of cars to transform JRC
       join_cols <- c("UCD_region","variable","year"
       )
+
+      # Intensity is per vkm: scale by class so that total energy / total vkm still gives the JRC intensity
+      if (var == 'energy') {
+        energy_shares <- shares %>% select(UCD_region, year, size.class, pct_energy = pct_size_class)
+      } else {
+        shares <- shares %>%
+          filter(pct_size_class > 0) %>%
+          left_join(energy_shares, by = c('UCD_region', 'year', 'size.class')) %>%
+          group_by(UCD_region, year) %>%
+          mutate(pct_size_class = pct_size_class * sum(pct_energy / pct_size_class)) %>%
+          ungroup() %>%
+          select(-pct_energy)
+      }
 
       JRC_LDV_4W_var <- JRC_trn_data_gather %>%
         filter(mode == "LDV_4W", variable == var) %>%
@@ -706,7 +734,8 @@ module_gcameurope_L154.transportation_UCD <- function(command, ...) {
     for (var in c('energy', 'intensity')){
 
       shares <- UCD_trn_data_europe %>%
-        filter(size.class %in% trucks_otaq, variable == var, year <= max(JRC_trn_data_gather$year))  %>%
+        filter(size.class %in% trucks_otaq, variable == var, year <= max(JRC_trn_data_gather$year),
+               var == 'energy' | (UCD_technology == 'Liquids' & sce == 'CORE'))  %>%
         select (-UCD_technology, -UCD_fuel, -sce, -UCD_sector, -unit, -mode) %>% ## If we didn't do this, then fractions of types of car of BEv would be always 0
         group_by(UCD_region,variable, year, size.class) %>%
         summarize(value = sum(value)) %>%
@@ -734,6 +763,19 @@ module_gcameurope_L154.transportation_UCD <- function(command, ...) {
 
       join_cols <- c("UCD_region","variable","year"
       )
+
+      # Intensity is per vkm: scale by class so that total energy / total vkm still gives the JRC intensity
+      if (var == 'energy') {
+        energy_shares <- shares %>% select(UCD_region, year, size.class, pct_energy = pct_size_class)
+      } else {
+        shares <- shares %>%
+          filter(pct_size_class > 0) %>%
+          left_join(energy_shares, by = c('UCD_region', 'year', 'size.class')) %>%
+          group_by(UCD_region, year) %>%
+          mutate(pct_size_class = pct_size_class * sum(pct_energy / pct_size_class)) %>%
+          ungroup() %>%
+          select(-pct_energy)
+      }
 
       JRC_truck_var <- JRC_trn_data_gather %>%
         filter(size.class  == 'Truck (>3.5t)',variable == var)%>%
@@ -926,8 +968,7 @@ module_gcameurope_L154.transportation_UCD <- function(command, ...) {
     JRC_trn_data_gather <- JRC_trn_data_gather %>%
       filter(
         !(variable == 'intensity' &
-            (UCD_technology == 'Hybrid Liquids' |
-               UCD_fuel == 'Liquids'))
+            UCD_technology == 'Hybrid Liquids')
       )
 
     JRC_trn_data_gather <- bind_rows(JRC_trn_data_gather,
@@ -1351,7 +1392,7 @@ module_gcameurope_L154.transportation_UCD <- function(command, ...) {
     #----- 2.1.2 Post-2023 dynamic coupling of JRC intensity to UCD growth -----
     # Growth rate for intensity in JRC = Growth rate for intensity in UCD
 
-    JRC_trn_data_fillout_intensity <- JRC_trn_data_fillout %>% filter(variable == "intensity", year >= 2023)
+    JRC_trn_data_fillout_intensity <- JRC_trn_data_fillout %>% filter(variable == "intensity")
 
     UCD_trn_data_europe_intensity <- UCD_trn_data_europe %>% filter(variable == "intensity")%>%
       arrange(UCD_region,UCD_sector,mode,size.class,UCD_technology,UCD_fuel,variable,unit,sce,year, rev.mode,rev_size.class) %>%
@@ -1372,14 +1413,14 @@ module_gcameurope_L154.transportation_UCD <- function(command, ...) {
         "rev_size.class"
       )))) %>%
       mutate(value_2023 = value[year == 2023][1]) %>%
-      ungroup() %>% mutate(growth = (value - value_2023)/value)%>%
+      ungroup() %>% mutate(growth = (value - value_2023)/value_2023)%>%
       select (-value_2023, -value)
 
     JRC_trn_data_fillout_intensity <- JRC_trn_data_fillout_intensity %>%
       left_join (UCD_trn_data_europe_intensity,
                  by = c('UCD_region','UCD_sector','mode','size.class','UCD_technology',
                         'UCD_fuel','variable','unit','sce','year', 'rev.mode','rev_size.class')) %>%
-      mutate(value = value + value*growth) %>%
+      mutate(value = value * (1 + replace_na(growth, 0))) %>%
       select(-growth)
 
 
@@ -1650,6 +1691,14 @@ module_gcameurope_L154.transportation_UCD <- function(command, ...) {
 
     UCD_trn_data_variable_spread <- UCD_trn_data_variable_spread %>%
       left_join(JRC_subset, by = key_columns) %>%
+      # Ships and aviation keep the UCD intensities: the JRC values differ by orders of magnitude between countries
+      mutate(intensity_JRC = if_else(grepl('^(Ship|Air)', mode), NA_real_, intensity_JRC)) %>%
+      group_by(UCD_region, UCD_sector, mode, size.class, year, sce) %>%
+      # Technologies without JRC data keep their UCD ratio to Liquids, so that all technologies of a mode are consistent
+      mutate(liq_ratio = (intensity_JRC / intensity)[UCD_technology == 'Liquids' & UCD_fuel == 'Liquids'][1],
+             intensity_JRC = dplyr::coalesce(intensity_JRC, intensity * liq_ratio)) %>%
+      ungroup() %>%
+      select(-liq_ratio) %>%
       mutate(
         intensity = dplyr::coalesce(intensity_JRC, intensity),
         `load factor` = dplyr::coalesce(load_factor_JRC, `load factor`),
