@@ -234,7 +234,9 @@ module_gcameurope_L141.hfc_R_S_T_Y <- function(command, ...) {
       gather_years(value_col = "EPA_emissions")  %>%
       # bind all HFCs together, join to GCAM regions and aggregate country emissions to GCAM regions
       bind_rows(L141.EPA_HFCs_main) %>%
-      rename(region = country) %>% filter_regions_europe() %>% rename(country = region) %>%
+      # Select the European countries with the EPA country map: some EPA names differ from the GCAM region names
+      # (United Kingdom, Czechia, Serbia and Montenegro), so a filter by region name drops them
+      filter(country %in% EPA_country_map_EUR$EPA_country) %>%
       left_join_error_no_match(EPA_country_map_EUR, by = c("country" = "EPA_country")) %>%
       group_by(GCAM_region_ID, EPA_sector, year) %>%
       summarise(EPA_emissions = sum(EPA_emissions)) %>%
