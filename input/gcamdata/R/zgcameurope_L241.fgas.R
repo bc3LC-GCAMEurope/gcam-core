@@ -22,7 +22,10 @@ module_gcameurope_L241.fgas <- function(command, ...) {
              FILE = "emissions/FUT_EMISS_GV",
              "L141.hfc_R_S_T_Yh_EUR",
              "L141.hfc_ef_R_cooling_Yh_EUR",
-             "L142.pfc_R_S_T_Yh_EUR"))
+             "L142.pfc_R_S_T_Yh_EUR",
+             "L231.RegionalTechCalValue_urb_ind_EUR",
+             "L231.IndCoef_EUR",
+             "L232.BaseService_ind_EUR"))
   } else if(command == driver.DECLARE_OUTPUTS) {
     return(c("L241.hfc_all_EUR",
              "L241.pfc_all_EUR",
@@ -39,13 +42,16 @@ module_gcameurope_L241.fgas <- function(command, ...) {
     L142.pfc_R_S_T_Yh_EUR <- get_data(all_data, "L142.pfc_R_S_T_Yh_EUR", strip_attributes = T)
     L141.hfc_R_S_T_Yh_EUR <- get_data(all_data, "L141.hfc_R_S_T_Yh_EUR", strip_attributes = T)
     L141.hfc_ef_R_cooling_Yh_EUR <- get_data(all_data, "L141.hfc_ef_R_cooling_Yh_EUR", strip_attributes = T)
+    L231.RegionalTechCalValue_urb_ind_EUR <- get_data(all_data, "L231.RegionalTechCalValue_urb_ind_EUR", strip_attributes = T)
+    L231.IndCoef_EUR <- get_data(all_data, "L231.IndCoef_EUR", strip_attributes = T)
+    L232.BaseService_ind_EUR <- get_data(all_data, "L232.BaseService_ind_EUR", strip_attributes = T)
 
     ## silence package check.
     . <- `2010` <- `2020` <- `2030` <- EF <- Emissions <- GCAM_region_ID <- GDP <-
       Non.CO2 <- Ratio_2020 <- Ratio_2030 <- Scenario <- Species <- gcam.Germany_REGION <-
       Year <- curr_table <- emiss.coeff <- input.emissions <- region <-
       stub.technology <- subsector <- supplysector <- value <- year <-
-      year_min <- NULL
+      year_min <- sector.name <- coefficient <- base.service <- n_tech <- output <- NULL
 
     # ===================================================
     gcam.Germany_REGION <- GCAM_region_names %>%
@@ -82,7 +88,9 @@ module_gcameurope_L241.fgas <- function(command, ...) {
     # (Update 11 Aug 2017: subset the last HFC_MODEL_BASE_YEARS present in data, letting us pass timeshift test.)
     # Eventually these values will be used to estimate future emission factors by scaling with
     # Germany emission factors.
-    MAX_DATA_YEAR <- max(intersect(L141.hfc_ef_R_cooling_Yh_EUR$year, emissions.HFC_MODEL_BASE_YEARS))
+    # In Europe the HFC emissions are calibrated up to the final base year, so the future emission factors start
+    # from that year. Starting from 2010, as in the core, gives a jump in the first future period.
+    MAX_DATA_YEAR <- max(intersect(L141.hfc_ef_R_cooling_Yh_EUR$year, MODEL_BASE_YEARS))
 
     L141.hfc_ef_R_cooling_Yh_EUR %>%
       filter(year == MAX_DATA_YEAR) %>%
@@ -145,20 +153,42 @@ module_gcameurope_L241.fgas <- function(command, ...) {
     # These emission factors will be used in a ratio to compare
     # future emission factors.
     L241.hfc_cool_ef_update_all %>%
-      filter(!year %in% emissions.HFC_MODEL_BASE_YEARS) ->
+      filter(!year %in% MODEL_BASE_YEARS) ->
       L241.hfc_cool_ef_update_filtered
 
 
     # Estimate future emission for non-bld emissions.
     #
-    # First, subset the hfc emissions for non-bld emissions.
+    # First, calculate the output of each technology in the final base year. The calibrated values of these
+    # technologies (0.001) are scaled to the demand of the sector, so the output is not 0.001:
+    # - urban processes: fixed base service
+    # - industrial processes: input to other industry (coefficient * base service)
+    # All the technologies of a sector have the same calibrated value, so they have the same output.
+    L231.RegionalTechCalValue_urb_ind_EUR %>%
+      filter(year == MAX_DATA_YEAR) %>%
+      group_by(region, supplysector = sector.name) %>%
+      summarise(n_tech = n()) %>%
+      ungroup() %>%
+      left_join_error_no_match(L231.IndCoef_EUR %>%
+                                 filter(year == MAX_DATA_YEAR) %>%
+                                 select(region, coefficient), by = "region") %>%
+      left_join_error_no_match(L232.BaseService_ind_EUR %>%
+                                 filter(year == MAX_DATA_YEAR) %>%
+                                 select(region, base.service), by = "region") %>%
+      mutate(output = if_else(supplysector == "urban processes", emissions.URBAN_PROCESS_BASE_SERVICE,
+                              coefficient * base.service) / n_tech) %>%
+      select(region, supplysector, output) ->
+      L241.process_output
+
+    # Then, subset the hfc emissions for non-bld emissions and calculate the emission factors.
     L141.hfc_R_S_T_Yh_EUR %>%
       filter(!grepl("cooling|heating",supplysector)) %>%
-      # EF is 1000 x emissions for non-bld sectors
-      mutate(value = value * 1000) %>%
       filter(year == MAX_DATA_YEAR) %>%
       filter(value > 0) %>%
-      left_join_error_no_match(GCAM_region_names, by = "GCAM_region_ID") ->
+      left_join_error_no_match(GCAM_region_names, by = "GCAM_region_ID") %>%
+      left_join_error_no_match(L241.process_output, by = c("region", "supplysector")) %>%
+      mutate(value = value / output) %>%
+      select(-output) ->
       L241.hfc_ef_maxhistyr
 
     # Use data from Guus Velders (a f-gas expert) of near future f gas
@@ -170,21 +200,18 @@ module_gcameurope_L241.fgas <- function(command, ...) {
     # can be used to join the FUT_EMISS_GV emission factors with L241.hfc_ef_2010
     # in the next step.
     #
-    # In case max_data_year is not in FUT_EMISS_GV (ie timeshift), use minimum year instead
-    if(MAX_DATA_YEAR %in% FUT_EMISS_GV$Year){
-      ratio_years <- c(MAX_DATA_YEAR, emissions.GV_YEARS)
-    } else {
-      ratio_years <-  c(min(FUT_EMISS_GV$Year), emissions.GV_YEARS)}
+    # The final base year is not in FUT_EMISS_GV, so the data are interpolated to the model years.
+    ratio_years <- MODEL_FUTURE_YEARS[MODEL_FUTURE_YEARS <= max(emissions.GV_YEARS)]
 
     FUT_EMISS_GV %>%
-      select(-Emissions, -GDP, -Scenario) %>%
-      rename(year = Year) %>%
-      filter(year %in% ratio_years) %>%
+      select(Species, year = Year, EF) %>%
+      complete(Species, year = unique(c(year, MAX_DATA_YEAR, ratio_years))) %>%
       group_by(Species) %>%
-      mutate(ratio = EF / EF[year == min(ratio_years)]) %>%
+      mutate(EF = approx_fun(year, EF),
+             ratio = EF / EF[year == MAX_DATA_YEAR]) %>%
       ungroup %>%
       mutate(Species = gsub("-", "", Species)) %>%
-      filter(year %in% emissions.GV_YEARS) ->
+      filter(year %in% ratio_years) ->
       L241.FUT_EF_Ratio
 
     # Use the future emission factor ratios to update/scale the non-cooling
@@ -197,7 +224,7 @@ module_gcameurope_L241.fgas <- function(command, ...) {
       mutate(value = value * ratio) %>%
       select(-ratio, -EF) %>%
       na.omit() %>%
-      filter(!year %in% emissions.HFC_MODEL_BASE_YEARS) ->
+      filter(!year %in% MODEL_BASE_YEARS) ->
       L241.hfc_ef_update_all
 
     # Combine the updated cooling and non-cooling hfc gas emission
@@ -266,12 +293,13 @@ module_gcameurope_L241.fgas <- function(command, ...) {
     L241.hfc_future_EUR %>%
       add_title("Future HFC emission factors") %>%
       add_units("Gg") %>%
-      add_comments("Cooling future emission factors are calculated from 2010 Germany emission factors.") %>%
+      add_comments("Cooling future emission factors are calculated from the final base year Germany emission factors.") %>%
       add_comments("Non-cooling future emission factors are calculated from Guus Velders emission factors.") %>%
       add_legacy_name("L241.hfc_future_EUR") %>%
       add_precursors("common/GCAM_region_names", "emissions/A_regions", "emissions/FUT_EMISS_GV",
                      "L141.hfc_R_S_T_Yh_EUR", "L142.pfc_R_S_T_Yh_EUR",
-                     "L141.hfc_ef_R_cooling_Yh_EUR") ->
+                     "L141.hfc_ef_R_cooling_Yh_EUR", "L231.RegionalTechCalValue_urb_ind_EUR",
+                     "L231.IndCoef_EUR", "L232.BaseService_ind_EUR") ->
       L241.hfc_future_EUR
 
     L241.fgas_all_units_EUR %>%
