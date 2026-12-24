@@ -41,7 +41,7 @@ module_gcameurope_L203.water_td <- function(command, ...) {
                      "L1233.wcons_km3_R_elec_EUR",
                      "L133.water_demand_livestock_R_B_W_km3",
                      "L125.LC_bm2_R_GLU",
-                     "L132.water_km3_R_ind_Yh_EUR",
+                     "L173.water_all_km3_R_ind_Yh_EUR",
                      "L145.municipal_water_R_W_Yh_km3",
                      "L171.share_R_desal_basin",
                      "L173.in_desal_km3_ctry_ind_Yh_EUR",
@@ -146,7 +146,7 @@ module_gcameurope_L203.water_td <- function(command, ...) {
     # 3. L203.water_type_shares -------------------
     # Prepare the water withdrawals by industry and municipal sectors for merging, merge, and deduct
     # the input of desalinated water above to calibrate the input from "water withdrawals"
-    L203.water_km3_R_ind_Yh <- mutate(L132.water_km3_R_ind_Yh_EUR, water.sector = water.MANUFACTURING) %>%
+    L203.water_km3_R_ind_Yh <- mutate(L173.water_all_km3_R_ind_Yh_EUR, water.sector = water.MANUFACTURING) %>%
       filter(water_type == "water withdrawals") %>%
       rename(total_water_km3 = water_km3)
 
@@ -178,7 +178,7 @@ module_gcameurope_L203.water_td <- function(command, ...) {
       mutate(water_type = "water withdrawals")
     L203.water_km3_elec <- bind_rows(L1233.wdraw_km3_R_elec_EUR, L1233.wcons_km3_R_elec_EUR) %>%
       mutate(water.sector = "Electricity")
-    L203.water_km3_ind <- L132.water_km3_R_ind_Yh_EUR %>%
+    L203.water_km3_ind <- L173.water_all_km3_R_ind_Yh_EUR %>%
       rename(value = water_km3) %>%
       mutate(water.sector = water.MANUFACTURING)
     L203.water_km3_livestock <- L133.water_demand_livestock_R_B_W_km3 %>%
@@ -234,7 +234,7 @@ module_gcameurope_L203.water_td <- function(command, ...) {
                      "L1233.wcons_km3_R_elec_EUR",
                      "L133.water_demand_livestock_R_B_W_km3",
                      "L125.LC_bm2_R_GLU",
-                     "L132.water_km3_R_ind_Yh_EUR",
+                     "L173.water_all_km3_R_ind_Yh_EUR",
                      "L145.municipal_water_R_W_Yh_km3",
                      "L173.in_desal_km3_ctry_ind_Yh_EUR",
                      "L173.in_desal_km3_ctry_muni_Yh_EUR") ->
