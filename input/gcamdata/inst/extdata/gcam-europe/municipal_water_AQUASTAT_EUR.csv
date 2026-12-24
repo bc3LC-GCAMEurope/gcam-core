@@ -1,0 +1,14 @@
+# File: municipal_water_AQUASTAT_EUR.csv
+# Title: Municipal water withdrawals of the European countries missing in water/FAO_municipal_water_AQUASTAT
+# Units: km^3
+# Source: FAO AQUASTAT, downloaded from Our World in Data (municipal-water-withdrawal) in December 2026
+# Comments: Macedonia is North Macedonia in AQUASTAT. Values equal to Eurostat env_wat_abs (public water supply) except Macedonia 2017 which Eurostat does not report. Read in zwater_L145.water_demand_municipal; only used for countries without data in the core file
+# Column types: ccin
+# ----------
+country,iso,Year,Value
+Serbia,srb,2008,0.6908
+Serbia,srb,2012,0.6812
+Serbia,srb,2017,0.6595
+Macedonia,mkd,2002,0.2121
+Macedonia,mkd,2007,0.2264
+Macedonia,mkd,2017,0.2775
