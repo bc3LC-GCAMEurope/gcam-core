@@ -39,6 +39,7 @@ module_gcameurope_L201.water_resources_constrained <- function(command, ...) {
                      "L165.ag_IrrEff_R",
                      "L165.IrrWithd_km3_R_B_Y",
                      "L203.Production_watertd_EUR",
+                     "L203.Production_watertd",
                      OUTPUTS_TO_COPY_FILTER)
 
   MODULE_OUTPUTS <- c("L201.RenewRsrcCurves_calib_EUR",
@@ -135,10 +136,16 @@ module_gcameurope_L201.water_resources_constrained <- function(command, ...) {
       left_join_error_no_match(select(L165.ag_IrrEff_R, GCAM_region_ID, conveyance.eff),
                                by = "GCAM_region_ID") %>%
       mutate(value = IrrWithd_km3 / conveyance.eff)
+    # As in the core, the demand of a basin includes all the regions that withdraw from it. Some basins with a European
+    # home region are shared with regions that are not in EUROSTAT_COUNTRIES (e.g. Rhine: Switzerland, Dnieper: Russia
+    # and Belarus), whose demands come from the core table. It is read again here without the region filter used above.
+    L203.Production_watertd_nonEUR <- get_data(all_data, "L203.Production_watertd", strip_attributes = TRUE) %>%
+      filter_regions_europe(inverse = TRUE)
     L201.NonIrrWithd_km3_R_B_Y <- L203.Production_watertd_EUR %>%
+      bind_rows(L203.Production_watertd_nonEUR) %>%
       filter(technology != water.DESAL,
              technology != "water consumption") %>%
-      left_join_error_no_match(GCAM_region_names, by = "region") %>%
+      left_join_error_no_match(get_data(all_data, "common/GCAM_region_names"), by = "region") %>%
       left_join_error_no_match(select(basin_to_country_mapping, GLU_name, GCAM_basin_ID),
                                by = c(subsector = "GLU_name")) %>%
       select(GCAM_region_ID, GCAM_basin_ID, year, value = calOutputValue)
@@ -352,6 +359,7 @@ module_gcameurope_L201.water_resources_constrained <- function(command, ...) {
                      "L165.ag_IrrEff_R",
                      "L165.IrrWithd_km3_R_B_Y",
                      "L203.Production_watertd_EUR",
+                     "L203.Production_watertd",
                      "L101.groundwater_depletion_bm3",
                      "L100.runoff_accessible",
                      "L100.runoff_max_bm3") ->
@@ -366,6 +374,7 @@ module_gcameurope_L201.water_resources_constrained <- function(command, ...) {
                      "L165.ag_IrrEff_R",
                      "L165.IrrWithd_km3_R_B_Y",
                      "L203.Production_watertd_EUR",
+                     "L203.Production_watertd",
                      "L101.groundwater_grades_constrained_bm3") ->
       L201.DepRsrcCurves_ground_EUR
 
