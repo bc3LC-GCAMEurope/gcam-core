@@ -1,0 +1,8 @@
+# File: A54.globaltranTech_interp_revised_EUR.csv
+# Title: Shareweight interpolation rules that replace the global ones in Europe
+# Units: NA
+# Comments: The global rules (A54.globaltranTech_interp_revised.csv) overwrite the shareweights between from.year and to.year. delete = 1 removes the global rule. The new rule has no model years between from.year and to.year so the shareweights of A54.globaltranTech_shrwt_revised_EUR.csv are used in all future years.
+# Column types: ccccccic
+# ----------
+supplysector,tranSubsector,tranTechnology,apply.to,from.year,to.year,delete,interpolation.function
+trn_pass_road,Bus,BEV,share-weight,final-calibration-year,initial-future-year,1,linear
