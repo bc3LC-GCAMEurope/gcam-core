@@ -466,15 +466,16 @@ module_gcameurope_L240.ag_trade <- function(command, ...) {
         share_imp_europe = 0,
         share_imp_non_Europe = 1
       )) %>%
-      # Adjust pork and diary shares for 1990 to avoid calibration errors:
+      # Adjust pork (1975 and 1990) and dairy (1990) shares to avoid calibration errors:
+      mutate(adj_share = (sector %in% c("pork", "dairy") & year == 1990) | (sector == "pork" & year == 1975)) %>%
       mutate(
-        share_imp_europe = if_else(sector %in% c("pork", "dairy") & year == 1990,
+        share_imp_europe = if_else(adj_share,
                                    0, share_imp_europe),
-        share_imp_non_Europe = if_else(sector %in% c("pork", "dairy") & year == 1990,
+        share_imp_non_Europe = if_else(adj_share,
                                    1, share_imp_non_Europe),
-        share_exp_europe = if_else(sector %in% c("pork", "dairy") & year == 1990,
+        share_exp_europe = if_else(adj_share,
                                    0, share_exp_europe),
-        share_exp_non_Europe = if_else(sector %in% c("pork", "dairy") & year == 1990,
+        share_exp_non_Europe = if_else(adj_share,
                                    1, share_exp_non_Europe)
       ) %>%
       # mutate(

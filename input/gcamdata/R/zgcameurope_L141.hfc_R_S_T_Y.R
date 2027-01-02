@@ -22,6 +22,7 @@ module_gcameurope_L141.hfc_R_S_T_Y <- function(command, ...) {
              FILE = "gcam-europe/gcam_fgas_tech_EUR",
              FILE = "emissions/other_f_gases",
              "L144.in_EJ_R_bld_serv_F_Yh_EUR",
+             "L144.base_service_EJ_serv_EUR",
              FILE = "common/iso_GCAM_regID",
              FILE = "gcam-europe/EPA_country_map_EUR",
              FILE = "emissions/EPA/EPA_HCFC22",
@@ -65,6 +66,7 @@ module_gcameurope_L141.hfc_R_S_T_Y <- function(command, ...) {
     gcam_fgas_tech_EUR <- get_data(all_data, "gcam-europe/gcam_fgas_tech_EUR", strip_attributes = TRUE)
     other_f_gases <- get_data(all_data, "emissions/other_f_gases")
     L144.in_EJ_R_bld_serv_F_Yh_EUR <- get_data(all_data, "L144.in_EJ_R_bld_serv_F_Yh_EUR")
+    L144.base_service_EJ_serv_EUR <- get_data(all_data, "L144.base_service_EJ_serv_EUR")
     iso_GCAM_regID <- get_data(all_data, "common/iso_GCAM_regID") %>% filter_regions_europe()
     EPA_HCFC22 <- get_data(all_data, "emissions/EPA/EPA_HCFC22")
     EPA_ODSS_Aerosols <- get_data(all_data, "emissions/EPA/EPA_ODSS_Aerosols")
@@ -232,7 +234,9 @@ module_gcameurope_L141.hfc_R_S_T_Y <- function(command, ...) {
       gather_years(value_col = "EPA_emissions")  %>%
       # bind all HFCs together, join to GCAM regions and aggregate country emissions to GCAM regions
       bind_rows(L141.EPA_HFCs_main) %>%
-      rename(region = country) %>% filter_regions_europe() %>% rename(country = region) %>%
+      # Select the European countries with the EPA country map: some EPA names differ from the GCAM region names
+      # (United Kingdom, Czechia, Serbia and Montenegro), so a filter by region name drops them
+      filter(country %in% EPA_country_map_EUR$EPA_country) %>%
       left_join_error_no_match(EPA_country_map_EUR, by = c("country" = "EPA_country")) %>%
       group_by(GCAM_region_ID, EPA_sector, year) %>%
       summarise(EPA_emissions = sum(EPA_emissions)) %>%
@@ -355,14 +359,17 @@ module_gcameurope_L141.hfc_R_S_T_Y <- function(command, ...) {
     L141.hfc_R_S_T_Yh_EUR <- L141.EPA_HFC_R_S_T_Yh_adj
 
     # Compute final cooling HFC emissions factors
+    # The model multiplies these factors by the output of the technology (output-driver), so they are
+    # calculated per unit of cooling service, not per unit of energy.
     L141.EPA_HFC_R_S_T_Yh_adj %>%
       filter(grepl("cooling",supplysector), year %in% HISTORICAL_YEARS) %>%
-      left_join_error_no_match(L141.R_cooling_T_Yh.long %>%
+      left_join_error_no_match(L144.base_service_EJ_serv_EUR %>%
+                                 filter(grepl("cooling", service)) %>%
                                  # complete services-sector-region setting 0
                                  complete(GCAM_region_ID, year, service, fill = list(value = 0)) %>%
-                                 select(GCAM_region_ID, year, service, energy = value),
+                                 select(GCAM_region_ID, year, service, output = value),
                                by = c("GCAM_region_ID", "year", "supplysector" = "service")) %>%
-      mutate(em_fact = value / energy) %>%
+      mutate(em_fact = value / output) %>%
       select(GCAM_region_ID, supplysector, subsector, stub.technology, Non.CO2, year, em_fact) %>%
       replace_na(list(em_fact = 0)) %>%
       rename(value = em_fact) -> L141.hfc_ef_R_cooling_Yh_EUR
@@ -472,12 +479,13 @@ module_gcameurope_L141.hfc_R_S_T_Y <- function(command, ...) {
     L141.hfc_ef_R_cooling_Yh_EUR %>%
       add_title("HFC emissions factors for cooling by region / sector / technology / gas / historical year") %>%
       add_units("Gg / EJ") %>%
-      add_comments("HFC emissions (scaled to Guus data) divided by GCAM cooling energy use") %>%
+      add_comments("HFC emissions (scaled to Guus data) divided by GCAM cooling service output") %>%
       add_legacy_name("L141.hfc_ef_R_cooling_Yh_EUR") %>%
       add_precursors("common/GCAM_region_names",
                      "gcam-europe/gcam_fgas_tech_EUR",
                      "emissions/other_f_gases",
                      "L144.in_EJ_R_bld_serv_F_Yh_EUR",
+                     "L144.base_service_EJ_serv_EUR",
                      "common/iso_GCAM_regID",
                      "common/iso_GCAM_regID",
                      "emissions/EPA/EPA_HCFC22",

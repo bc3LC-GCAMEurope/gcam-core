@@ -21,7 +21,8 @@ module_gcameurope_L173.EFW_manufacturing <- function(command, ...) {
                       "L173.in_desal_km3_ctry_ind_Yh_EUR",
                       "L173.in_desal_km3_ctry_muni_Yh_EUR",
                       "L173.IO_GJkm3_R_indEFW_F_Yh_EUR",
-                      "L173.WWtrtfrac_R_ind_Yh_EUR")
+                      "L173.WWtrtfrac_R_ind_Yh_EUR",
+                      "L173.water_all_km3_R_ind_Yh_EUR")
   if(command == driver.DECLARE_INPUTS) {
     return(c(FILE = "common/iso_GCAM_regID",
              FILE = "water/EFW_mapping",
@@ -306,7 +307,7 @@ module_gcameurope_L173.EFW_manufacturing <- function(command, ...) {
     # Part 4: Calculating region-level wastewater treatment fractions -------
     # The numerator is the total volume of wastewater treated, calculated above. The denominator is the total water
     # flow through the industrial sector, equal to the withdrawals (abstraction) plus desalinated water use
-    L173.WWtrtfrac_R_ind_Yh_EUR <- subset(L173.in_ALL_ctry_indEFW_F_Yh, sector == indWWTrt) %>%
+    L173.WWtrt_water_all_R_ind_Yh <- subset(L173.in_ALL_ctry_indEFW_F_Yh, sector == indWWTrt) %>%
       rename(WWtrt_km3 = water_km3) %>%
       left_join_error_no_match(
         select(filter(L132.water_km3_ctry_ind_Yh_EUR, water_type == "water withdrawals"), iso, year, water_km3),
@@ -320,8 +321,26 @@ module_gcameurope_L173.EFW_manufacturing <- function(command, ...) {
                 desal_ind_km3 = sum(desal_ind_km3),
                 water_km3 = sum(water_km3)) %>%
       ungroup() %>%
-      mutate(WWtrtfrac = WWtrt_km3 / (desal_ind_km3 + water_km3)) %>%
+      mutate(WWtrtfrac = WWtrt_km3 / (desal_ind_km3 + water_km3))
+
+    L173.WWtrtfrac_R_ind_Yh_EUR <- L173.WWtrt_water_all_R_ind_Yh %>%
       select(GCAM_region_ID, sector, year, WWtrtfrac)
+
+    # Part 5: Total water for industrial use, as in the core (zwater_L173.EFW_manufacturing) -------
+    # The withdrawals are the self-supplied volumes (L132) plus the desalinated water. The desalinated water is deducted
+    # again in zgcameurope_L203.water_td, where the total is divided between freshwater and desalinated water
+    L173.water_cons_km3_R_ind_Yh <- L132.water_km3_ctry_ind_Yh_EUR %>%
+      filter(water_type != "water withdrawals") %>%
+      left_join_error_no_match(select(iso_GCAM_regID, iso, GCAM_region_ID), by = "iso") %>%
+      group_by(GCAM_region_ID, year, water_type) %>%
+      summarise(water_km3 = sum(water_km3)) %>%
+      ungroup()
+
+    L173.water_all_km3_R_ind_Yh_EUR <- L173.WWtrt_water_all_R_ind_Yh %>%
+      mutate(water_type = "water withdrawals",
+             water_km3 = water_km3 + desal_ind_km3) %>%
+      select(GCAM_region_ID, year, water_type, water_km3) %>%
+      bind_rows(L173.water_cons_km3_R_ind_Yh)
 
     # Produce outputs ===================================================
     L173.in_EJ_R_indEFWtot_F_Yh_EUR %>%
@@ -390,6 +409,15 @@ module_gcameurope_L173.EFW_manufacturing <- function(command, ...) {
       add_precursors("common/iso_GCAM_regID") ->
       L173.WWtrtfrac_R_ind_Yh_EUR
 
+    L173.water_all_km3_R_ind_Yh_EUR %>%
+      add_title("GCAM-Europe Total water for industrial use by region / water_type / historical year") %>%
+      add_units("km^3") %>%
+      add_comments("The volume includes total self supply plus desal") %>%
+      add_precursors("common/iso_GCAM_regID",
+                     "L132.water_km3_ctry_ind_Yh_EUR",
+                     "L145.municipal_water_ctry_W_Yh_km3",
+                     "L171.in_km3_ctry_desal_Yh") ->
+      L173.water_all_km3_R_ind_Yh_EUR
 
     return_data(MODULE_OUTPUTS)
   } else {

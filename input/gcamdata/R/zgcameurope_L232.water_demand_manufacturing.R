@@ -21,7 +21,7 @@ module_gcameurope_L232.water_demand_manufacturing <- function(command, ...) {
     c(FILE = "common/GCAM_region_names",
       FILE = "water/water_td_sectors",
       FILE = "energy/A32.globaltech_coef",
-      "L132.water_km3_R_ind_Yh_EUR",
+      "L173.water_all_km3_R_ind_Yh_EUR",
       "L232.StubTechProd_industry_EUR",
       FILE = "water/paper_mfg_intensity",
       FILE = "water/food_mfg_intensity",
@@ -81,7 +81,7 @@ module_gcameurope_L232.water_demand_manufacturing <- function(command, ...) {
 
     L1327.out_Mt_R_paper_Yh_EUR %>%
       select(GCAM_region_ID, sector, year, prod=value) %>%
-      filter(year %in% unique(L132.water_km3_R_ind_Yh_EUR$year)) %>%
+      filter(year %in% unique(L173.water_all_km3_R_ind_Yh_EUR$year)) %>%
       left_join(paper_mfg_intensity %>% select(-country), by = "sector") %>%
       mutate(withdrawals = prod * intensity * CONV_MIL_BIL,
              # Calculate water consumption in paper industry - use constant ratio in mfg_water_ratios.csv
@@ -92,13 +92,13 @@ module_gcameurope_L232.water_demand_manufacturing <- function(command, ...) {
 
     # If more water use in paper than available water, scale down water use
     L1327.water_km3_R_ind_Yh_paper <- L1327.water_km3_R_ind_Yh_paper %>%
-      left_join_error_no_match(L132.water_km3_R_ind_Yh_EUR, by = c("GCAM_region_ID", "year", "water_type")) %>%
+      left_join_error_no_match(L173.water_all_km3_R_ind_Yh_EUR, by = c("GCAM_region_ID", "year", "water_type")) %>%
       mutate(water_km3 = if_else(water_km3.x > water_km3.y, water_km3.y * 0.67, water_km3.x),
              coefficient = water_km3 / prod) %>%
       select(-water_km3.x, -water_km3.y)
 
     # Subtract paper industry water use from total industry
-    L132.water_km3_R_ind_Yh_EUR %>%
+    L173.water_all_km3_R_ind_Yh_EUR %>%
       rename(industry_water = water_km3) %>%
       left_join(L1327.water_km3_R_ind_Yh_paper %>% select(GCAM_region_ID, year, water_type, paper_water=water_km3),
                 by = c("GCAM_region_ID", "year", "water_type")) %>%
@@ -180,7 +180,7 @@ module_gcameurope_L232.water_demand_manufacturing <- function(command, ...) {
     # Calculate food processing water withdrawals as intensity (km^3/Pcal) * production (Pcal)
     L1328.out_Pcal_R_food_Yh_EUR %>%
       select(GCAM_region_ID, year, prod = value) %>%
-      filter(year %in% unique(L132.water_km3_R_ind_Yh_EUR$year)) %>%
+      filter(year %in% unique(L173.water_all_km3_R_ind_Yh_EUR$year)) %>%
       mutate(sector = "food processing") %>%
       left_join_error_no_match(food_mfg_intensity_expanded, by = c("sector", "GCAM_region_ID")) %>%
       mutate(withdrawals = prod * intensity,
@@ -256,7 +256,7 @@ module_gcameurope_L232.water_demand_manufacturing <- function(command, ...) {
       add_precursors("common/GCAM_region_names",
                      "water/water_td_sectors",
                      "energy/A32.globaltech_coef",
-                     "L132.water_km3_R_ind_Yh_EUR",
+                     "L173.water_all_km3_R_ind_Yh_EUR",
                      "L232.StubTechProd_industry_EUR",
                      "water/paper_mfg_intensity",
                      "water/mfg_water_ratios",
@@ -327,7 +327,7 @@ module_gcameurope_L232.water_demand_manufacturing <- function(command, ...) {
       add_legacy_name("L232.TechCoef_food_EUR") %>%
       add_precursors("common/GCAM_region_names",
                      "water/water_td_sectors",
-                     "L132.water_km3_R_ind_Yh_EUR",
+                     "L173.water_all_km3_R_ind_Yh_EUR",
                      "water/food_mfg_intensity",
                      "water/mfg_water_ratios",
                      "L1328.out_Pcal_R_food_Yh_EUR",

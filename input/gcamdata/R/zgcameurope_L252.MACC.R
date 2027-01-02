@@ -23,6 +23,7 @@ module_gcameurope_L252.MACC <- function(command, ...) {
              FILE = "emissions/A_MACC_TechChange_omit",
              FILE = "emissions/A_MACC_TechChange_SSP_Mult",
              FILE = "gcam-europe/CEDS_sector_tech_proc_EUR",
+             FILE = "gcam-europe/A_MACC_missing_region_EUR",
              FILE = "gcam-europe/CEDS_sector_tech_proc_revised_EUR",
              FILE = "common/GCAM_region_names",
              FILE = "emissions/EPA_MACC_PhaseInTime",
@@ -62,7 +63,7 @@ module_gcameurope_L252.MACC <- function(command, ...) {
     all_data <- list(...)[[1]]
 
     #silence packages
-    base.year <- subresource <- technology <- key <- mac.reduction.base <- Sector <- GCAM_region_ID <- EPA_country <- iso <- EPA_sector <- NULL
+    base.year <- region.alternative <- subresource <- technology <- key <- mac.reduction.base <- Sector <- GCAM_region_ID <- EPA_country <- iso <- EPA_sector <- NULL
 
 
     # Load required inputs
@@ -70,6 +71,7 @@ module_gcameurope_L252.MACC <- function(command, ...) {
     GCAM_region_names <- get_data(all_data, "common/GCAM_region_names") %>% filter_regions_europe()
     A_MACC_TechChange_omit <- get_data(all_data, "emissions/A_MACC_TechChange_omit")
     A_MACC_TechChange_SSP_Mult <- get_data(all_data, "emissions/A_MACC_TechChange_SSP_Mult")
+    A_MACC_missing_region_EUR <- get_data(all_data, "gcam-europe/A_MACC_missing_region_EUR")
     GCAM_sector_tech <- get_data(all_data, "gcam-europe/CEDS_sector_tech_proc_EUR")
     if (energy.TRAN_UCD_MODE == "rev.mode"){
       GCAM_sector_tech <- get_data(all_data, "gcam-europe/CEDS_sector_tech_proc_revised_EUR")
@@ -105,6 +107,16 @@ module_gcameurope_L252.MACC <- function(command, ...) {
     L152.MAC_pct_R_S_Proc_EPA %>%
       left_join(GCAM_region_names, by = "GCAM_region_ID") %>%
       select(-GCAM_region_ID, -Sector) ->
+      L252.MAC_pct_R_S_Proc_EPA
+
+    # EPA has no curves for some regions and processes. The largest gaps are filled with the curves of a similar region.
+    # The anti_join keeps the EPA curve if a later version of the data includes it.
+    L252.MAC_pct_R_S_Proc_EPA %>%
+      rename(region.alternative = region) %>%
+      inner_join(A_MACC_missing_region_EUR, by = c("region.alternative", "mac.control")) %>%
+      select(-region.alternative) %>%
+      anti_join(L252.MAC_pct_R_S_Proc_EPA, by = c("region", "mac.control")) %>%
+      bind_rows(L252.MAC_pct_R_S_Proc_EPA) ->
       L252.MAC_pct_R_S_Proc_EPA
 
     MAC_taxes <- unique(L252.MAC_pct_R_S_Proc_EPA$tax)
@@ -578,7 +590,7 @@ module_gcameurope_L252.MACC <- function(command, ...) {
       add_comments("Category data from L201.ghg_res_EUR given tax and mac.reduction data from L152.MAC_pct_R_S_Proc_EPA") %>%
       add_legacy_name("L252.ResMAC_fos_EUR") %>%
       add_precursors("emissions/A_regions", "gcam-europe/CEDS_sector_tech_proc_EUR", "gcam-europe/CEDS_sector_tech_proc_revised_EUR",
-                     "L152.MAC_pct_R_S_Proc_EPA", "L201.ghg_res_EUR") ->
+                     "L152.MAC_pct_R_S_Proc_EPA", "gcam-europe/A_MACC_missing_region_EUR", "L201.ghg_res_EUR") ->
       L252.ResMAC_fos_EUR
 
     L252.ResMAC_fos_phaseInTime_EUR %>%
@@ -604,7 +616,7 @@ module_gcameurope_L252.MACC <- function(command, ...) {
       add_comments("Category data from L211.AGREmissions_EUR and L211.AGRBio_EUR given tax and mac.reduction data from L152.MAC_pct_R_S_Proc_EPA") %>%
       add_legacy_name("L252.AgMAC_EUR") %>%
       add_precursors("emissions/A_regions", "gcam-europe/CEDS_sector_tech_proc_EUR", "gcam-europe/CEDS_sector_tech_proc_revised_EUR",
-                     "L152.MAC_pct_R_S_Proc_EPA", "L211.AGREmissions_EUR", "L211.AGRBio_EUR") ->
+                     "L152.MAC_pct_R_S_Proc_EPA", "gcam-europe/A_MACC_missing_region_EUR", "L211.AGREmissions_EUR", "L211.AGRBio_EUR") ->
       L252.AgMAC_EUR
 
     L252.AgMAC_tc_average_EUR %>%
@@ -621,7 +633,7 @@ module_gcameurope_L252.MACC <- function(command, ...) {
       add_comments("Category data from L211.AnEmissions_EUR given tax and mac.reduction data from L152.MAC_pct_R_S_Proc_EPA") %>%
       add_legacy_name("L252.MAC_an_EUR") %>%
       add_precursors("emissions/A_regions", "gcam-europe/CEDS_sector_tech_proc_EUR", "gcam-europe/CEDS_sector_tech_proc_revised_EUR",
-                     "L152.MAC_pct_R_S_Proc_EPA", "L211.AnEmissions_EUR") ->
+                     "L152.MAC_pct_R_S_Proc_EPA", "gcam-europe/A_MACC_missing_region_EUR", "L211.AnEmissions_EUR") ->
       L252.MAC_an_EUR
 
     L252.MAC_an_tc_average_EUR %>%
@@ -638,7 +650,7 @@ module_gcameurope_L252.MACC <- function(command, ...) {
       add_comments("Category data from L232.nonco2_prc_EUR given tax and mac.reduction data from L152.MAC_pct_R_S_Proc_EPA") %>%
       add_legacy_name("L252.MAC_prc_EUR") %>%
       add_precursors("emissions/A_regions", "gcam-europe/CEDS_sector_tech_proc_EUR", "gcam-europe/CEDS_sector_tech_proc_revised_EUR",
-                     "L152.MAC_pct_R_S_Proc_EPA", "L232.nonco2_prc_EUR") ->
+                     "L152.MAC_pct_R_S_Proc_EPA", "gcam-europe/A_MACC_missing_region_EUR", "L232.nonco2_prc_EUR") ->
       L252.MAC_prc_EUR
 
     L252.MAC_prc_phaseInTime_EUR %>%
@@ -664,7 +676,7 @@ module_gcameurope_L252.MACC <- function(command, ...) {
       add_comments("Category data from L241.hfc_all_EUR and L241.pfc_all_EUR given tax and mac.reduction data from L152.MAC_pct_R_S_Proc_EPA") %>%
       add_legacy_name("L252.MAC_higwp_EUR") %>%
       add_precursors("emissions/A_regions", "gcam-europe/CEDS_sector_tech_proc_EUR", "gcam-europe/CEDS_sector_tech_proc_revised_EUR",
-                     "L152.MAC_pct_R_S_Proc_EPA", "L241.hfc_all_EUR", "L241.pfc_all_EUR", "common/GCAM_region_names",
+                     "L152.MAC_pct_R_S_Proc_EPA", "gcam-europe/A_MACC_missing_region_EUR", "L241.hfc_all_EUR", "L241.pfc_all_EUR", "common/GCAM_region_names",
                      "L106.income_distributions", "emissions/A_MACC_TechChange_omit") ->
       L252.MAC_higwp_EUR
 

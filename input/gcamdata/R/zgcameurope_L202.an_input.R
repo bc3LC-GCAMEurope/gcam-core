@@ -41,6 +41,7 @@ module_gcameurope_L202.an_input <- function(command, ...) {
       "L109.ag_ALL_Mt_R_C_Y",
       "L1321.ag_prP_R_C_75USDkg",
       "L1321.an_prP_R_C_75USDkg",
+      "L2012.AgSupplySector",
       "L110.For_ALL_bm3_R_Y",
       "L233.TechCoef",
       "L110.IO_Coefs_pulp",
@@ -92,7 +93,7 @@ module_gcameurope_L202.an_input <- function(command, ...) {
       FeedCost_USDkg <- nonFeedCost <- NetExp_Mt <- share.weight.year <- fixedOutput <- ethanol <-
       biomassOil_tech <- biodiesel <- resource <- subresource <- default_price <- revenue <-
       weight <- SalesRevenue_bilUSD <- tradedP <- Exp_wtd_price <- ImpShare <- PrP <- GrossExp_Mt <-
-      Supply_Mt <- GrossImp_Mt <- ChinaCommodityPrice_USDkg <- to.value <- DefaultCommodityPrice_USDkg <- NULL  # silence package check notes
+      Supply_Mt <- GrossImp_Mt <- marketP <- AgSupplySector <- ChinaCommodityPrice_USDkg <- to.value <- DefaultCommodityPrice_USDkg <- NULL  # silence package check notes
 
     # Load required inputs ----
 
@@ -107,6 +108,20 @@ module_gcameurope_L202.an_input <- function(command, ...) {
     L108.ag_Feed_Mt_R_C_Y <- L108.ag_Feed_Mt_R_C_Y %>% filter_regions_europe(region_ID_mapping = GCAM_region_names)
     L109.ag_ALL_Mt_R_C_Y <- L109.ag_ALL_Mt_R_C_Y %>% filter_regions_europe(region_ID_mapping = GCAM_region_names)
     L1321.ag_prP_R_C_75USDkg <- L1321.ag_prP_R_C_75USDkg %>% filter_regions_europe(region_ID_mapping = GCAM_region_names)
+
+    # Traded crops are calibrated to the production-weighted average price of their market (e.g., European_Single_Market)
+    # in L2012.AgSupplySector, not to the producer price of each country. Use the same prices here, so that the feed costs
+    # (and the non-feed costs derived from them) are consistent with the crop prices in the model
+    L202.ag_marketP_R_C_75USDkg <- L2012.AgSupplySector %>%
+      filter(AgSupplySector %in% aglu.TRADED_CROPS) %>%
+      inner_join(GCAM_region_names, by = "region") %>%
+      select(GCAM_region_ID, GCAM_commodity = AgSupplySector, marketP = calPrice)
+
+    L1321.ag_prP_R_C_75USDkg <- L1321.ag_prP_R_C_75USDkg %>%
+      # non-traded crops (e.g., FodderGrass) and crops that are not produced in the country keep the producer price
+      left_join(L202.ag_marketP_R_C_75USDkg, by = c("GCAM_region_ID", "GCAM_commodity")) %>%
+      mutate(value = if_else(is.na(marketP), value, marketP)) %>%
+      select(-marketP)
     L1321.an_prP_R_C_75USDkg <- L1321.an_prP_R_C_75USDkg %>% filter_regions_europe(region_ID_mapping = GCAM_region_names)
     L110.For_ALL_bm3_R_Y <- L110.For_ALL_bm3_R_Y %>% filter_regions_europe(region_ID_mapping = GCAM_region_names)
     L233.TechCoef <- L233.TechCoef %>% filter(region %in% gcameurope.EUROSTAT_COUNTRIES)
@@ -927,7 +942,7 @@ module_gcameurope_L202.an_input <- function(command, ...) {
       add_comments("This is the non-feed cost; i.e., all costs of producing animal commodities except for the feed.") %>%
       add_legacy_name("L202.StubTechCost_an_EUR") %>%
       same_precursors_as(L202.StubTechCoef_an_EUR) %>%
-      add_precursors("L1321.ag_prP_R_C_75USDkg", "L1321.an_prP_R_C_75USDkg", "L233.TechCoef",
+      add_precursors("L1321.ag_prP_R_C_75USDkg", "L2012.AgSupplySector", "L1321.an_prP_R_C_75USDkg", "L233.TechCoef",
                      "L108.an_Feed_Mt_R_C_Sys_Fd_Y_adj", "L109.ag_ALL_Mt_R_C_Y") ->
       L202.StubTechCost_an_EUR
 
@@ -949,7 +964,7 @@ module_gcameurope_L202.an_input <- function(command, ...) {
       add_units("1975$/kg") %>%
       add_comments("Computed from weighted average of domestically sourced crops (which use producer prices) and imports") %>%
       add_comments("Imported crop prices are computed from weighted average of producer prices of exporting countries") %>%
-      add_precursors("L1321.ag_prP_R_C_75USDkg", "L109.ag_ALL_Mt_R_C_Y") ->
+      add_precursors("L1321.ag_prP_R_C_75USDkg", "L2012.AgSupplySector", "L109.ag_ALL_Mt_R_C_Y") ->
       L202.ag_consP_R_C_75USDkg_EUR
 
     L202.StubTechProd_in_pulp_energy_EUR %>%

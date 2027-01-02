@@ -951,7 +951,7 @@ module_gcameurope_L244.building_det <- function(command, ...) {
       write_to_all_regions(LEVEL2_DATA_NAMES[["SubsectorInterpTo"]], GCAM_region_names = GCAM_region_names) %>%
       semi_join(L244.Tech_bld, by = c("region", "supplysector", "subsector"))
 
-    # Adjust shareweight interpolation for heatpumps in Europe,basedon previous testing runs
+    # Adjust shareweight interpolation for heatpumps in Europe by decile, based on the calibrated shareweights of a previous run
     L244.SubsectorInterpTo_bld_EUR <- L244.SubsectorInterpTo_bld_EUR %>%
       filter(subsector == unique(A44.subsector_interp_heatpump_EUR$subsector)) %>%
       select(-to.value) %>%
@@ -964,6 +964,12 @@ module_gcameurope_L244.building_det <- function(command, ...) {
       select(LEVEL2_DATA_NAMES[["SubsectorInterpTo"]])
 
     L244.SubsectorInterp_bld_EUR <- anti_join(L244.SubsectorInterp_bld_EUR, L244.SubsectorInterpTo_bld_EUR, by = c("region", "supplysector", "subsector"))
+
+    # The model applies an interpolation rule up to the period before to.year, so the final value is also written
+    # as the shareweight of to.year. It is held constant afterwards.
+    L244.SubsectorShrwt_bld_EUR <- L244.SubsectorInterpTo_bld_EUR %>%
+      mutate(year = to.year, share.weight = to.value) %>%
+      select(LEVEL2_DATA_NAMES[["SubsectorShrwt"]])
 
 
     # # Adjust interpolation rule to promote electricity penetration in developing economies
@@ -2579,9 +2585,9 @@ module_gcameurope_L244.building_det <- function(command, ...) {
         L244.SubsectorShrwt_bld_EUR %>%
           add_title("Subsector shareweights for building sector") %>%
           add_units("Unitless") %>%
-          add_comments("A44.subsector_shrwt_EUR written to all regions") %>%
+          add_comments("Final year of the heat pump interpolation rules") %>%
           add_legacy_name("L244.SubsectorShrwt_bld_EUR") %>%
-          add_precursors("gcam-europe/A44.subsector_shrwt_EUR", "common/GCAM_region_names", "L144.end_use_eff_EUR")  ->
+          add_precursors("gcam-europe/A44.subsector_interp_heatpump_EUR", "common/GCAM_region_names", "L144.end_use_eff_EUR")  ->
           L244.SubsectorShrwt_bld_EUR
       } else {
         missing_data() %>%
@@ -2630,7 +2636,8 @@ module_gcameurope_L244.building_det <- function(command, ...) {
           add_units("NA") %>%
           add_comments("A44.subsector_interp_EUR written to all regions") %>%
           add_legacy_name("L244.SubsectorInterpTo_bld_EUR") %>%
-          add_precursors("gcam-europe/A44.subsector_interp_EUR", "common/GCAM_region_names", "L144.end_use_eff_EUR")  ->
+          add_precursors("gcam-europe/A44.subsector_interp_EUR", "common/GCAM_region_names", "L144.end_use_eff_EUR",
+                         "gcam-europe/A44.subsector_interp_heatpump_EUR")  ->
           L244.SubsectorInterpTo_bld_EUR
       } else {
         missing_data() %>%

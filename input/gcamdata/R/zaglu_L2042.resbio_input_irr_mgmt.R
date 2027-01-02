@@ -98,7 +98,7 @@ module_aglu_L2042.resbio_input_irr_mgmt <- function(command, ...) {
     add_bio_res_params_For_Mill_Forest <- function(df, residueBiomassProduction = "biomass",
                                             harvestIndex = aglu.FOREST_HARVEST_INDEX, erosCtrl,
                                             massToEnergy = aglu.WOOD_ENERGY_CONTENT_GJKG, waterContent = aglu.WOOD_WATER_CONTENT) {
-      df %>% filter(GCAM_region_ID == 41) %>%
+      df %>%
         mutate(residue.biomass.production = residueBiomassProduction,
                mass.conversion = if_else(grepl("Hardwood",LT),aglu.AVG_WOOD_DENSITY_KGM3_HARDWOOD,aglu.AVG_WOOD_DENSITY_KGM3_SOFTWOOD),
                harvest.index = harvestIndex,
@@ -108,7 +108,8 @@ module_aglu_L2042.resbio_input_irr_mgmt <- function(command, ...) {
         left_join(L120.Rotation.Age, by = c("GCAM_region_ID","GLU","LT")) %>%
         mutate(rotation= if_else(is.na(rotation),35,rotation)) %>%
         left_join(L110.IO_Coefs_pulp %>% filter(year==MODEL_FINAL_BASE_YEAR) %>% select(-year), by= c("GCAM_region_ID")) %>%
-        mutate(IO=if_else(is.na(IO),1,IO),
+        # GCAM-Europe: regions without sawnwood production (Iceland) have IO = 0, which cannot be used as a divisor below
+        mutate(IO=if_else(is.na(IO) | IO == 0,1,IO),
                eros.ctrl = erosCtrl/rotation,
                harvest.index= harvest.index/IO) %>%
         group_by(GCAM_region_ID, GCAM_commodity, GLU,LT) %>%

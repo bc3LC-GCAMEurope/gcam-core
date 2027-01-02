@@ -46,6 +46,7 @@ module_gcameurope_L254.transportation_UCD <- function(command, ...) {
              FILE = "energy/A54.tranSubsector_logit_revised",
              FILE = "energy/A54.globaltranTech_retire_revised",
              FILE = "gcam-europe/A54.globaltranTech_shrwt_revised_EUR",
+             FILE = "gcam-europe/A54.globaltranTech_interp_revised_EUR",
              FILE=  "energy/A54.globaltranTech_interp_revised",
              FILE = "energy/A54.globaltech_passthru",
              FILE = "energy/A54.globaltech_passthru_revised",
@@ -89,7 +90,8 @@ module_gcameurope_L254.transportation_UCD <- function(command, ...) {
              "L254.PriceElasticity_trn_EUR",
              "L254.IncomeElasticity_trn_EUR",
              "L254.BaseService_trn_EUR",
-             "L254.StubTranTechShrwt_EUR"))
+             "L254.StubTranTechShrwt_EUR",
+             "L254.StubTranTechInterp_EUR"))
   } else if(command == driver.MAKE) {
 
     all_data <- list(...)[[1]]
@@ -112,6 +114,7 @@ module_gcameurope_L254.transportation_UCD <- function(command, ...) {
     A54.demand <- bind_rows(A54.demand,A54.demand_SSP1)
 
     A54.sector <- get_data(all_data, "energy/A54.sector",strip_attributes = TRUE)
+    A54.globaltranTech_interp_EUR <- get_data(all_data, "gcam-europe/A54.globaltranTech_interp_revised_EUR", strip_attributes = TRUE)
     #kbn 2019-10-11 Insert code to use revised versions for subsectors below
     Size_class_New <- get_data(all_data, "energy/mappings/UCD_size_class_revisions",strip_attributes = TRUE) %>%
       select(-UCD_region) %>%
@@ -674,6 +677,16 @@ module_gcameurope_L254.transportation_UCD <- function(command, ...) {
      L254.StubTranTechShrwt_EUR <- L254.StubTranTechShrwt_EUR_pre %>%
        semi_join(adj_sw, by = c("region", "supplysector", "tranSubsector", "stub.technology", "sce"))
 
+    # L254.StubTranTechInterp_EUR: rules that replace the global shareweight interpolation rules in Europe
+    # The global rules overwrite the shareweights above in the years between their from.year and to.year
+    L254.StubTranTechInterp_EUR <- L254.StubTranTechShrwt_EUR %>%
+      distinct(region, supplysector, tranSubsector, stub.technology, sce) %>%
+      inner_join(A54.globaltranTech_interp_EUR %>%
+                   set_years() %>%
+                   rename(stub.technology = tranTechnology),
+                 by = c("supplysector", "tranSubsector", "stub.technology")) %>%
+      select(all_of(c(LEVEL2_DATA_NAMES[["TranStubTechDeleteInterp"]], "sce")))
+
     # ===================================================
 
     L254.Supplysector_trn %>%
@@ -954,6 +967,14 @@ module_gcameurope_L254.transportation_UCD <- function(command, ...) {
                      "L154.loadfactor_R_trn_m_sz_tech_F_Y_EUR", "L154.in_EJ_R_trn_m_sz_tech_F_Yh_EUR") ->
       L254.StubTranTechShrwt_EUR
 
+    L254.StubTranTechInterp_EUR %>%
+      add_title("Shareweight interpolation rules that replace the global ones in EUR regions") %>%
+      add_units("NA") %>%
+      add_comments("The global rule is deleted so that the region-specific shareweights are used in all future years") %>%
+      add_legacy_name("L254.StubTranTechInterp_EUR") %>%
+      add_precursors("L254.StubTranTechShrwt_EUR", "gcam-europe/A54.globaltranTech_interp_revised_EUR") ->
+      L254.StubTranTechInterp_EUR
+
     return_data(L254.Supplysector_trn_EUR, L254.FinalEnergyKeyword_trn_EUR, L254.tranSubsectorLogit_EUR,
                 L254.tranSubsectorShrwt_EUR, L254.tranSubsectorShrwtFllt_EUR, L254.tranSubsectorInterp_EUR,
                 L254.tranSubsectorInterpTo_EUR, L254.tranSubsectorSpeed_EUR, L254.tranSubsectorSpeed_passthru_EUR,
@@ -962,7 +983,8 @@ module_gcameurope_L254.transportation_UCD <- function(command, ...) {
                 L254.StubTech_nonmotor_EUR, L254.StubTranTechCalInput_EUR, L254.StubTranTechLoadFactor_EUR,
                 L254.StubTranTechCost_EUR, L254.StubTranTechCoef_EUR, L254.StubTechCalInput_passthru_EUR,
                 L254.StubTechProd_nonmotor_EUR, L254.PerCapitaBased_trn_EUR, L254.PriceElasticity_trn_EUR,
-                L254.IncomeElasticity_trn_EUR, L254.BaseService_trn_EUR, L254.StubTechTrackCapital_EUR, L254.StubTranTechShrwt_EUR)
+                L254.IncomeElasticity_trn_EUR, L254.BaseService_trn_EUR, L254.StubTechTrackCapital_EUR, L254.StubTranTechShrwt_EUR,
+                L254.StubTranTechInterp_EUR)
   } else {
     stop("Unknown command")
   }

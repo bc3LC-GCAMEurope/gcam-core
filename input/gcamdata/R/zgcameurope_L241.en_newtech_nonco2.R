@@ -32,6 +32,9 @@ module_gcameurope_L241.en_newtech_nonco2 <- function(command, ...) {
              FILE = "emissions/A41.H2_globaltech_input_driver",
              "L111.nonghg_tgej_R_en_S_F_Yh_infered_combEF_AP_EUR",
              "L112.ghg_tgej_R_en_S_F_Yh_infered_combEF_AP_EUR",
+             "L201.en_pol_emissions_EUR",
+             "L201.nonghg_max_reduction_EUR",
+             "L201.nonghg_steepness_EUR",
              "L223.GlobalTechEff_elec"))
   } else if(command == driver.DECLARE_OUTPUTS) {
     return(c("L241.nonco2_tech_coeff_EUR",
@@ -52,11 +55,14 @@ module_gcameurope_L241.en_newtech_nonco2 <- function(command, ...) {
 
     L111.nonghg_tgej_R_en_S_F_Yh_infered_combEF_AP_EUR <- get_data(all_data, "L111.nonghg_tgej_R_en_S_F_Yh_infered_combEF_AP_EUR")
     L112.ghg_tgej_R_en_S_F_Yh_infered_combEF_AP_EUR <- get_data(all_data, "L112.ghg_tgej_R_en_S_F_Yh_infered_combEF_AP_EUR")
+    L201.en_pol_emissions_EUR <- get_data(all_data, "L201.en_pol_emissions_EUR", strip_attributes = TRUE)
+    L201.nonghg_max_reduction_EUR <- get_data(all_data, "L201.nonghg_max_reduction_EUR", strip_attributes = TRUE)
+    L201.nonghg_steepness_EUR <- get_data(all_data, "L201.nonghg_steepness_EUR", strip_attributes = TRUE)
     L223.GlobalTechEff_elec <- get_data(all_data, "L223.GlobalTechEff_elec")
 
     year <- value <- GCAM_region_ID <- supplysector <- subsector <- stub.technology <- Non.CO2 <-
       exception <- exception_tech <- may.be.historic <- region <- sector_tech_id <- region_eth <-
-      ethanol <- region_bio <- biodiesel <- emiss.coeff <- technology <- efficiency <- NULL  # silence package check notes
+      input.name <- ethanol <- region_bio <- biodiesel <- emiss.coeff <- technology <- efficiency <- NULL  # silence package check notes
 
     # make a complete mapping to be able to look up with sector + subsector + tech the
     # input name to use for an input-driver
@@ -294,6 +300,49 @@ module_gcameurope_L241.en_newtech_nonco2 <- function(command, ...) {
     ef_col_name <- "emiss.coeff"
     L241.nonco2_tech_coeff_EUR <- replace_outlier_EFs(L241.nonco2_tech_coeff_replace.outliers_EUR, to_group, names, ef_col_name)
 
+    # Hybrid ships do not operate in the base years, so they have no calibrated emissions. They burn the same fuel
+    # as the Liquids ships: use the final base year emission factors and the GDP controls of the Liquids ships.
+    # The outliers of these factors are already replaced in L111 and L112, so the rows are added after replace_outlier_EFs.
+    # all_energy_emissions_EUR.xml carries them; the SSP factors of L251 are only read in the SSP emission scenarios.
+    SHIP_SUBSECTORS <- c("Domestic Ship", "International Ship")
+
+    L201.en_pol_emissions_EUR %>%
+      filter(subsector %in% SHIP_SUBSECTORS, stub.technology == "Liquids") %>%
+      distinct(supplysector, subsector, stub.technology, input.name) ->
+      L241.ship_input_name
+
+    bind_rows(L111.nonghg_tgej_R_en_S_F_Yh_infered_combEF_AP_EUR,
+              L112.ghg_tgej_R_en_S_F_Yh_infered_combEF_AP_EUR) %>%
+      filter(subsector %in% SHIP_SUBSECTORS, stub.technology == "Liquids",
+             year == MODEL_FINAL_BASE_YEAR, value > 0) %>%
+      left_join_error_no_match(GCAM_region_names, by = "GCAM_region_ID") %>%
+      left_join_error_no_match(L241.ship_input_name, by = c("supplysector", "subsector", "stub.technology")) %>%
+      mutate(stub.technology = "Hybrid Liquids",
+             year = min(MODEL_FUTURE_YEARS),
+             emiss.coeff = signif(value, emissions.DIGITS_EMISSIONS)) %>%
+      select(region, Non.CO2, year, supplysector, subsector, stub.technology, emiss.coeff, input.name) %>%
+      rename_SO2(Emiss_A_regions, FALSE) ->
+      L241.hybrid_ship_coeff
+
+    # Only the gases with an emission factor get a control: GCAM stops when a gas has a control but no driver
+    # (countries without domestic ships).
+    copy_ship_control <- function(ctrl) {
+      ctrl %>%
+        filter(subsector %in% SHIP_SUBSECTORS, stub.technology == "Liquids") %>%
+        mutate(stub.technology = "Hybrid Liquids",
+               year = min(MODEL_FUTURE_YEARS)) %>%
+        semi_join(L241.hybrid_ship_coeff,
+                  by = c("region", "supplysector", "subsector", "stub.technology", "year", "Non.CO2"))
+    }
+
+    L241.nonco2_tech_coeff_EUR <- bind_rows(L241.nonco2_tech_coeff_EUR, L241.hybrid_ship_coeff)
+    L241.nonco2_max_reduction_EUR <- copy_ship_control(L201.nonghg_max_reduction_EUR) %>%
+      select(one_of(names(L241.nonco2_max_reduction_EUR))) %>%
+      bind_rows(L241.nonco2_max_reduction_EUR, .)
+    L241.nonco2_steepness_EUR <- copy_ship_control(L201.nonghg_steepness_EUR) %>%
+      select(one_of(names(L241.nonco2_steepness_EUR))) %>%
+      bind_rows(L241.nonco2_steepness_EUR, .)
+
     # ===================================================
 
     # Produce outputs
@@ -311,7 +360,8 @@ module_gcameurope_L241.en_newtech_nonco2 <- function(command, ...) {
                      "energy/A26.globaltech_input_driver",
                      "emissions/A41.H2_globaltech_input_driver",
                      "L111.nonghg_tgej_R_en_S_F_Yh_infered_combEF_AP_EUR",
-                     "L112.ghg_tgej_R_en_S_F_Yh_infered_combEF_AP_EUR")  ->
+                     "L112.ghg_tgej_R_en_S_F_Yh_infered_combEF_AP_EUR",
+                     "L201.en_pol_emissions_EUR")  ->
       L241.nonco2_tech_coeff_EUR
 
     L241.OutputEmissCoeff_elec_EUR %>%
@@ -339,7 +389,8 @@ module_gcameurope_L241.en_newtech_nonco2 <- function(command, ...) {
                      "gcam-europe/A51.max_reduction_EUR",
                      "gcam-europe/A51.steepness_EUR",
                      "L111.nonghg_tgej_R_en_S_F_Yh_infered_combEF_AP_EUR",
-                     "L112.ghg_tgej_R_en_S_F_Yh_infered_combEF_AP_EUR")  ->
+                     "L112.ghg_tgej_R_en_S_F_Yh_infered_combEF_AP_EUR",
+                     "L201.nonghg_max_reduction_EUR")  ->
       L241.nonco2_max_reduction_EUR
 
     L241.nonco2_steepness_EUR %>%
@@ -353,7 +404,8 @@ module_gcameurope_L241.en_newtech_nonco2 <- function(command, ...) {
                      "gcam-europe/A51.max_reduction_EUR",
                      "gcam-europe/A51.steepness_EUR",
                      "L111.nonghg_tgej_R_en_S_F_Yh_infered_combEF_AP_EUR",
-                     "L112.ghg_tgej_R_en_S_F_Yh_infered_combEF_AP_EUR")  ->
+                     "L112.ghg_tgej_R_en_S_F_Yh_infered_combEF_AP_EUR",
+                     "L201.nonghg_steepness_EUR")  ->
       L241.nonco2_steepness_EUR
 
     return_data(L241.nonco2_tech_coeff_EUR, L241.OutputEmissCoeff_elec_EUR,

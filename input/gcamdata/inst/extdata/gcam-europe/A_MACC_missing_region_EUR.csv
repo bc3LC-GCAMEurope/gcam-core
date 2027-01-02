@@ -1,0 +1,12 @@
+# File: A_MACC_missing_region_EUR.csv
+# Title: Regions whose marginal abatement cost curves are used where EPA has no curve
+# Units: NA
+# Comments: Only the largest gaps in Europe. The curves of region.alternative are copied to region for the given mac.control
+# Column types: ccc
+# ----------
+region,mac.control,region.alternative
+Turkey,Livestock,Greece
+Romania,Livestock,Hungary
+Serbia and Montenegro,Livestock,Hungary
+Romania,Natural Gas and Oil Systems,Hungary
+Ukraine,Landfilling of Solid Waste,Moldova

@@ -1,111 +1,784 @@
 # File:A44.subsector_interp_heatpump_EUR.csv
-# Title: Adust shareweights for Heatpumps in Europe (based on previous testing runs)
+# Title: Adjust shareweights for heat pumps in Europe by country; sector and decile
 # Units: NA
+# Comments: Based on the calibrated 2021 shareweights of an 8.11.4 Reference run. Blank to.value: constant at the 2021 value. Where the heat pump shareweight is below half of that of gas it converges to half of gas in 2050 (half of the largest of gas; biomass and coal where gas is below 0.05).
 # Column types: cccccinc
 # ----------
 region,supplysector,subsector,apply.to,from.year,to.year,to.value,interpolation.function
-Albania,comm heating EUR,water heat pump,share-weight,final-calibration-year,2030,,linear
-Austria,comm heating EUR,water heat pump,share-weight,final-calibration-year,2030,,linear
-Belgium,comm heating EUR,water heat pump,share-weight,final-calibration-year,2030,,linear
-Bosnia and Herzegovina,comm heating EUR,water heat pump,share-weight,final-calibration-year,2030,0.00501485,linear
-Bulgaria,comm heating EUR,water heat pump,share-weight,final-calibration-year,2030,,linear
-Croatia,comm heating EUR,water heat pump,share-weight,final-calibration-year,2030,,linear
-Cyprus,comm heating EUR,water heat pump,share-weight,final-calibration-year,2030,,linear
-Czech Republic,comm heating EUR,water heat pump,share-weight,final-calibration-year,2030,,linear
-Denmark,comm heating EUR,water heat pump,share-weight,final-calibration-year,2030,,linear
-Estonia,comm heating EUR,water heat pump,share-weight,final-calibration-year,2030,0.076634,linear
-Finland,comm heating EUR,water heat pump,share-weight,final-calibration-year,2030,,linear
-France,comm heating EUR,water heat pump,share-weight,final-calibration-year,2030,,linear
-Germany,comm heating EUR,water heat pump,share-weight,final-calibration-year,2030,,linear
-Greece,comm heating EUR,water heat pump,share-weight,final-calibration-year,2030,,linear
-Hungary,comm heating EUR,water heat pump,share-weight,final-calibration-year,2030,0.5,linear
-Iceland,comm heating EUR,water heat pump,share-weight,final-calibration-year,2030,,linear
-Ireland,comm heating EUR,water heat pump,share-weight,final-calibration-year,2030,,linear
-Italy,comm heating EUR,water heat pump,share-weight,final-calibration-year,2030,0.0437207,linear
-Latvia,comm heating EUR,water heat pump,share-weight,final-calibration-year,2030,,linear
-Lithuania,comm heating EUR,water heat pump,share-weight,final-calibration-year,2030,,linear
-Luxembourg,comm heating EUR,water heat pump,share-weight,final-calibration-year,2030,0.5,linear
-Macedonia,comm heating EUR,water heat pump,share-weight,final-calibration-year,2030,0.0295589,linear
-Malta,comm heating EUR,water heat pump,share-weight,final-calibration-year,2030,,linear
-Moldova,comm heating EUR,water heat pump,share-weight,final-calibration-year,2030,0.5,linear
-Netherlands,comm heating EUR,water heat pump,share-weight,final-calibration-year,2030,,linear
-Norway,comm heating EUR,water heat pump,share-weight,final-calibration-year,2030,,linear
-Poland,comm heating EUR,water heat pump,share-weight,final-calibration-year,2030,,linear
-Portugal,comm heating EUR,water heat pump,share-weight,final-calibration-year,2030,,linear
-Romania,comm heating EUR,water heat pump,share-weight,final-calibration-year,2030,0.5,linear
-Serbia and Montenegro,comm heating EUR,water heat pump,share-weight,final-calibration-year,2030,0.5,linear
-Slovakia,comm heating EUR,water heat pump,share-weight,final-calibration-year,2030,,linear
-Slovenia,comm heating EUR,water heat pump,share-weight,final-calibration-year,2030,0.0521625,linear
-Spain,comm heating EUR,water heat pump,share-weight,final-calibration-year,2030,,linear
-Sweden,comm heating EUR,water heat pump,share-weight,final-calibration-year,2030,0.01475165,linear
-Turkey,comm heating EUR,water heat pump,share-weight,final-calibration-year,2030,0.5,linear
-Albania,resid heating modern EUR,water heat pump,share-weight,final-calibration-year,2030,,linear
-Austria,resid heating modern EUR,water heat pump,share-weight,final-calibration-year,2030,,linear
-Belgium,resid heating modern EUR,water heat pump,share-weight,final-calibration-year,2030,,linear
-Bosnia and Herzegovina,resid heating modern EUR,water heat pump,share-weight,final-calibration-year,2030,,linear
-Bulgaria,resid heating modern EUR,water heat pump,share-weight,final-calibration-year,2030,,linear
-Croatia,resid heating modern EUR,water heat pump,share-weight,final-calibration-year,2030,,linear
-Cyprus,resid heating modern EUR,water heat pump,share-weight,final-calibration-year,2030,,linear
-Czech Republic,resid heating modern EUR,water heat pump,share-weight,final-calibration-year,2030,,linear
-Denmark,resid heating modern EUR,water heat pump,share-weight,final-calibration-year,2030,,linear
-Estonia,resid heating modern EUR,water heat pump,share-weight,final-calibration-year,2030,0.0120098,linear
-Finland,resid heating modern EUR,water heat pump,share-weight,final-calibration-year,2030,,linear
-France,resid heating modern EUR,water heat pump,share-weight,final-calibration-year,2030,,linear
-Germany,resid heating modern EUR,water heat pump,share-weight,final-calibration-year,2030,,linear
-Greece,resid heating modern EUR,water heat pump,share-weight,final-calibration-year,2030,,linear
-Hungary,resid heating modern EUR,water heat pump,share-weight,final-calibration-year,2030,0.5,linear
-Iceland,resid heating modern EUR,water heat pump,share-weight,final-calibration-year,2030,,linear
-Ireland,resid heating modern EUR,water heat pump,share-weight,final-calibration-year,2030,,linear
-Italy,resid heating modern EUR,water heat pump,share-weight,final-calibration-year,2030,0.5,linear
-Latvia,resid heating modern EUR,water heat pump,share-weight,final-calibration-year,2030,0.01575665,linear
-Lithuania,resid heating modern EUR,water heat pump,share-weight,final-calibration-year,2030,,linear
-Luxembourg,resid heating modern EUR,water heat pump,share-weight,final-calibration-year,2030,,linear
-Macedonia,resid heating modern EUR,water heat pump,share-weight,final-calibration-year,2030,1.64474E-05,linear
-Malta,resid heating modern EUR,water heat pump,share-weight,final-calibration-year,2030,,linear
-Moldova,resid heating modern EUR,water heat pump,share-weight,final-calibration-year,2030,0.0466743,linear
-Netherlands,resid heating modern EUR,water heat pump,share-weight,final-calibration-year,2030,,linear
-Norway,resid heating modern EUR,water heat pump,share-weight,final-calibration-year,2030,,linear
-Poland,resid heating modern EUR,water heat pump,share-weight,final-calibration-year,2030,,linear
-Portugal,resid heating modern EUR,water heat pump,share-weight,final-calibration-year,2030,,linear
-Romania,resid heating modern EUR,water heat pump,share-weight,final-calibration-year,2030,0.0750095,linear
-Serbia and Montenegro,resid heating modern EUR,water heat pump,share-weight,final-calibration-year,2030,0.05783,linear
-Slovakia,resid heating modern EUR,water heat pump,share-weight,final-calibration-year,2030,,linear
-Slovenia,resid heating modern EUR,water heat pump,share-weight,final-calibration-year,2030,,linear
-Spain,resid heating modern EUR,water heat pump,share-weight,final-calibration-year,2030,,linear
-Sweden,resid heating modern EUR,water heat pump,share-weight,final-calibration-year,2030,,linear
-Turkey,resid heating modern EUR,water heat pump,share-weight,final-calibration-year,2030,,linear
-Albania,resid hot water modern EUR,water heat pump,share-weight,final-calibration-year,2030,,linear
-Austria,resid hot water modern EUR,water heat pump,share-weight,final-calibration-year,2030,,linear
-Belgium,resid hot water modern EUR,water heat pump,share-weight,final-calibration-year,2030,,linear
-Bosnia and Herzegovina,resid hot water modern EUR,water heat pump,share-weight,final-calibration-year,2030,0.000465806,linear
-Bulgaria,resid hot water modern EUR,water heat pump,share-weight,final-calibration-year,2030,,linear
-Croatia,resid hot water modern EUR,water heat pump,share-weight,final-calibration-year,2030,,linear
-Cyprus,resid hot water modern EUR,water heat pump,share-weight,final-calibration-year,2030,,linear
-Czech Republic,resid hot water modern EUR,water heat pump,share-weight,final-calibration-year,2030,,linear
-Denmark,resid hot water modern EUR,water heat pump,share-weight,final-calibration-year,2030,,linear
-Estonia,resid hot water modern EUR,water heat pump,share-weight,final-calibration-year,2030,0.01692005,linear
-Finland,resid hot water modern EUR,water heat pump,share-weight,final-calibration-year,2030,,linear
-France,resid hot water modern EUR,water heat pump,share-weight,final-calibration-year,2030,,linear
-Germany,resid hot water modern EUR,water heat pump,share-weight,final-calibration-year,2030,,linear
-Greece,resid hot water modern EUR,water heat pump,share-weight,final-calibration-year,2030,,linear
-Hungary,resid hot water modern EUR,water heat pump,share-weight,final-calibration-year,2030,0.5,linear
-Iceland,resid hot water modern EUR,water heat pump,share-weight,final-calibration-year,2030,,linear
-Ireland,resid hot water modern EUR,water heat pump,share-weight,final-calibration-year,2030,,linear
-Italy,resid hot water modern EUR,water heat pump,share-weight,final-calibration-year,2030,0.5,linear
-Latvia,resid hot water modern EUR,water heat pump,share-weight,final-calibration-year,2030,0.0357442,linear
-Lithuania,resid hot water modern EUR,water heat pump,share-weight,final-calibration-year,2030,,linear
-Luxembourg,resid hot water modern EUR,water heat pump,share-weight,final-calibration-year,2030,,linear
-Macedonia,resid hot water modern EUR,water heat pump,share-weight,final-calibration-year,2030,,linear
-Malta,resid hot water modern EUR,water heat pump,share-weight,final-calibration-year,2030,,linear
-Moldova,resid hot water modern EUR,water heat pump,share-weight,final-calibration-year,2030,0.5,linear
-Netherlands,resid hot water modern EUR,water heat pump,share-weight,final-calibration-year,2030,,linear
-Norway,resid hot water modern EUR,water heat pump,share-weight,final-calibration-year,2030,,linear
-Poland,resid hot water modern EUR,water heat pump,share-weight,final-calibration-year,2030,,linear
-Portugal,resid hot water modern EUR,water heat pump,share-weight,final-calibration-year,2030,,linear
-Romania,resid hot water modern EUR,water heat pump,share-weight,final-calibration-year,2030,0.5,linear
-Serbia and Montenegro,resid hot water modern EUR,water heat pump,share-weight,final-calibration-year,2030,0.000198565,linear
-Slovakia,resid hot water modern EUR,water heat pump,share-weight,final-calibration-year,2030,,linear
-Slovenia,resid hot water modern EUR,water heat pump,share-weight,final-calibration-year,2030,,linear
-Spain,resid hot water modern EUR,water heat pump,share-weight,final-calibration-year,2030,,linear
-Sweden,resid hot water modern EUR,water heat pump,share-weight,final-calibration-year,2030,,linear
-Turkey,resid hot water modern EUR,water heat pump,share-weight,final-calibration-year,2030,0.5,linear
+Albania,comm heating EUR,water heat pump,share-weight,final-calibration-year,2050,,linear
+Austria,comm heating EUR,water heat pump,share-weight,final-calibration-year,2050,,linear
+Belgium,comm heating EUR,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Bosnia and Herzegovina,comm heating EUR,water heat pump,share-weight,final-calibration-year,2050,0.0256507,linear
+Bulgaria,comm heating EUR,water heat pump,share-weight,final-calibration-year,2050,,linear
+Croatia,comm heating EUR,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Cyprus,comm heating EUR,water heat pump,share-weight,final-calibration-year,2050,,linear
+Czech Republic,comm heating EUR,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Denmark,comm heating EUR,water heat pump,share-weight,final-calibration-year,2050,,linear
+Estonia,comm heating EUR,water heat pump,share-weight,final-calibration-year,2050,,linear
+Finland,comm heating EUR,water heat pump,share-weight,final-calibration-year,2050,,linear
+France,comm heating EUR,water heat pump,share-weight,final-calibration-year,2050,,linear
+Germany,comm heating EUR,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Greece,comm heating EUR,water heat pump,share-weight,final-calibration-year,2050,,linear
+Hungary,comm heating EUR,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Iceland,comm heating EUR,water heat pump,share-weight,final-calibration-year,2050,,linear
+Ireland,comm heating EUR,water heat pump,share-weight,final-calibration-year,2050,,linear
+Italy,comm heating EUR,water heat pump,share-weight,final-calibration-year,2050,,linear
+Latvia,comm heating EUR,water heat pump,share-weight,final-calibration-year,2050,0.219464,linear
+Lithuania,comm heating EUR,water heat pump,share-weight,final-calibration-year,2050,0.101355,linear
+Luxembourg,comm heating EUR,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Macedonia,comm heating EUR,water heat pump,share-weight,final-calibration-year,2050,,linear
+Malta,comm heating EUR,water heat pump,share-weight,final-calibration-year,2050,0.00231388,linear
+Moldova,comm heating EUR,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Netherlands,comm heating EUR,water heat pump,share-weight,final-calibration-year,2050,,linear
+Norway,comm heating EUR,water heat pump,share-weight,final-calibration-year,2050,,linear
+Poland,comm heating EUR,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Portugal,comm heating EUR,water heat pump,share-weight,final-calibration-year,2050,,linear
+Romania,comm heating EUR,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Serbia and Montenegro,comm heating EUR,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Slovakia,comm heating EUR,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Slovenia,comm heating EUR,water heat pump,share-weight,final-calibration-year,2050,0.04728,linear
+Spain,comm heating EUR,water heat pump,share-weight,final-calibration-year,2050,,linear
+Sweden,comm heating EUR,water heat pump,share-weight,final-calibration-year,2050,,linear
+Turkey,comm heating EUR,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+UK,comm heating EUR,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Ukraine,comm heating EUR,water heat pump,share-weight,final-calibration-year,2050,0.2677,linear
+Albania,resid heating modern EUR_d1,water heat pump,share-weight,final-calibration-year,2050,0.0319567,linear
+Albania,resid heating modern EUR_d2,water heat pump,share-weight,final-calibration-year,2050,0.0318959,linear
+Albania,resid heating modern EUR_d3,water heat pump,share-weight,final-calibration-year,2050,0.0264844,linear
+Albania,resid heating modern EUR_d4,water heat pump,share-weight,final-calibration-year,2050,0.030078,linear
+Albania,resid heating modern EUR_d5,water heat pump,share-weight,final-calibration-year,2050,0.0253602,linear
+Albania,resid heating modern EUR_d6,water heat pump,share-weight,final-calibration-year,2050,0.0241779,linear
+Albania,resid heating modern EUR_d7,water heat pump,share-weight,final-calibration-year,2050,0.0184888,linear
+Albania,resid heating modern EUR_d8,water heat pump,share-weight,final-calibration-year,2050,0.0175918,linear
+Albania,resid heating modern EUR_d9,water heat pump,share-weight,final-calibration-year,2050,0.0148316,linear
+Albania,resid heating modern EUR_d10,water heat pump,share-weight,final-calibration-year,2050,0.0125696,linear
+Austria,resid heating modern EUR_d1,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Austria,resid heating modern EUR_d2,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Austria,resid heating modern EUR_d3,water heat pump,share-weight,final-calibration-year,2050,0.167743,linear
+Austria,resid heating modern EUR_d4,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Austria,resid heating modern EUR_d5,water heat pump,share-weight,final-calibration-year,2050,,linear
+Austria,resid heating modern EUR_d6,water heat pump,share-weight,final-calibration-year,2050,,linear
+Austria,resid heating modern EUR_d7,water heat pump,share-weight,final-calibration-year,2050,,linear
+Austria,resid heating modern EUR_d8,water heat pump,share-weight,final-calibration-year,2050,,linear
+Austria,resid heating modern EUR_d9,water heat pump,share-weight,final-calibration-year,2050,,linear
+Austria,resid heating modern EUR_d10,water heat pump,share-weight,final-calibration-year,2050,,linear
+Belgium,resid heating modern EUR_d1,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Belgium,resid heating modern EUR_d2,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Belgium,resid heating modern EUR_d3,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Belgium,resid heating modern EUR_d4,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Belgium,resid heating modern EUR_d5,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Belgium,resid heating modern EUR_d6,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Belgium,resid heating modern EUR_d7,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Belgium,resid heating modern EUR_d8,water heat pump,share-weight,final-calibration-year,2050,,linear
+Belgium,resid heating modern EUR_d9,water heat pump,share-weight,final-calibration-year,2050,,linear
+Belgium,resid heating modern EUR_d10,water heat pump,share-weight,final-calibration-year,2050,,linear
+Bosnia and Herzegovina,resid heating modern EUR_d1,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Bosnia and Herzegovina,resid heating modern EUR_d2,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Bosnia and Herzegovina,resid heating modern EUR_d3,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Bosnia and Herzegovina,resid heating modern EUR_d4,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Bosnia and Herzegovina,resid heating modern EUR_d5,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Bosnia and Herzegovina,resid heating modern EUR_d6,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Bosnia and Herzegovina,resid heating modern EUR_d7,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Bosnia and Herzegovina,resid heating modern EUR_d8,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Bosnia and Herzegovina,resid heating modern EUR_d9,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Bosnia and Herzegovina,resid heating modern EUR_d10,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Bulgaria,resid heating modern EUR_d1,water heat pump,share-weight,final-calibration-year,2050,0.0360152,linear
+Bulgaria,resid heating modern EUR_d2,water heat pump,share-weight,final-calibration-year,2050,0.0273864,linear
+Bulgaria,resid heating modern EUR_d3,water heat pump,share-weight,final-calibration-year,2050,0.0250837,linear
+Bulgaria,resid heating modern EUR_d4,water heat pump,share-weight,final-calibration-year,2050,0.0464022,linear
+Bulgaria,resid heating modern EUR_d5,water heat pump,share-weight,final-calibration-year,2050,0.0302004,linear
+Bulgaria,resid heating modern EUR_d6,water heat pump,share-weight,final-calibration-year,2050,0.0296524,linear
+Bulgaria,resid heating modern EUR_d7,water heat pump,share-weight,final-calibration-year,2050,0.083753,linear
+Bulgaria,resid heating modern EUR_d8,water heat pump,share-weight,final-calibration-year,2050,0.0685615,linear
+Bulgaria,resid heating modern EUR_d9,water heat pump,share-weight,final-calibration-year,2050,0.140517,linear
+Bulgaria,resid heating modern EUR_d10,water heat pump,share-weight,final-calibration-year,2050,0.113038,linear
+Croatia,resid heating modern EUR_d1,water heat pump,share-weight,final-calibration-year,2050,0.067997,linear
+Croatia,resid heating modern EUR_d2,water heat pump,share-weight,final-calibration-year,2050,0.0745875,linear
+Croatia,resid heating modern EUR_d3,water heat pump,share-weight,final-calibration-year,2050,0.106058,linear
+Croatia,resid heating modern EUR_d4,water heat pump,share-weight,final-calibration-year,2050,0.113209,linear
+Croatia,resid heating modern EUR_d5,water heat pump,share-weight,final-calibration-year,2050,0.122368,linear
+Croatia,resid heating modern EUR_d6,water heat pump,share-weight,final-calibration-year,2050,0.155064,linear
+Croatia,resid heating modern EUR_d7,water heat pump,share-weight,final-calibration-year,2050,0.23227,linear
+Croatia,resid heating modern EUR_d8,water heat pump,share-weight,final-calibration-year,2050,0.247212,linear
+Croatia,resid heating modern EUR_d9,water heat pump,share-weight,final-calibration-year,2050,0.313484,linear
+Croatia,resid heating modern EUR_d10,water heat pump,share-weight,final-calibration-year,2050,,linear
+Cyprus,resid heating modern EUR_d1,water heat pump,share-weight,final-calibration-year,2050,0.0768455,linear
+Cyprus,resid heating modern EUR_d2,water heat pump,share-weight,final-calibration-year,2050,0.068331,linear
+Cyprus,resid heating modern EUR_d3,water heat pump,share-weight,final-calibration-year,2050,0.110477,linear
+Cyprus,resid heating modern EUR_d4,water heat pump,share-weight,final-calibration-year,2050,0.110148,linear
+Cyprus,resid heating modern EUR_d5,water heat pump,share-weight,final-calibration-year,2050,0.116862,linear
+Cyprus,resid heating modern EUR_d6,water heat pump,share-weight,final-calibration-year,2050,0.074814,linear
+Cyprus,resid heating modern EUR_d7,water heat pump,share-weight,final-calibration-year,2050,0.06383,linear
+Cyprus,resid heating modern EUR_d8,water heat pump,share-weight,final-calibration-year,2050,0.054365,linear
+Cyprus,resid heating modern EUR_d9,water heat pump,share-weight,final-calibration-year,2050,0.055912,linear
+Cyprus,resid heating modern EUR_d10,water heat pump,share-weight,final-calibration-year,2050,0.031345,linear
+Czech Republic,resid heating modern EUR_d1,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Czech Republic,resid heating modern EUR_d2,water heat pump,share-weight,final-calibration-year,2050,0.313238,linear
+Czech Republic,resid heating modern EUR_d3,water heat pump,share-weight,final-calibration-year,2050,,linear
+Czech Republic,resid heating modern EUR_d4,water heat pump,share-weight,final-calibration-year,2050,,linear
+Czech Republic,resid heating modern EUR_d5,water heat pump,share-weight,final-calibration-year,2050,,linear
+Czech Republic,resid heating modern EUR_d6,water heat pump,share-weight,final-calibration-year,2050,,linear
+Czech Republic,resid heating modern EUR_d7,water heat pump,share-weight,final-calibration-year,2050,,linear
+Czech Republic,resid heating modern EUR_d8,water heat pump,share-weight,final-calibration-year,2050,,linear
+Czech Republic,resid heating modern EUR_d9,water heat pump,share-weight,final-calibration-year,2050,,linear
+Czech Republic,resid heating modern EUR_d10,water heat pump,share-weight,final-calibration-year,2050,,linear
+Denmark,resid heating modern EUR_d1,water heat pump,share-weight,final-calibration-year,2050,,linear
+Denmark,resid heating modern EUR_d2,water heat pump,share-weight,final-calibration-year,2050,,linear
+Denmark,resid heating modern EUR_d3,water heat pump,share-weight,final-calibration-year,2050,,linear
+Denmark,resid heating modern EUR_d4,water heat pump,share-weight,final-calibration-year,2050,,linear
+Denmark,resid heating modern EUR_d5,water heat pump,share-weight,final-calibration-year,2050,,linear
+Denmark,resid heating modern EUR_d6,water heat pump,share-weight,final-calibration-year,2050,,linear
+Denmark,resid heating modern EUR_d7,water heat pump,share-weight,final-calibration-year,2050,,linear
+Denmark,resid heating modern EUR_d8,water heat pump,share-weight,final-calibration-year,2050,,linear
+Denmark,resid heating modern EUR_d9,water heat pump,share-weight,final-calibration-year,2050,,linear
+Denmark,resid heating modern EUR_d10,water heat pump,share-weight,final-calibration-year,2050,,linear
+Estonia,resid heating modern EUR_d1,water heat pump,share-weight,final-calibration-year,2050,,linear
+Estonia,resid heating modern EUR_d2,water heat pump,share-weight,final-calibration-year,2050,,linear
+Estonia,resid heating modern EUR_d3,water heat pump,share-weight,final-calibration-year,2050,,linear
+Estonia,resid heating modern EUR_d4,water heat pump,share-weight,final-calibration-year,2050,,linear
+Estonia,resid heating modern EUR_d5,water heat pump,share-weight,final-calibration-year,2050,,linear
+Estonia,resid heating modern EUR_d6,water heat pump,share-weight,final-calibration-year,2050,,linear
+Estonia,resid heating modern EUR_d7,water heat pump,share-weight,final-calibration-year,2050,,linear
+Estonia,resid heating modern EUR_d8,water heat pump,share-weight,final-calibration-year,2050,,linear
+Estonia,resid heating modern EUR_d9,water heat pump,share-weight,final-calibration-year,2050,,linear
+Estonia,resid heating modern EUR_d10,water heat pump,share-weight,final-calibration-year,2050,,linear
+Finland,resid heating modern EUR_d1,water heat pump,share-weight,final-calibration-year,2050,,linear
+Finland,resid heating modern EUR_d2,water heat pump,share-weight,final-calibration-year,2050,,linear
+Finland,resid heating modern EUR_d3,water heat pump,share-weight,final-calibration-year,2050,,linear
+Finland,resid heating modern EUR_d4,water heat pump,share-weight,final-calibration-year,2050,,linear
+Finland,resid heating modern EUR_d5,water heat pump,share-weight,final-calibration-year,2050,,linear
+Finland,resid heating modern EUR_d6,water heat pump,share-weight,final-calibration-year,2050,,linear
+Finland,resid heating modern EUR_d7,water heat pump,share-weight,final-calibration-year,2050,,linear
+Finland,resid heating modern EUR_d8,water heat pump,share-weight,final-calibration-year,2050,,linear
+Finland,resid heating modern EUR_d9,water heat pump,share-weight,final-calibration-year,2050,,linear
+Finland,resid heating modern EUR_d10,water heat pump,share-weight,final-calibration-year,2050,,linear
+France,resid heating modern EUR_d1,water heat pump,share-weight,final-calibration-year,2050,,linear
+France,resid heating modern EUR_d2,water heat pump,share-weight,final-calibration-year,2050,,linear
+France,resid heating modern EUR_d3,water heat pump,share-weight,final-calibration-year,2050,,linear
+France,resid heating modern EUR_d4,water heat pump,share-weight,final-calibration-year,2050,,linear
+France,resid heating modern EUR_d5,water heat pump,share-weight,final-calibration-year,2050,,linear
+France,resid heating modern EUR_d6,water heat pump,share-weight,final-calibration-year,2050,,linear
+France,resid heating modern EUR_d7,water heat pump,share-weight,final-calibration-year,2050,,linear
+France,resid heating modern EUR_d8,water heat pump,share-weight,final-calibration-year,2050,,linear
+France,resid heating modern EUR_d9,water heat pump,share-weight,final-calibration-year,2050,,linear
+France,resid heating modern EUR_d10,water heat pump,share-weight,final-calibration-year,2050,,linear
+Germany,resid heating modern EUR_d1,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Germany,resid heating modern EUR_d2,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Germany,resid heating modern EUR_d3,water heat pump,share-weight,final-calibration-year,2050,,linear
+Germany,resid heating modern EUR_d4,water heat pump,share-weight,final-calibration-year,2050,,linear
+Germany,resid heating modern EUR_d5,water heat pump,share-weight,final-calibration-year,2050,,linear
+Germany,resid heating modern EUR_d6,water heat pump,share-weight,final-calibration-year,2050,,linear
+Germany,resid heating modern EUR_d7,water heat pump,share-weight,final-calibration-year,2050,,linear
+Germany,resid heating modern EUR_d8,water heat pump,share-weight,final-calibration-year,2050,,linear
+Germany,resid heating modern EUR_d9,water heat pump,share-weight,final-calibration-year,2050,,linear
+Germany,resid heating modern EUR_d10,water heat pump,share-weight,final-calibration-year,2050,,linear
+Greece,resid heating modern EUR_d1,water heat pump,share-weight,final-calibration-year,2050,0.109435,linear
+Greece,resid heating modern EUR_d2,water heat pump,share-weight,final-calibration-year,2050,0.0992845,linear
+Greece,resid heating modern EUR_d3,water heat pump,share-weight,final-calibration-year,2050,0.076783,linear
+Greece,resid heating modern EUR_d4,water heat pump,share-weight,final-calibration-year,2050,0.081664,linear
+Greece,resid heating modern EUR_d5,water heat pump,share-weight,final-calibration-year,2050,0.0871155,linear
+Greece,resid heating modern EUR_d6,water heat pump,share-weight,final-calibration-year,2050,0.0800025,linear
+Greece,resid heating modern EUR_d7,water heat pump,share-weight,final-calibration-year,2050,,linear
+Greece,resid heating modern EUR_d8,water heat pump,share-weight,final-calibration-year,2050,,linear
+Greece,resid heating modern EUR_d9,water heat pump,share-weight,final-calibration-year,2050,,linear
+Greece,resid heating modern EUR_d10,water heat pump,share-weight,final-calibration-year,2050,,linear
+Hungary,resid heating modern EUR_d1,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Hungary,resid heating modern EUR_d2,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Hungary,resid heating modern EUR_d3,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Hungary,resid heating modern EUR_d4,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Hungary,resid heating modern EUR_d5,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Hungary,resid heating modern EUR_d6,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Hungary,resid heating modern EUR_d7,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Hungary,resid heating modern EUR_d8,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Hungary,resid heating modern EUR_d9,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Hungary,resid heating modern EUR_d10,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Iceland,resid heating modern EUR_d1,water heat pump,share-weight,final-calibration-year,2050,,linear
+Iceland,resid heating modern EUR_d2,water heat pump,share-weight,final-calibration-year,2050,,linear
+Iceland,resid heating modern EUR_d3,water heat pump,share-weight,final-calibration-year,2050,,linear
+Iceland,resid heating modern EUR_d4,water heat pump,share-weight,final-calibration-year,2050,,linear
+Iceland,resid heating modern EUR_d5,water heat pump,share-weight,final-calibration-year,2050,,linear
+Iceland,resid heating modern EUR_d6,water heat pump,share-weight,final-calibration-year,2050,,linear
+Iceland,resid heating modern EUR_d7,water heat pump,share-weight,final-calibration-year,2050,,linear
+Iceland,resid heating modern EUR_d8,water heat pump,share-weight,final-calibration-year,2050,,linear
+Iceland,resid heating modern EUR_d9,water heat pump,share-weight,final-calibration-year,2050,,linear
+Iceland,resid heating modern EUR_d10,water heat pump,share-weight,final-calibration-year,2050,,linear
+Ireland,resid heating modern EUR_d1,water heat pump,share-weight,final-calibration-year,2050,0.0539675,linear
+Ireland,resid heating modern EUR_d2,water heat pump,share-weight,final-calibration-year,2050,0.051718,linear
+Ireland,resid heating modern EUR_d3,water heat pump,share-weight,final-calibration-year,2050,0.058039,linear
+Ireland,resid heating modern EUR_d4,water heat pump,share-weight,final-calibration-year,2050,0.075144,linear
+Ireland,resid heating modern EUR_d5,water heat pump,share-weight,final-calibration-year,2050,,linear
+Ireland,resid heating modern EUR_d6,water heat pump,share-weight,final-calibration-year,2050,,linear
+Ireland,resid heating modern EUR_d7,water heat pump,share-weight,final-calibration-year,2050,,linear
+Ireland,resid heating modern EUR_d8,water heat pump,share-weight,final-calibration-year,2050,,linear
+Ireland,resid heating modern EUR_d9,water heat pump,share-weight,final-calibration-year,2050,,linear
+Ireland,resid heating modern EUR_d10,water heat pump,share-weight,final-calibration-year,2050,,linear
+Italy,resid heating modern EUR_d1,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Italy,resid heating modern EUR_d2,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Italy,resid heating modern EUR_d3,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Italy,resid heating modern EUR_d4,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Italy,resid heating modern EUR_d5,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Italy,resid heating modern EUR_d6,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Italy,resid heating modern EUR_d7,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Italy,resid heating modern EUR_d8,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Italy,resid heating modern EUR_d9,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Italy,resid heating modern EUR_d10,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Latvia,resid heating modern EUR_d1,water heat pump,share-weight,final-calibration-year,2050,0.0302468,linear
+Latvia,resid heating modern EUR_d2,water heat pump,share-weight,final-calibration-year,2050,0.0373138,linear
+Latvia,resid heating modern EUR_d3,water heat pump,share-weight,final-calibration-year,2050,0.0460792,linear
+Latvia,resid heating modern EUR_d4,water heat pump,share-weight,final-calibration-year,2050,0.051946,linear
+Latvia,resid heating modern EUR_d5,water heat pump,share-weight,final-calibration-year,2050,0.0494207,linear
+Latvia,resid heating modern EUR_d6,water heat pump,share-weight,final-calibration-year,2050,0.0403407,linear
+Latvia,resid heating modern EUR_d7,water heat pump,share-weight,final-calibration-year,2050,0.0624175,linear
+Latvia,resid heating modern EUR_d8,water heat pump,share-weight,final-calibration-year,2050,0.0449727,linear
+Latvia,resid heating modern EUR_d9,water heat pump,share-weight,final-calibration-year,2050,0.0752585,linear
+Latvia,resid heating modern EUR_d10,water heat pump,share-weight,final-calibration-year,2050,0.0647135,linear
+Lithuania,resid heating modern EUR_d1,water heat pump,share-weight,final-calibration-year,2050,,linear
+Lithuania,resid heating modern EUR_d2,water heat pump,share-weight,final-calibration-year,2050,,linear
+Lithuania,resid heating modern EUR_d3,water heat pump,share-weight,final-calibration-year,2050,,linear
+Lithuania,resid heating modern EUR_d4,water heat pump,share-weight,final-calibration-year,2050,,linear
+Lithuania,resid heating modern EUR_d5,water heat pump,share-weight,final-calibration-year,2050,,linear
+Lithuania,resid heating modern EUR_d6,water heat pump,share-weight,final-calibration-year,2050,,linear
+Lithuania,resid heating modern EUR_d7,water heat pump,share-weight,final-calibration-year,2050,,linear
+Lithuania,resid heating modern EUR_d8,water heat pump,share-weight,final-calibration-year,2050,,linear
+Lithuania,resid heating modern EUR_d9,water heat pump,share-weight,final-calibration-year,2050,,linear
+Lithuania,resid heating modern EUR_d10,water heat pump,share-weight,final-calibration-year,2050,,linear
+Luxembourg,resid heating modern EUR_d1,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Luxembourg,resid heating modern EUR_d2,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Luxembourg,resid heating modern EUR_d3,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Luxembourg,resid heating modern EUR_d4,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Luxembourg,resid heating modern EUR_d5,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Luxembourg,resid heating modern EUR_d6,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Luxembourg,resid heating modern EUR_d7,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Luxembourg,resid heating modern EUR_d8,water heat pump,share-weight,final-calibration-year,2050,,linear
+Luxembourg,resid heating modern EUR_d9,water heat pump,share-weight,final-calibration-year,2050,,linear
+Luxembourg,resid heating modern EUR_d10,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Macedonia,resid heating modern EUR_d1,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Macedonia,resid heating modern EUR_d2,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Macedonia,resid heating modern EUR_d3,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Macedonia,resid heating modern EUR_d4,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Macedonia,resid heating modern EUR_d5,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Macedonia,resid heating modern EUR_d6,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Macedonia,resid heating modern EUR_d7,water heat pump,share-weight,final-calibration-year,2050,0.065141,linear
+Macedonia,resid heating modern EUR_d8,water heat pump,share-weight,final-calibration-year,2050,0.061973,linear
+Macedonia,resid heating modern EUR_d9,water heat pump,share-weight,final-calibration-year,2050,0.052259,linear
+Macedonia,resid heating modern EUR_d10,water heat pump,share-weight,final-calibration-year,2050,0.0442935,linear
+Malta,resid heating modern EUR_d1,water heat pump,share-weight,final-calibration-year,2050,0.00123144,linear
+Malta,resid heating modern EUR_d2,water heat pump,share-weight,final-calibration-year,2050,0.00534765,linear
+Malta,resid heating modern EUR_d3,water heat pump,share-weight,final-calibration-year,2050,0.00165001,linear
+Malta,resid heating modern EUR_d4,water heat pump,share-weight,final-calibration-year,2050,0.00746245,linear
+Malta,resid heating modern EUR_d5,water heat pump,share-weight,final-calibration-year,2050,0.00120958,linear
+Malta,resid heating modern EUR_d6,water heat pump,share-weight,final-calibration-year,2050,0.00120702,linear
+Malta,resid heating modern EUR_d7,water heat pump,share-weight,final-calibration-year,2050,0.00535995,linear
+Malta,resid heating modern EUR_d8,water heat pump,share-weight,final-calibration-year,2050,0.0035643,linear
+Malta,resid heating modern EUR_d9,water heat pump,share-weight,final-calibration-year,2050,0.00101155,linear
+Malta,resid heating modern EUR_d10,water heat pump,share-weight,final-calibration-year,2050,0.0168881,linear
+Moldova,resid heating modern EUR_d1,water heat pump,share-weight,final-calibration-year,2050,0.0556,linear
+Moldova,resid heating modern EUR_d2,water heat pump,share-weight,final-calibration-year,2050,0.0422787,linear
+Moldova,resid heating modern EUR_d3,water heat pump,share-weight,final-calibration-year,2050,0.038736,linear
+Moldova,resid heating modern EUR_d4,water heat pump,share-weight,final-calibration-year,2050,0.0716315,linear
+Moldova,resid heating modern EUR_d5,water heat pump,share-weight,final-calibration-year,2050,0.0466166,linear
+Moldova,resid heating modern EUR_d6,water heat pump,share-weight,final-calibration-year,2050,0.0457868,linear
+Moldova,resid heating modern EUR_d7,water heat pump,share-weight,final-calibration-year,2050,0.129318,linear
+Moldova,resid heating modern EUR_d8,water heat pump,share-weight,final-calibration-year,2050,0.105866,linear
+Moldova,resid heating modern EUR_d9,water heat pump,share-weight,final-calibration-year,2050,0.216943,linear
+Moldova,resid heating modern EUR_d10,water heat pump,share-weight,final-calibration-year,2050,0.342082,linear
+Netherlands,resid heating modern EUR_d1,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Netherlands,resid heating modern EUR_d2,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Netherlands,resid heating modern EUR_d3,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Netherlands,resid heating modern EUR_d4,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Netherlands,resid heating modern EUR_d5,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Netherlands,resid heating modern EUR_d6,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Netherlands,resid heating modern EUR_d7,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Netherlands,resid heating modern EUR_d8,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Netherlands,resid heating modern EUR_d9,water heat pump,share-weight,final-calibration-year,2050,,linear
+Netherlands,resid heating modern EUR_d10,water heat pump,share-weight,final-calibration-year,2050,,linear
+Norway,resid heating modern EUR_d1,water heat pump,share-weight,final-calibration-year,2050,,linear
+Norway,resid heating modern EUR_d2,water heat pump,share-weight,final-calibration-year,2050,,linear
+Norway,resid heating modern EUR_d3,water heat pump,share-weight,final-calibration-year,2050,,linear
+Norway,resid heating modern EUR_d4,water heat pump,share-weight,final-calibration-year,2050,,linear
+Norway,resid heating modern EUR_d5,water heat pump,share-weight,final-calibration-year,2050,,linear
+Norway,resid heating modern EUR_d6,water heat pump,share-weight,final-calibration-year,2050,,linear
+Norway,resid heating modern EUR_d7,water heat pump,share-weight,final-calibration-year,2050,,linear
+Norway,resid heating modern EUR_d8,water heat pump,share-weight,final-calibration-year,2050,,linear
+Norway,resid heating modern EUR_d9,water heat pump,share-weight,final-calibration-year,2050,,linear
+Norway,resid heating modern EUR_d10,water heat pump,share-weight,final-calibration-year,2050,,linear
+Poland,resid heating modern EUR_d1,water heat pump,share-weight,final-calibration-year,2050,0.245718,linear
+Poland,resid heating modern EUR_d2,water heat pump,share-weight,final-calibration-year,2050,0.237889,linear
+Poland,resid heating modern EUR_d3,water heat pump,share-weight,final-calibration-year,2050,0.169258,linear
+Poland,resid heating modern EUR_d4,water heat pump,share-weight,final-calibration-year,2050,0.136058,linear
+Poland,resid heating modern EUR_d5,water heat pump,share-weight,final-calibration-year,2050,,linear
+Poland,resid heating modern EUR_d6,water heat pump,share-weight,final-calibration-year,2050,,linear
+Poland,resid heating modern EUR_d7,water heat pump,share-weight,final-calibration-year,2050,,linear
+Poland,resid heating modern EUR_d8,water heat pump,share-weight,final-calibration-year,2050,,linear
+Poland,resid heating modern EUR_d9,water heat pump,share-weight,final-calibration-year,2050,,linear
+Poland,resid heating modern EUR_d10,water heat pump,share-weight,final-calibration-year,2050,,linear
+Portugal,resid heating modern EUR_d1,water heat pump,share-weight,final-calibration-year,2050,0.07812,linear
+Portugal,resid heating modern EUR_d2,water heat pump,share-weight,final-calibration-year,2050,0.101844,linear
+Portugal,resid heating modern EUR_d3,water heat pump,share-weight,final-calibration-year,2050,0.112406,linear
+Portugal,resid heating modern EUR_d4,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Portugal,resid heating modern EUR_d5,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Portugal,resid heating modern EUR_d6,water heat pump,share-weight,final-calibration-year,2050,0.0965365,linear
+Portugal,resid heating modern EUR_d7,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Portugal,resid heating modern EUR_d8,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Portugal,resid heating modern EUR_d9,water heat pump,share-weight,final-calibration-year,2050,0.124284,linear
+Portugal,resid heating modern EUR_d10,water heat pump,share-weight,final-calibration-year,2050,0.087697,linear
+Romania,resid heating modern EUR_d1,water heat pump,share-weight,final-calibration-year,2050,0.252411,linear
+Romania,resid heating modern EUR_d2,water heat pump,share-weight,final-calibration-year,2050,0.137001,linear
+Romania,resid heating modern EUR_d3,water heat pump,share-weight,final-calibration-year,2050,0.176274,linear
+Romania,resid heating modern EUR_d4,water heat pump,share-weight,final-calibration-year,2050,0.180792,linear
+Romania,resid heating modern EUR_d5,water heat pump,share-weight,final-calibration-year,2050,0.19607,linear
+Romania,resid heating modern EUR_d6,water heat pump,share-weight,final-calibration-year,2050,0.159704,linear
+Romania,resid heating modern EUR_d7,water heat pump,share-weight,final-calibration-year,2050,0.263982,linear
+Romania,resid heating modern EUR_d8,water heat pump,share-weight,final-calibration-year,2050,0.277672,linear
+Romania,resid heating modern EUR_d9,water heat pump,share-weight,final-calibration-year,2050,0.280372,linear
+Romania,resid heating modern EUR_d10,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Serbia and Montenegro,resid heating modern EUR_d1,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Serbia and Montenegro,resid heating modern EUR_d2,water heat pump,share-weight,final-calibration-year,2050,0.0264509,linear
+Serbia and Montenegro,resid heating modern EUR_d3,water heat pump,share-weight,final-calibration-year,2050,0.0376102,linear
+Serbia and Montenegro,resid heating modern EUR_d4,water heat pump,share-weight,final-calibration-year,2050,0.0401478,linear
+Serbia and Montenegro,resid heating modern EUR_d5,water heat pump,share-weight,final-calibration-year,2050,0.0433943,linear
+Serbia and Montenegro,resid heating modern EUR_d6,water heat pump,share-weight,final-calibration-year,2050,0.0549885,linear
+Serbia and Montenegro,resid heating modern EUR_d7,water heat pump,share-weight,final-calibration-year,2050,0.08237,linear
+Serbia and Montenegro,resid heating modern EUR_d8,water heat pump,share-weight,final-calibration-year,2050,0.087672,linear
+Serbia and Montenegro,resid heating modern EUR_d9,water heat pump,share-weight,final-calibration-year,2050,0.111168,linear
+Serbia and Montenegro,resid heating modern EUR_d10,water heat pump,share-weight,final-calibration-year,2050,0.140376,linear
+Slovakia,resid heating modern EUR_d1,water heat pump,share-weight,final-calibration-year,2050,0.23845,linear
+Slovakia,resid heating modern EUR_d2,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Slovakia,resid heating modern EUR_d3,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Slovakia,resid heating modern EUR_d4,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Slovakia,resid heating modern EUR_d5,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Slovakia,resid heating modern EUR_d6,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Slovakia,resid heating modern EUR_d7,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Slovakia,resid heating modern EUR_d8,water heat pump,share-weight,final-calibration-year,2050,,linear
+Slovakia,resid heating modern EUR_d9,water heat pump,share-weight,final-calibration-year,2050,,linear
+Slovakia,resid heating modern EUR_d10,water heat pump,share-weight,final-calibration-year,2050,,linear
+Slovenia,resid heating modern EUR_d1,water heat pump,share-weight,final-calibration-year,2050,0.0400961,linear
+Slovenia,resid heating modern EUR_d2,water heat pump,share-weight,final-calibration-year,2050,0.0377732,linear
+Slovenia,resid heating modern EUR_d3,water heat pump,share-weight,final-calibration-year,2050,0.0530525,linear
+Slovenia,resid heating modern EUR_d4,water heat pump,share-weight,final-calibration-year,2050,0.053833,linear
+Slovenia,resid heating modern EUR_d5,water heat pump,share-weight,final-calibration-year,2050,,linear
+Slovenia,resid heating modern EUR_d6,water heat pump,share-weight,final-calibration-year,2050,,linear
+Slovenia,resid heating modern EUR_d7,water heat pump,share-weight,final-calibration-year,2050,,linear
+Slovenia,resid heating modern EUR_d8,water heat pump,share-weight,final-calibration-year,2050,,linear
+Slovenia,resid heating modern EUR_d9,water heat pump,share-weight,final-calibration-year,2050,,linear
+Slovenia,resid heating modern EUR_d10,water heat pump,share-weight,final-calibration-year,2050,,linear
+Spain,resid heating modern EUR_d1,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Spain,resid heating modern EUR_d2,water heat pump,share-weight,final-calibration-year,2050,0.359904,linear
+Spain,resid heating modern EUR_d3,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Spain,resid heating modern EUR_d4,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Spain,resid heating modern EUR_d5,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Spain,resid heating modern EUR_d6,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Spain,resid heating modern EUR_d7,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Spain,resid heating modern EUR_d8,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Spain,resid heating modern EUR_d9,water heat pump,share-weight,final-calibration-year,2050,,linear
+Spain,resid heating modern EUR_d10,water heat pump,share-weight,final-calibration-year,2050,,linear
+Sweden,resid heating modern EUR_d1,water heat pump,share-weight,final-calibration-year,2050,,linear
+Sweden,resid heating modern EUR_d2,water heat pump,share-weight,final-calibration-year,2050,,linear
+Sweden,resid heating modern EUR_d3,water heat pump,share-weight,final-calibration-year,2050,,linear
+Sweden,resid heating modern EUR_d4,water heat pump,share-weight,final-calibration-year,2050,,linear
+Sweden,resid heating modern EUR_d5,water heat pump,share-weight,final-calibration-year,2050,,linear
+Sweden,resid heating modern EUR_d6,water heat pump,share-weight,final-calibration-year,2050,,linear
+Sweden,resid heating modern EUR_d7,water heat pump,share-weight,final-calibration-year,2050,,linear
+Sweden,resid heating modern EUR_d8,water heat pump,share-weight,final-calibration-year,2050,,linear
+Sweden,resid heating modern EUR_d9,water heat pump,share-weight,final-calibration-year,2050,,linear
+Sweden,resid heating modern EUR_d10,water heat pump,share-weight,final-calibration-year,2050,,linear
+Turkey,resid heating modern EUR_d1,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Turkey,resid heating modern EUR_d2,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Turkey,resid heating modern EUR_d3,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Turkey,resid heating modern EUR_d4,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Turkey,resid heating modern EUR_d5,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Turkey,resid heating modern EUR_d6,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Turkey,resid heating modern EUR_d7,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Turkey,resid heating modern EUR_d8,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Turkey,resid heating modern EUR_d9,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Turkey,resid heating modern EUR_d10,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+UK,resid heating modern EUR_d1,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+UK,resid heating modern EUR_d2,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+UK,resid heating modern EUR_d3,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+UK,resid heating modern EUR_d4,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+UK,resid heating modern EUR_d5,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+UK,resid heating modern EUR_d6,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+UK,resid heating modern EUR_d7,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+UK,resid heating modern EUR_d8,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+UK,resid heating modern EUR_d9,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+UK,resid heating modern EUR_d10,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Ukraine,resid heating modern EUR_d1,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Ukraine,resid heating modern EUR_d2,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Ukraine,resid heating modern EUR_d3,water heat pump,share-weight,final-calibration-year,2050,0.436534,linear
+Ukraine,resid heating modern EUR_d4,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Ukraine,resid heating modern EUR_d5,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Ukraine,resid heating modern EUR_d6,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Ukraine,resid heating modern EUR_d7,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Ukraine,resid heating modern EUR_d8,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Ukraine,resid heating modern EUR_d9,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Ukraine,resid heating modern EUR_d10,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Albania,resid hot water modern EUR_d1,water heat pump,share-weight,final-calibration-year,2050,0.0218684,linear
+Albania,resid hot water modern EUR_d2,water heat pump,share-weight,final-calibration-year,2050,0.0218258,linear
+Albania,resid hot water modern EUR_d3,water heat pump,share-weight,final-calibration-year,2050,0.0181289,linear
+Albania,resid hot water modern EUR_d4,water heat pump,share-weight,final-calibration-year,2050,0.0205836,linear
+Albania,resid hot water modern EUR_d5,water heat pump,share-weight,final-calibration-year,2050,0.0173612,linear
+Albania,resid hot water modern EUR_d6,water heat pump,share-weight,final-calibration-year,2050,0.0165448,linear
+Albania,resid hot water modern EUR_d7,water heat pump,share-weight,final-calibration-year,2050,0.0126462,linear
+Albania,resid hot water modern EUR_d8,water heat pump,share-weight,final-calibration-year,2050,0.0120348,linear
+Albania,resid hot water modern EUR_d9,water heat pump,share-weight,final-calibration-year,2050,,linear
+Albania,resid hot water modern EUR_d10,water heat pump,share-weight,final-calibration-year,2050,,linear
+Austria,resid hot water modern EUR_d1,water heat pump,share-weight,final-calibration-year,2050,,linear
+Austria,resid hot water modern EUR_d2,water heat pump,share-weight,final-calibration-year,2050,,linear
+Austria,resid hot water modern EUR_d3,water heat pump,share-weight,final-calibration-year,2050,,linear
+Austria,resid hot water modern EUR_d4,water heat pump,share-weight,final-calibration-year,2050,,linear
+Austria,resid hot water modern EUR_d5,water heat pump,share-weight,final-calibration-year,2050,,linear
+Austria,resid hot water modern EUR_d6,water heat pump,share-weight,final-calibration-year,2050,,linear
+Austria,resid hot water modern EUR_d7,water heat pump,share-weight,final-calibration-year,2050,,linear
+Austria,resid hot water modern EUR_d8,water heat pump,share-weight,final-calibration-year,2050,,linear
+Austria,resid hot water modern EUR_d9,water heat pump,share-weight,final-calibration-year,2050,,linear
+Austria,resid hot water modern EUR_d10,water heat pump,share-weight,final-calibration-year,2050,,linear
+Belgium,resid hot water modern EUR_d1,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Belgium,resid hot water modern EUR_d2,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Belgium,resid hot water modern EUR_d3,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Belgium,resid hot water modern EUR_d4,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Belgium,resid hot water modern EUR_d5,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Belgium,resid hot water modern EUR_d6,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Belgium,resid hot water modern EUR_d7,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Belgium,resid hot water modern EUR_d8,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Belgium,resid hot water modern EUR_d9,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Belgium,resid hot water modern EUR_d10,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Bosnia and Herzegovina,resid hot water modern EUR_d1,water heat pump,share-weight,final-calibration-year,2050,0.00646165,linear
+Bosnia and Herzegovina,resid hot water modern EUR_d2,water heat pump,share-weight,final-calibration-year,2050,0.00643975,linear
+Bosnia and Herzegovina,resid hot water modern EUR_d3,water heat pump,share-weight,final-calibration-year,2050,0.00535325,linear
+Bosnia and Herzegovina,resid hot water modern EUR_d4,water heat pump,share-weight,final-calibration-year,2050,0.0060781,linear
+Bosnia and Herzegovina,resid hot water modern EUR_d5,water heat pump,share-weight,final-calibration-year,2050,0.0051255,linear
+Bosnia and Herzegovina,resid hot water modern EUR_d6,water heat pump,share-weight,final-calibration-year,2050,0.00487948,linear
+Bosnia and Herzegovina,resid hot water modern EUR_d7,water heat pump,share-weight,final-calibration-year,2050,0.00373142,linear
+Bosnia and Herzegovina,resid hot water modern EUR_d8,water heat pump,share-weight,final-calibration-year,2050,0.0035497,linear
+Bosnia and Herzegovina,resid hot water modern EUR_d9,water heat pump,share-weight,final-calibration-year,2050,0.00300632,linear
+Bosnia and Herzegovina,resid hot water modern EUR_d10,water heat pump,share-weight,final-calibration-year,2050,0.0032139,linear
+Bulgaria,resid hot water modern EUR_d1,water heat pump,share-weight,final-calibration-year,2050,0.00287608,linear
+Bulgaria,resid hot water modern EUR_d2,water heat pump,share-weight,final-calibration-year,2050,0.00297126,linear
+Bulgaria,resid hot water modern EUR_d3,water heat pump,share-weight,final-calibration-year,2050,0.00309746,linear
+Bulgaria,resid hot water modern EUR_d4,water heat pump,share-weight,final-calibration-year,2050,0.00360147,linear
+Bulgaria,resid hot water modern EUR_d5,water heat pump,share-weight,final-calibration-year,2050,0.00385372,linear
+Bulgaria,resid hot water modern EUR_d6,water heat pump,share-weight,final-calibration-year,2050,0.00348776,linear
+Bulgaria,resid hot water modern EUR_d7,water heat pump,share-weight,final-calibration-year,2050,,linear
+Bulgaria,resid hot water modern EUR_d8,water heat pump,share-weight,final-calibration-year,2050,,linear
+Bulgaria,resid hot water modern EUR_d9,water heat pump,share-weight,final-calibration-year,2050,,linear
+Bulgaria,resid hot water modern EUR_d10,water heat pump,share-weight,final-calibration-year,2050,,linear
+Croatia,resid hot water modern EUR_d1,water heat pump,share-weight,final-calibration-year,2050,0.0298652,linear
+Croatia,resid hot water modern EUR_d2,water heat pump,share-weight,final-calibration-year,2050,0.0326828,linear
+Croatia,resid hot water modern EUR_d3,water heat pump,share-weight,final-calibration-year,2050,0.0385882,linear
+Croatia,resid hot water modern EUR_d4,water heat pump,share-weight,final-calibration-year,2050,0.0467839,linear
+Croatia,resid hot water modern EUR_d5,water heat pump,share-weight,final-calibration-year,2050,0.0426408,linear
+Croatia,resid hot water modern EUR_d6,water heat pump,share-weight,final-calibration-year,2050,0.0514985,linear
+Croatia,resid hot water modern EUR_d7,water heat pump,share-weight,final-calibration-year,2050,0.0589975,linear
+Croatia,resid hot water modern EUR_d8,water heat pump,share-weight,final-calibration-year,2050,0.0597435,linear
+Croatia,resid hot water modern EUR_d9,water heat pump,share-weight,final-calibration-year,2050,0.0638755,linear
+Croatia,resid hot water modern EUR_d10,water heat pump,share-weight,final-calibration-year,2050,,linear
+Cyprus,resid hot water modern EUR_d1,water heat pump,share-weight,final-calibration-year,2050,,linear
+Cyprus,resid hot water modern EUR_d2,water heat pump,share-weight,final-calibration-year,2050,,linear
+Cyprus,resid hot water modern EUR_d3,water heat pump,share-weight,final-calibration-year,2050,,linear
+Cyprus,resid hot water modern EUR_d4,water heat pump,share-weight,final-calibration-year,2050,,linear
+Cyprus,resid hot water modern EUR_d5,water heat pump,share-weight,final-calibration-year,2050,,linear
+Cyprus,resid hot water modern EUR_d6,water heat pump,share-weight,final-calibration-year,2050,,linear
+Cyprus,resid hot water modern EUR_d7,water heat pump,share-weight,final-calibration-year,2050,,linear
+Cyprus,resid hot water modern EUR_d8,water heat pump,share-weight,final-calibration-year,2050,,linear
+Cyprus,resid hot water modern EUR_d9,water heat pump,share-weight,final-calibration-year,2050,,linear
+Cyprus,resid hot water modern EUR_d10,water heat pump,share-weight,final-calibration-year,2050,,linear
+Czech Republic,resid hot water modern EUR_d1,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Czech Republic,resid hot water modern EUR_d2,water heat pump,share-weight,final-calibration-year,2050,,linear
+Czech Republic,resid hot water modern EUR_d3,water heat pump,share-weight,final-calibration-year,2050,,linear
+Czech Republic,resid hot water modern EUR_d4,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Czech Republic,resid hot water modern EUR_d5,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Czech Republic,resid hot water modern EUR_d6,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Czech Republic,resid hot water modern EUR_d7,water heat pump,share-weight,final-calibration-year,2050,,linear
+Czech Republic,resid hot water modern EUR_d8,water heat pump,share-weight,final-calibration-year,2050,,linear
+Czech Republic,resid hot water modern EUR_d9,water heat pump,share-weight,final-calibration-year,2050,,linear
+Czech Republic,resid hot water modern EUR_d10,water heat pump,share-weight,final-calibration-year,2050,,linear
+Denmark,resid hot water modern EUR_d1,water heat pump,share-weight,final-calibration-year,2050,,linear
+Denmark,resid hot water modern EUR_d2,water heat pump,share-weight,final-calibration-year,2050,,linear
+Denmark,resid hot water modern EUR_d3,water heat pump,share-weight,final-calibration-year,2050,,linear
+Denmark,resid hot water modern EUR_d4,water heat pump,share-weight,final-calibration-year,2050,0.149492,linear
+Denmark,resid hot water modern EUR_d5,water heat pump,share-weight,final-calibration-year,2050,0.191866,linear
+Denmark,resid hot water modern EUR_d6,water heat pump,share-weight,final-calibration-year,2050,,linear
+Denmark,resid hot water modern EUR_d7,water heat pump,share-weight,final-calibration-year,2050,0.15193,linear
+Denmark,resid hot water modern EUR_d8,water heat pump,share-weight,final-calibration-year,2050,0.17392,linear
+Denmark,resid hot water modern EUR_d9,water heat pump,share-weight,final-calibration-year,2050,0.195238,linear
+Denmark,resid hot water modern EUR_d10,water heat pump,share-weight,final-calibration-year,2050,0.168114,linear
+Estonia,resid hot water modern EUR_d1,water heat pump,share-weight,final-calibration-year,2050,0.18048,linear
+Estonia,resid hot water modern EUR_d2,water heat pump,share-weight,final-calibration-year,2050,0.0447113,linear
+Estonia,resid hot water modern EUR_d3,water heat pump,share-weight,final-calibration-year,2050,0.0287888,linear
+Estonia,resid hot water modern EUR_d4,water heat pump,share-weight,final-calibration-year,2050,0.0333688,linear
+Estonia,resid hot water modern EUR_d5,water heat pump,share-weight,final-calibration-year,2050,0.0288604,linear
+Estonia,resid hot water modern EUR_d6,water heat pump,share-weight,final-calibration-year,2050,0.0323861,linear
+Estonia,resid hot water modern EUR_d7,water heat pump,share-weight,final-calibration-year,2050,0.0336012,linear
+Estonia,resid hot water modern EUR_d8,water heat pump,share-weight,final-calibration-year,2050,0.031833,linear
+Estonia,resid hot water modern EUR_d9,water heat pump,share-weight,final-calibration-year,2050,0.0277397,linear
+Estonia,resid hot water modern EUR_d10,water heat pump,share-weight,final-calibration-year,2050,0.0380603,linear
+Finland,resid hot water modern EUR_d1,water heat pump,share-weight,final-calibration-year,2050,,linear
+Finland,resid hot water modern EUR_d2,water heat pump,share-weight,final-calibration-year,2050,,linear
+Finland,resid hot water modern EUR_d3,water heat pump,share-weight,final-calibration-year,2050,,linear
+Finland,resid hot water modern EUR_d4,water heat pump,share-weight,final-calibration-year,2050,,linear
+Finland,resid hot water modern EUR_d5,water heat pump,share-weight,final-calibration-year,2050,,linear
+Finland,resid hot water modern EUR_d6,water heat pump,share-weight,final-calibration-year,2050,,linear
+Finland,resid hot water modern EUR_d7,water heat pump,share-weight,final-calibration-year,2050,,linear
+Finland,resid hot water modern EUR_d8,water heat pump,share-weight,final-calibration-year,2050,,linear
+Finland,resid hot water modern EUR_d9,water heat pump,share-weight,final-calibration-year,2050,,linear
+Finland,resid hot water modern EUR_d10,water heat pump,share-weight,final-calibration-year,2050,,linear
+France,resid hot water modern EUR_d1,water heat pump,share-weight,final-calibration-year,2050,0.0227291,linear
+France,resid hot water modern EUR_d2,water heat pump,share-weight,final-calibration-year,2050,0.0201009,linear
+France,resid hot water modern EUR_d3,water heat pump,share-weight,final-calibration-year,2050,0.0222347,linear
+France,resid hot water modern EUR_d4,water heat pump,share-weight,final-calibration-year,2050,0.0190238,linear
+France,resid hot water modern EUR_d5,water heat pump,share-weight,final-calibration-year,2050,0.0217857,linear
+France,resid hot water modern EUR_d6,water heat pump,share-weight,final-calibration-year,2050,0.0222064,linear
+France,resid hot water modern EUR_d7,water heat pump,share-weight,final-calibration-year,2050,,linear
+France,resid hot water modern EUR_d8,water heat pump,share-weight,final-calibration-year,2050,,linear
+France,resid hot water modern EUR_d9,water heat pump,share-weight,final-calibration-year,2050,,linear
+France,resid hot water modern EUR_d10,water heat pump,share-weight,final-calibration-year,2050,,linear
+Germany,resid hot water modern EUR_d1,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Germany,resid hot water modern EUR_d2,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Germany,resid hot water modern EUR_d3,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Germany,resid hot water modern EUR_d4,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Germany,resid hot water modern EUR_d5,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Germany,resid hot water modern EUR_d6,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Germany,resid hot water modern EUR_d7,water heat pump,share-weight,final-calibration-year,2050,,linear
+Germany,resid hot water modern EUR_d8,water heat pump,share-weight,final-calibration-year,2050,,linear
+Germany,resid hot water modern EUR_d9,water heat pump,share-weight,final-calibration-year,2050,,linear
+Germany,resid hot water modern EUR_d10,water heat pump,share-weight,final-calibration-year,2050,,linear
+Greece,resid hot water modern EUR_d1,water heat pump,share-weight,final-calibration-year,2050,,linear
+Greece,resid hot water modern EUR_d2,water heat pump,share-weight,final-calibration-year,2050,,linear
+Greece,resid hot water modern EUR_d3,water heat pump,share-weight,final-calibration-year,2050,,linear
+Greece,resid hot water modern EUR_d4,water heat pump,share-weight,final-calibration-year,2050,,linear
+Greece,resid hot water modern EUR_d5,water heat pump,share-weight,final-calibration-year,2050,,linear
+Greece,resid hot water modern EUR_d6,water heat pump,share-weight,final-calibration-year,2050,,linear
+Greece,resid hot water modern EUR_d7,water heat pump,share-weight,final-calibration-year,2050,,linear
+Greece,resid hot water modern EUR_d8,water heat pump,share-weight,final-calibration-year,2050,,linear
+Greece,resid hot water modern EUR_d9,water heat pump,share-weight,final-calibration-year,2050,,linear
+Greece,resid hot water modern EUR_d10,water heat pump,share-weight,final-calibration-year,2050,,linear
+Hungary,resid hot water modern EUR_d1,water heat pump,share-weight,final-calibration-year,2050,0.0326153,linear
+Hungary,resid hot water modern EUR_d2,water heat pump,share-weight,final-calibration-year,2050,0.0352173,linear
+Hungary,resid hot water modern EUR_d3,water heat pump,share-weight,final-calibration-year,2050,0.034995,linear
+Hungary,resid hot water modern EUR_d4,water heat pump,share-weight,final-calibration-year,2050,0.0389683,linear
+Hungary,resid hot water modern EUR_d5,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Hungary,resid hot water modern EUR_d6,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Hungary,resid hot water modern EUR_d7,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Hungary,resid hot water modern EUR_d8,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Hungary,resid hot water modern EUR_d9,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Hungary,resid hot water modern EUR_d10,water heat pump,share-weight,final-calibration-year,2050,,linear
+Iceland,resid hot water modern EUR_d1,water heat pump,share-weight,final-calibration-year,2050,,linear
+Iceland,resid hot water modern EUR_d2,water heat pump,share-weight,final-calibration-year,2050,,linear
+Iceland,resid hot water modern EUR_d3,water heat pump,share-weight,final-calibration-year,2050,,linear
+Iceland,resid hot water modern EUR_d4,water heat pump,share-weight,final-calibration-year,2050,,linear
+Iceland,resid hot water modern EUR_d5,water heat pump,share-weight,final-calibration-year,2050,,linear
+Iceland,resid hot water modern EUR_d6,water heat pump,share-weight,final-calibration-year,2050,,linear
+Iceland,resid hot water modern EUR_d7,water heat pump,share-weight,final-calibration-year,2050,,linear
+Iceland,resid hot water modern EUR_d8,water heat pump,share-weight,final-calibration-year,2050,,linear
+Iceland,resid hot water modern EUR_d9,water heat pump,share-weight,final-calibration-year,2050,,linear
+Iceland,resid hot water modern EUR_d10,water heat pump,share-weight,final-calibration-year,2050,,linear
+Ireland,resid hot water modern EUR_d1,water heat pump,share-weight,final-calibration-year,2050,,linear
+Ireland,resid hot water modern EUR_d2,water heat pump,share-weight,final-calibration-year,2050,,linear
+Ireland,resid hot water modern EUR_d3,water heat pump,share-weight,final-calibration-year,2050,,linear
+Ireland,resid hot water modern EUR_d4,water heat pump,share-weight,final-calibration-year,2050,,linear
+Ireland,resid hot water modern EUR_d5,water heat pump,share-weight,final-calibration-year,2050,,linear
+Ireland,resid hot water modern EUR_d6,water heat pump,share-weight,final-calibration-year,2050,,linear
+Ireland,resid hot water modern EUR_d7,water heat pump,share-weight,final-calibration-year,2050,,linear
+Ireland,resid hot water modern EUR_d8,water heat pump,share-weight,final-calibration-year,2050,,linear
+Ireland,resid hot water modern EUR_d9,water heat pump,share-weight,final-calibration-year,2050,,linear
+Ireland,resid hot water modern EUR_d10,water heat pump,share-weight,final-calibration-year,2050,,linear
+Italy,resid hot water modern EUR_d1,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Italy,resid hot water modern EUR_d2,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Italy,resid hot water modern EUR_d3,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Italy,resid hot water modern EUR_d4,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Italy,resid hot water modern EUR_d5,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Italy,resid hot water modern EUR_d6,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Italy,resid hot water modern EUR_d7,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Italy,resid hot water modern EUR_d8,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Italy,resid hot water modern EUR_d9,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Italy,resid hot water modern EUR_d10,water heat pump,share-weight,final-calibration-year,2050,,linear
+Latvia,resid hot water modern EUR_d1,water heat pump,share-weight,final-calibration-year,2050,0.08309,linear
+Latvia,resid hot water modern EUR_d2,water heat pump,share-weight,final-calibration-year,2050,0.0655955,linear
+Latvia,resid hot water modern EUR_d3,water heat pump,share-weight,final-calibration-year,2050,0.0622005,linear
+Latvia,resid hot water modern EUR_d4,water heat pump,share-weight,final-calibration-year,2050,0.062465,linear
+Latvia,resid hot water modern EUR_d5,water heat pump,share-weight,final-calibration-year,2050,0.0703105,linear
+Latvia,resid hot water modern EUR_d6,water heat pump,share-weight,final-calibration-year,2050,0.0479756,linear
+Latvia,resid hot water modern EUR_d7,water heat pump,share-weight,final-calibration-year,2050,0.0651205,linear
+Latvia,resid hot water modern EUR_d8,water heat pump,share-weight,final-calibration-year,2050,0.059927,linear
+Latvia,resid hot water modern EUR_d9,water heat pump,share-weight,final-calibration-year,2050,0.0744615,linear
+Latvia,resid hot water modern EUR_d10,water heat pump,share-weight,final-calibration-year,2050,0.0862015,linear
+Lithuania,resid hot water modern EUR_d1,water heat pump,share-weight,final-calibration-year,2050,,linear
+Lithuania,resid hot water modern EUR_d2,water heat pump,share-weight,final-calibration-year,2050,,linear
+Lithuania,resid hot water modern EUR_d3,water heat pump,share-weight,final-calibration-year,2050,,linear
+Lithuania,resid hot water modern EUR_d4,water heat pump,share-weight,final-calibration-year,2050,,linear
+Lithuania,resid hot water modern EUR_d5,water heat pump,share-weight,final-calibration-year,2050,,linear
+Lithuania,resid hot water modern EUR_d6,water heat pump,share-weight,final-calibration-year,2050,,linear
+Lithuania,resid hot water modern EUR_d7,water heat pump,share-weight,final-calibration-year,2050,,linear
+Lithuania,resid hot water modern EUR_d8,water heat pump,share-weight,final-calibration-year,2050,,linear
+Lithuania,resid hot water modern EUR_d9,water heat pump,share-weight,final-calibration-year,2050,,linear
+Lithuania,resid hot water modern EUR_d10,water heat pump,share-weight,final-calibration-year,2050,,linear
+Luxembourg,resid hot water modern EUR_d1,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Luxembourg,resid hot water modern EUR_d2,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Luxembourg,resid hot water modern EUR_d3,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Luxembourg,resid hot water modern EUR_d4,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Luxembourg,resid hot water modern EUR_d5,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Luxembourg,resid hot water modern EUR_d6,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Luxembourg,resid hot water modern EUR_d7,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Luxembourg,resid hot water modern EUR_d8,water heat pump,share-weight,final-calibration-year,2050,,linear
+Luxembourg,resid hot water modern EUR_d9,water heat pump,share-weight,final-calibration-year,2050,,linear
+Luxembourg,resid hot water modern EUR_d10,water heat pump,share-weight,final-calibration-year,2050,,linear
+Macedonia,resid hot water modern EUR_d1,water heat pump,share-weight,final-calibration-year,2050,0.00108646,linear
+Macedonia,resid hot water modern EUR_d2,water heat pump,share-weight,final-calibration-year,2050,0.0010854,linear
+Macedonia,resid hot water modern EUR_d3,water heat pump,share-weight,final-calibration-year,2050,,linear
+Macedonia,resid hot water modern EUR_d4,water heat pump,share-weight,final-calibration-year,2050,,linear
+Macedonia,resid hot water modern EUR_d5,water heat pump,share-weight,final-calibration-year,2050,,linear
+Macedonia,resid hot water modern EUR_d6,water heat pump,share-weight,final-calibration-year,2050,,linear
+Macedonia,resid hot water modern EUR_d7,water heat pump,share-weight,final-calibration-year,2050,,linear
+Macedonia,resid hot water modern EUR_d8,water heat pump,share-weight,final-calibration-year,2050,,linear
+Macedonia,resid hot water modern EUR_d9,water heat pump,share-weight,final-calibration-year,2050,,linear
+Macedonia,resid hot water modern EUR_d10,water heat pump,share-weight,final-calibration-year,2050,,linear
+Malta,resid hot water modern EUR_d1,water heat pump,share-weight,final-calibration-year,2050,,linear
+Malta,resid hot water modern EUR_d2,water heat pump,share-weight,final-calibration-year,2050,,linear
+Malta,resid hot water modern EUR_d3,water heat pump,share-weight,final-calibration-year,2050,,linear
+Malta,resid hot water modern EUR_d4,water heat pump,share-weight,final-calibration-year,2050,,linear
+Malta,resid hot water modern EUR_d5,water heat pump,share-weight,final-calibration-year,2050,,linear
+Malta,resid hot water modern EUR_d6,water heat pump,share-weight,final-calibration-year,2050,,linear
+Malta,resid hot water modern EUR_d7,water heat pump,share-weight,final-calibration-year,2050,,linear
+Malta,resid hot water modern EUR_d8,water heat pump,share-weight,final-calibration-year,2050,,linear
+Malta,resid hot water modern EUR_d9,water heat pump,share-weight,final-calibration-year,2050,,linear
+Malta,resid hot water modern EUR_d10,water heat pump,share-weight,final-calibration-year,2050,,linear
+Moldova,resid hot water modern EUR_d1,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Moldova,resid hot water modern EUR_d2,water heat pump,share-weight,final-calibration-year,2050,0.0244634,linear
+Moldova,resid hot water modern EUR_d3,water heat pump,share-weight,final-calibration-year,2050,0.0233746,linear
+Moldova,resid hot water modern EUR_d4,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Moldova,resid hot water modern EUR_d5,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Moldova,resid hot water modern EUR_d6,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Moldova,resid hot water modern EUR_d7,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Moldova,resid hot water modern EUR_d8,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Moldova,resid hot water modern EUR_d9,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Moldova,resid hot water modern EUR_d10,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Netherlands,resid hot water modern EUR_d1,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Netherlands,resid hot water modern EUR_d2,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Netherlands,resid hot water modern EUR_d3,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Netherlands,resid hot water modern EUR_d4,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Netherlands,resid hot water modern EUR_d5,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Netherlands,resid hot water modern EUR_d6,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Netherlands,resid hot water modern EUR_d7,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Netherlands,resid hot water modern EUR_d8,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Netherlands,resid hot water modern EUR_d9,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Netherlands,resid hot water modern EUR_d10,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Norway,resid hot water modern EUR_d1,water heat pump,share-weight,final-calibration-year,2050,,linear
+Norway,resid hot water modern EUR_d2,water heat pump,share-weight,final-calibration-year,2050,,linear
+Norway,resid hot water modern EUR_d3,water heat pump,share-weight,final-calibration-year,2050,,linear
+Norway,resid hot water modern EUR_d4,water heat pump,share-weight,final-calibration-year,2050,,linear
+Norway,resid hot water modern EUR_d5,water heat pump,share-weight,final-calibration-year,2050,,linear
+Norway,resid hot water modern EUR_d6,water heat pump,share-weight,final-calibration-year,2050,,linear
+Norway,resid hot water modern EUR_d7,water heat pump,share-weight,final-calibration-year,2050,,linear
+Norway,resid hot water modern EUR_d8,water heat pump,share-weight,final-calibration-year,2050,,linear
+Norway,resid hot water modern EUR_d9,water heat pump,share-weight,final-calibration-year,2050,,linear
+Norway,resid hot water modern EUR_d10,water heat pump,share-weight,final-calibration-year,2050,,linear
+Poland,resid hot water modern EUR_d1,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Poland,resid hot water modern EUR_d2,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Poland,resid hot water modern EUR_d3,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Poland,resid hot water modern EUR_d4,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Poland,resid hot water modern EUR_d5,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Poland,resid hot water modern EUR_d6,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Poland,resid hot water modern EUR_d7,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Poland,resid hot water modern EUR_d8,water heat pump,share-weight,final-calibration-year,2050,0.81743,linear
+Poland,resid hot water modern EUR_d9,water heat pump,share-weight,final-calibration-year,2050,0.79761,linear
+Poland,resid hot water modern EUR_d10,water heat pump,share-weight,final-calibration-year,2050,,linear
+Portugal,resid hot water modern EUR_d1,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Portugal,resid hot water modern EUR_d2,water heat pump,share-weight,final-calibration-year,2050,,linear
+Portugal,resid hot water modern EUR_d3,water heat pump,share-weight,final-calibration-year,2050,,linear
+Portugal,resid hot water modern EUR_d4,water heat pump,share-weight,final-calibration-year,2050,,linear
+Portugal,resid hot water modern EUR_d5,water heat pump,share-weight,final-calibration-year,2050,,linear
+Portugal,resid hot water modern EUR_d6,water heat pump,share-weight,final-calibration-year,2050,,linear
+Portugal,resid hot water modern EUR_d7,water heat pump,share-weight,final-calibration-year,2050,,linear
+Portugal,resid hot water modern EUR_d8,water heat pump,share-weight,final-calibration-year,2050,,linear
+Portugal,resid hot water modern EUR_d9,water heat pump,share-weight,final-calibration-year,2050,,linear
+Portugal,resid hot water modern EUR_d10,water heat pump,share-weight,final-calibration-year,2050,,linear
+Romania,resid hot water modern EUR_d1,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Romania,resid hot water modern EUR_d2,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Romania,resid hot water modern EUR_d3,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Romania,resid hot water modern EUR_d4,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Romania,resid hot water modern EUR_d5,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Romania,resid hot water modern EUR_d6,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Romania,resid hot water modern EUR_d7,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Romania,resid hot water modern EUR_d8,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Romania,resid hot water modern EUR_d9,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Romania,resid hot water modern EUR_d10,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Serbia and Montenegro,resid hot water modern EUR_d1,water heat pump,share-weight,final-calibration-year,2050,0.00212395,linear
+Serbia and Montenegro,resid hot water modern EUR_d2,water heat pump,share-weight,final-calibration-year,2050,0.00211972,linear
+Serbia and Montenegro,resid hot water modern EUR_d3,water heat pump,share-weight,final-calibration-year,2050,0.00176005,linear
+Serbia and Montenegro,resid hot water modern EUR_d4,water heat pump,share-weight,final-calibration-year,2050,0.0019975,linear
+Serbia and Montenegro,resid hot water modern EUR_d5,water heat pump,share-weight,final-calibration-year,2050,0.00168454,linear
+Serbia and Montenegro,resid hot water modern EUR_d6,water heat pump,share-weight,final-calibration-year,2050,0.00160531,linear
+Serbia and Montenegro,resid hot water modern EUR_d7,water heat pump,share-weight,final-calibration-year,2050,0.00122867,linear
+Serbia and Montenegro,resid hot water modern EUR_d8,water heat pump,share-weight,final-calibration-year,2050,0.00119351,linear
+Serbia and Montenegro,resid hot water modern EUR_d9,water heat pump,share-weight,final-calibration-year,2050,0.00127569,linear
+Serbia and Montenegro,resid hot water modern EUR_d10,water heat pump,share-weight,final-calibration-year,2050,0.0013653,linear
+Slovakia,resid hot water modern EUR_d1,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Slovakia,resid hot water modern EUR_d2,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Slovakia,resid hot water modern EUR_d3,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Slovakia,resid hot water modern EUR_d4,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Slovakia,resid hot water modern EUR_d5,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Slovakia,resid hot water modern EUR_d6,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Slovakia,resid hot water modern EUR_d7,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Slovakia,resid hot water modern EUR_d8,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Slovakia,resid hot water modern EUR_d9,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Slovakia,resid hot water modern EUR_d10,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Slovenia,resid hot water modern EUR_d1,water heat pump,share-weight,final-calibration-year,2050,,linear
+Slovenia,resid hot water modern EUR_d2,water heat pump,share-weight,final-calibration-year,2050,,linear
+Slovenia,resid hot water modern EUR_d3,water heat pump,share-weight,final-calibration-year,2050,,linear
+Slovenia,resid hot water modern EUR_d4,water heat pump,share-weight,final-calibration-year,2050,,linear
+Slovenia,resid hot water modern EUR_d5,water heat pump,share-weight,final-calibration-year,2050,,linear
+Slovenia,resid hot water modern EUR_d6,water heat pump,share-weight,final-calibration-year,2050,,linear
+Slovenia,resid hot water modern EUR_d7,water heat pump,share-weight,final-calibration-year,2050,,linear
+Slovenia,resid hot water modern EUR_d8,water heat pump,share-weight,final-calibration-year,2050,,linear
+Slovenia,resid hot water modern EUR_d9,water heat pump,share-weight,final-calibration-year,2050,,linear
+Slovenia,resid hot water modern EUR_d10,water heat pump,share-weight,final-calibration-year,2050,,linear
+Spain,resid hot water modern EUR_d1,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Spain,resid hot water modern EUR_d2,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Spain,resid hot water modern EUR_d3,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Spain,resid hot water modern EUR_d4,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Spain,resid hot water modern EUR_d5,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Spain,resid hot water modern EUR_d6,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Spain,resid hot water modern EUR_d7,water heat pump,share-weight,final-calibration-year,2050,,linear
+Spain,resid hot water modern EUR_d8,water heat pump,share-weight,final-calibration-year,2050,,linear
+Spain,resid hot water modern EUR_d9,water heat pump,share-weight,final-calibration-year,2050,,linear
+Spain,resid hot water modern EUR_d10,water heat pump,share-weight,final-calibration-year,2050,,linear
+Sweden,resid hot water modern EUR_d1,water heat pump,share-weight,final-calibration-year,2050,0.00743355,linear
+Sweden,resid hot water modern EUR_d2,water heat pump,share-weight,final-calibration-year,2050,0.0111336,linear
+Sweden,resid hot water modern EUR_d3,water heat pump,share-weight,final-calibration-year,2050,0.060963,linear
+Sweden,resid hot water modern EUR_d4,water heat pump,share-weight,final-calibration-year,2050,0.0333845,linear
+Sweden,resid hot water modern EUR_d5,water heat pump,share-weight,final-calibration-year,2050,0.00979805,linear
+Sweden,resid hot water modern EUR_d6,water heat pump,share-weight,final-calibration-year,2050,0.0591195,linear
+Sweden,resid hot water modern EUR_d7,water heat pump,share-weight,final-calibration-year,2050,0.0111806,linear
+Sweden,resid hot water modern EUR_d8,water heat pump,share-weight,final-calibration-year,2050,0.0149388,linear
+Sweden,resid hot water modern EUR_d9,water heat pump,share-weight,final-calibration-year,2050,0.0496646,linear
+Sweden,resid hot water modern EUR_d10,water heat pump,share-weight,final-calibration-year,2050,0.0315352,linear
+Turkey,resid hot water modern EUR_d1,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Turkey,resid hot water modern EUR_d2,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Turkey,resid hot water modern EUR_d3,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Turkey,resid hot water modern EUR_d4,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Turkey,resid hot water modern EUR_d5,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Turkey,resid hot water modern EUR_d6,water heat pump,share-weight,final-calibration-year,2050,,linear
+Turkey,resid hot water modern EUR_d7,water heat pump,share-weight,final-calibration-year,2050,,linear
+Turkey,resid hot water modern EUR_d8,water heat pump,share-weight,final-calibration-year,2050,,linear
+Turkey,resid hot water modern EUR_d9,water heat pump,share-weight,final-calibration-year,2050,,linear
+Turkey,resid hot water modern EUR_d10,water heat pump,share-weight,final-calibration-year,2050,,linear
+UK,resid hot water modern EUR_d1,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+UK,resid hot water modern EUR_d2,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+UK,resid hot water modern EUR_d3,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+UK,resid hot water modern EUR_d4,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+UK,resid hot water modern EUR_d5,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+UK,resid hot water modern EUR_d6,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+UK,resid hot water modern EUR_d7,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+UK,resid hot water modern EUR_d8,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+UK,resid hot water modern EUR_d9,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+UK,resid hot water modern EUR_d10,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Ukraine,resid hot water modern EUR_d1,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Ukraine,resid hot water modern EUR_d2,water heat pump,share-weight,final-calibration-year,2050,0.0227264,linear
+Ukraine,resid hot water modern EUR_d3,water heat pump,share-weight,final-calibration-year,2050,0.0217042,linear
+Ukraine,resid hot water modern EUR_d4,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Ukraine,resid hot water modern EUR_d5,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Ukraine,resid hot water modern EUR_d6,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Ukraine,resid hot water modern EUR_d7,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Ukraine,resid hot water modern EUR_d8,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Ukraine,resid hot water modern EUR_d9,water heat pump,share-weight,final-calibration-year,2050,0.5,linear
+Ukraine,resid hot water modern EUR_d10,water heat pump,share-weight,final-calibration-year,2050,0.31746,linear

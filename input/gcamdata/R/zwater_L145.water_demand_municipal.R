@@ -20,6 +20,7 @@ module_water_L145.water_demand_municipal <- function(command, ...) {
     return(c(FILE = "common/iso_GCAM_regID",
              FILE = "water/aquastat_ctry",
              FILE = "water/FAO_municipal_water_AQUASTAT",
+             FILE = "gcam-europe/municipal_water_AQUASTAT_EUR",
              FILE = "water/IBNET_municipal_water_cost_USDm3",
              FILE = "water/municipal_water_use_efficiency",
              FILE = "water/mfg_water_mapping",
@@ -42,6 +43,7 @@ module_water_L145.water_demand_municipal <- function(command, ...) {
     iso_GCAM_regID <- get_data(all_data, "common/iso_GCAM_regID")
     aquastat_ctry <- get_data(all_data, "water/aquastat_ctry")
     FAO_municipal_water_AQUASTAT <- get_data(all_data, "water/FAO_municipal_water_AQUASTAT")
+    municipal_water_AQUASTAT_EUR <- get_data(all_data, "gcam-europe/municipal_water_AQUASTAT_EUR")
     IBNET_municipal_water_cost_USDm3 <- get_data(all_data, "water/IBNET_municipal_water_cost_USDm3")
     municipal_water_use_efficiency <- get_data(all_data, "water/municipal_water_use_efficiency")
     mfg_water_mapping <- get_data(all_data, "water/mfg_water_mapping")
@@ -61,6 +63,9 @@ module_water_L145.water_demand_municipal <- function(command, ...) {
       left_join_error_no_match(aquastat_ctry[ c("iso", "aquastat_ctry")], by = c(Area = "aquastat_ctry")) %>%
       mutate(Year = if_else(Year > max(HISTORICAL_YEARS), max(HISTORICAL_YEARS), Year)) %>%
       select(iso, Year, Value) %>%
+      # GCAM-Europe: add the European countries that are missing in the core file (Serbia, Macedonia). If the core file
+      # includes them in the future, the core data are used
+      bind_rows(anti_join(select(municipal_water_AQUASTAT_EUR, iso, Year, Value), ., by = "iso")) %>%
       complete(iso = unique(iso), Year = HISTORICAL_YEARS) %>%
       # Aggregate the Sudans
       group_by(iso, Year) %>%
@@ -162,6 +167,7 @@ module_water_L145.water_demand_municipal <- function(command, ...) {
       add_legacy_name("L145.municipal_water_ctry_W_Yh_km3") %>%
       add_precursors("water/aquastat_ctry",
                      "water/FAO_municipal_water_AQUASTAT",
+                     "gcam-europe/municipal_water_AQUASTAT_EUR",
                      "L100.Pop_thous_ctry_Yh") ->
       L145.municipal_water_ctry_W_Yh_km3
 
@@ -173,6 +179,7 @@ module_water_L145.water_demand_municipal <- function(command, ...) {
       add_precursors("common/iso_GCAM_regID",
                      "water/aquastat_ctry",
                      "water/FAO_municipal_water_AQUASTAT",
+                     "gcam-europe/municipal_water_AQUASTAT_EUR",
                      "L100.Pop_thous_ctry_Yh") ->
       L145.municipal_water_R_W_Yh_km3
 
@@ -195,6 +202,7 @@ module_water_L145.water_demand_municipal <- function(command, ...) {
       add_precursors("common/iso_GCAM_regID",
                      "water/aquastat_ctry",
                      "water/FAO_municipal_water_AQUASTAT",
+                     "gcam-europe/municipal_water_AQUASTAT_EUR",
                      "water/municipal_water_use_efficiency",
                      "water/mfg_water_mapping") ->
       L145.municipal_water_eff_R_Yh

@@ -140,19 +140,24 @@ private:
         return 0;
     }
 
-    double calcServiceDensity( BuildingServiceInput* aBuildingServiceInput,
+    // The service density methods are templates because BuildingServiceInput and ThermalBuildingServiceInput
+    // do not derive from each other. They are defined and only used in building_service_function.cpp.
+    template<class ServiceInputType>
+    double calcServiceDensity( ServiceInputType* aBuildingServiceInput,
                                const double aIncome,
                                const double aBasePrice,
                                const gcamstr& aRegionName,
                                const int aPeriod ) const;
 
-    double calcServiceDensCoal(BuildingServiceInput* aBuildingServiceInput,
+    template<class ServiceInputType>
+    double calcServiceDensCoal(ServiceInputType* aBuildingServiceInput,
         const double aIncome,
         const double aBasePrice,
         const gcamstr& aRegionName,
         const int aPeriod)  const;
 
-    double calcServiceDensTradBio(BuildingServiceInput* aBuildingServiceInput,
+    template<class ServiceInputType>
+    double calcServiceDensTradBio(ServiceInputType* aBuildingServiceInput,
         const double aIncome,
         const double aBasePrice,
         const gcamstr& aRegionName,
